@@ -1576,3 +1576,7 @@ Pendências para a Dra. Elisa: no 30/11, o marco de janeiro de 2023 dos prazos e
 **24/11/2026, conferência** · Vi no feed o NR-31 ("NR-31: o que é e para quem vale"). Marcado como publicado. Apareceu também um post fora da agenda, entre o CAR de 20/11 e o NR-31: "Terra Indígena Kapôt Nhinore: o que muda para quem produz". Pauta de notícia, não está no plano. Sem data exata, não entrou na agenda.
 
 **27/11/2026, conferência** · Vi no feed a revisão do benefício (25/11) e o safrista (27/11). Marcados como publicados.
+
+### 30/11 · 62 anos do Estatuto da Terra (ideia do Victor, pro mesmo dia)
+
+- Estático C2 em HTML (`modelos/estatuto-da-terra.html`) com foto aérea de fazenda. O texto é meu e ainda não passou pela Dra. Elisa. As notas de fonte estão no JSON. Mandei pra revisão com urgência.
