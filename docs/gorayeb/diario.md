@@ -1581,3 +1581,4 @@ Pendências para a Dra. Elisa: no 30/11, o marco de janeiro de 2023 dos prazos e
 
 - Estático C2 em HTML (`modelos/estatuto-da-terra.html`) com foto aérea de fazenda. O texto é meu e ainda não passou pela Dra. Elisa. As notas de fonte estão no JSON. Mandei pra revisão com urgência.
 - Pedido do Victor: o 62 virou número gigante em dourado, com um contorno deslocado atrás, e o 'anos do Estatuto da Terra.' foi pro lado dele. O texto não mudou.
+- Tirei o contorno do 62 e alinhei o número na mesma margem esquerda do texto, a pedido do Victor.
