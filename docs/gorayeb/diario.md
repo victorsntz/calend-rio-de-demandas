@@ -1583,3 +1583,7 @@ Pendências para a Dra. Elisa: no 30/11, o marco de janeiro de 2023 dos prazos e
 - Pedido do Victor: o 62 virou número gigante em dourado, com um contorno deslocado atrás, e o 'anos do Estatuto da Terra.' foi pro lado dele. O texto não mudou.
 - Tirei o contorno do 62 e alinhei o número na mesma margem esquerda do texto, a pedido do Victor.
 - A base de 'da Terra.' agora fica na mesma linha da base do 62, conferida no PNG (y 970 nos dois).
+
+### 03/12 · Alerta de golpe com o nome do Dr. Fernando (pedido do Victor)
+
+- Carrossel de 3 telas e um stories com a versão curta, na IDV nova, em HTML (`modelos/alerta-golpe.html`). O texto é do escritório e está salvo inteiro em `referencias/alerta-golpe/`. A tela 1 mostra uma conversa ilustrada com o carimbo GOLPE, sem foto do Dr. Fernando. As notas de fonte estão no JSON. Mandei pra revisão.
