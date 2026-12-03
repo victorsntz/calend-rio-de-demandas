@@ -1588,3 +1588,7 @@ Pendências para a Dra. Elisa: no 30/11, o marco de janeiro de 2023 dos prazos e
 
 - Carrossel de 3 telas e um stories com a versão curta, na IDV nova, em HTML (`modelos/alerta-golpe.html`). O texto é do escritório e está salvo inteiro em `referencias/alerta-golpe/`. A tela 1 mostra uma conversa ilustrada com o carimbo GOLPE, sem foto do Dr. Fernando. As notas de fonte estão no JSON. Mandei pra revisão.
 - Capa refeita a pedido do Victor: GOLPE gigante em vermelho, do tamanho da largura útil, e a conversa ilustrada menor, com um X vermelho.
+
+**03/12/2026, conferência** · No feed: o vídeo da pensão por morte ("Quando alguém da família morre") e o post da NR-31 com o trator e o selo trabalhista. Marcados 02/12 e 30/11 como publicados.
+
+Três posts fora da agenda apareceram: um alerta de golpe ("Alguém está se passando pelo Dr. Fernando Torbay Gorayeb"), um vídeo do reconhecimento no ALI Produtividade do Sebrae e "62 anos do Estatuto da Terra", que é de 30/11. Não entram na agenda sem data confirmada.
