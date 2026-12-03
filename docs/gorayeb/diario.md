@@ -1587,3 +1587,4 @@ Pendências para a Dra. Elisa: no 30/11, o marco de janeiro de 2023 dos prazos e
 ### 03/12 · Alerta de golpe com o nome do Dr. Fernando (pedido do Victor)
 
 - Carrossel de 3 telas e um stories com a versão curta, na IDV nova, em HTML (`modelos/alerta-golpe.html`). O texto é do escritório e está salvo inteiro em `referencias/alerta-golpe/`. A tela 1 mostra uma conversa ilustrada com o carimbo GOLPE, sem foto do Dr. Fernando. As notas de fonte estão no JSON. Mandei pra revisão.
+- Capa refeita a pedido do Victor: GOLPE gigante em vermelho, do tamanho da largura útil, e a conversa ilustrada menor, com um X vermelho.
