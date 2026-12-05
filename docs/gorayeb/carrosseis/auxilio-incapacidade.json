@@ -1,0 +1,24 @@
+{
+  "id": "auxilio-incapacidade",
+  "idv": 2,
+  "titulo": "Auxílio-doença mudou de nome",
+  "nota": "Post de 09/12. Estático do cronograma previdenciário da Dra. Elisa. Tipográfico em HTML (modelos/estaticos-dezembro.html, #auxilio): o nome antigo riscado e o novo embaixo. Frase e apoio do roteiro sem mudança. Na legenda, CID traduzido.",
+  "legenda_instagram": "AUXÍLIO-DOENÇA MUDOU DE NOME. AGORA É AUXÍLIO POR INCAPACIDADE TEMPORÁRIA.\n\nO nome mudou com a Reforma da Previdência, mas o benefício é o mesmo: para quem fica mais de 15 dias seguidos sem conseguir trabalhar por doença ou acidente, comprovado em perícia.\n\nEm regra, são exigidas 12 contribuições. Para quem trabalha na roça com a família, contam 12 meses de trabalho rural comprovado. Não há carência em acidente de qualquer natureza e em algumas doenças graves listadas pelo governo.\n\nO pedido pode ser feito pelo Meu INSS, com análise do atestado, sem perícia presencial. O atestado precisa trazer o CID, o código da doença, ou a descrição dela, a data, o tempo de afastamento e a assinatura do médico.\n\nE existe o acidentário: quando o afastamento vem do próprio trabalho, para quem tem carteira assinada, inclusive no campo, e para o empregado doméstico. Ele não exige carência, garante 12 meses de estabilidade na volta e a empresa continua depositando o FGTS.\n\nFontes: INSS, páginas do auxílio por incapacidade temporária e da diferença entre o comum e o acidentário.",
+  "notas": [
+    "Novo nome, auxílio por incapacidade temporária: Constituição Federal, art. 201, I, na redação da Emenda Constitucional 103, de 12/11/2019, publicada no DOU em 13/11/2019.",
+    "Mais de 15 dias seguidos sem conseguir trabalhar, comprovado em perícia: Lei 8.213/1991 (publicada no DOU em 25/07/1991), arts. 59 e 60.",
+    "Carência de 12 contribuições: Lei 8.213/1991, art. 25, I.",
+    "Sem carência em acidente de qualquer natureza e nas doenças graves da lista do governo: Lei 8.213/1991, arts. 26, II, e 151.",
+    "12 meses de trabalho rural no lugar das contribuições: Lei 8.213/1991, art. 39, I.",
+    "Pedido pelo Meu INSS com análise do atestado, sem perícia presencial: Lei 8.213/1991, art. 60, §14, incluído pela Lei 14.441/2022 (data de publicação a confirmar); INSS, página do auxílio por incapacidade temporária.",
+    "Acidentário para empregado e doméstico: Lei 8.213/1991, art. 19, na redação da Lei Complementar 150, de 01/06/2015, publicada no DOU em 02/06/2015.",
+    "12 meses de estabilidade na volta: Lei 8.213/1991, art. 118.",
+    "FGTS continua sendo depositado no afastamento por acidente do trabalho: Lei 8.036/1990, art. 15, §5º."
+  ],
+  "slides": [
+    {
+      "tipo": "estatico",
+      "frase": "arte em HTML (modelos/estaticos-dezembro.html, #auxilio)"
+    }
+  ]
+}

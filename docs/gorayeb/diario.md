@@ -1598,3 +1598,8 @@ Três posts fora da agenda apareceram: um alerta de golpe ("Alguém está se pas
 **05/12/2026 · o EPI volta pra semana que vem**
 
 Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a cerca divisória no lugar. O EPI vai pra segunda, 07/12, slot de agronegócio. O bloco de sucessão desce um passo: reunião de família 11/12, holding x inventário 14/12, fazenda no inventário 18/12 e o passo a passo da holding 21/12, que fica fora da linha que a Dra. Elisa aprovou (ia até 18/12). A reconferência do ITCD acompanha o post da holding, na semana de 14/12. A cerca entrou na agenda como extra publicado em 04/12.
+### 05/12 · O EPI volta pra semana que vem; reunião de família e auxílio-doença
+
+- O EPI de 04/12 não foi postado, e no lugar dele saiu a cerca divisória. A arte está pronta e revisada e só muda de data. Sugeri ao orquestrador segunda, 07/12.
+- Reunião de família: estático com a foto de uma mesa de café da família, sem rosto. Auxílio-doença: estático tipográfico, com o nome antigo riscado e o novo embaixo. Frase e apoio são dos roteiros, sem mudança. Nas legendas traduzi CAR, ITR e CID, e cada peça tem as notas de fonte no JSON. Mandei as duas pra revisão.
+- Ambiente novo: o repositório veio sem a pasta img/ (ela é ignorada pelo git), então as fotos antigas não estão aqui. As artes prontas estão em saida/ e não dependem delas.
