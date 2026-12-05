@@ -427,3 +427,13 @@ entregar, olhar cada bloco de texto e quebrar à mão:
 
 Exemplos que o Victor corrigiu: "Da porteira ao tribunal" (15/11) e "Cada verba
 tem sua regra e sua data" (27/11), as duas descendo pra linha de baixo inteiras.
+
+## Antes de mandar pra revisão: o roteiro contra a fonte (05/12)
+
+O erro que a Dra. Elisa mais pega é a condição ou a palavra exata que some quando o roteiro simplifica a lei. A produção confere o roteiro aprovado contra a fonte, e não só a arte contra o roteiro:
+
+- **Teto e prazo:** todo caminho tem limite (o atestado pelo Meu INSS vale até 90 dias; o prazo do mandado de segurança é de 120 dias).
+- **A palavra jurídica exata:** "herança" não é "patrimônio"; "terra nua" não é "terra"; "risco grave e iminente" não é "risco grave".
+- **A exceção inteira:** quando a lei lista três casos, a peça traz os três ou não cita nenhum.
+- **Foto:** sem rótulo de marca legível e sem gente identificável sem autorização.
+- **Selo:** na cor da tabela acima.
