@@ -1592,3 +1592,5 @@ Pendências para a Dra. Elisa: no 30/11, o marco de janeiro de 2023 dos prazos e
 **03/12/2026, conferência** · No feed: o vídeo da pensão por morte ("Quando alguém da família morre") e o post da NR-31 com o trator e o selo trabalhista. Marcados 02/12 e 30/11 como publicados.
 
 Três posts fora da agenda apareceram: um alerta de golpe ("Alguém está se passando pelo Dr. Fernando Torbay Gorayeb"), um vídeo do reconhecimento no ALI Produtividade do Sebrae e "62 anos do Estatuto da Terra", que é de 30/11. Não entram na agenda sem data confirmada.
+
+**05/12/2026, conferência** · O EPI (04/12) não apareceu no feed. Entrou um post fora da agenda: o carrossel da cerca divisória ("A cerca caiu. E agora, quem paga?"), revisado pela Dra. Elisa em 02/11.
