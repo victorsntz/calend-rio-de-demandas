@@ -1594,3 +1594,7 @@ Pendências para a Dra. Elisa: no 30/11, o marco de janeiro de 2023 dos prazos e
 Três posts fora da agenda apareceram: um alerta de golpe ("Alguém está se passando pelo Dr. Fernando Torbay Gorayeb"), um vídeo do reconhecimento no ALI Produtividade do Sebrae e "62 anos do Estatuto da Terra", que é de 30/11. Não entram na agenda sem data confirmada.
 
 **05/12/2026, conferência** · O EPI (04/12) não apareceu no feed. Entrou um post fora da agenda: o carrossel da cerca divisória ("A cerca caiu. E agora, quem paga?"), revisado pela Dra. Elisa em 02/11.
+
+**05/12/2026 · o EPI volta pra semana que vem**
+
+Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a cerca divisória no lugar. O EPI vai pra segunda, 07/12, slot de agronegócio. O bloco de sucessão desce um passo: reunião de família 11/12, holding x inventário 14/12, fazenda no inventário 18/12 e o passo a passo da holding 21/12, que fica fora da linha que a Dra. Elisa aprovou (ia até 18/12). A reconferência do ITCD acompanha o post da holding, na semana de 14/12. A cerca entrou na agenda como extra publicado em 04/12.

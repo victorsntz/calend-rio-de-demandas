@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03",
+  "atualizado_em": "2026-12-05",
   "origem": "Calendario_Editorial_Instagram_Agro.xlsx, remanejado em 16/10/2026",
   "cadencia": "De 26/10 a 18/12: segunda, quarta e sexta. Quarta é do previdenciário, uma vez por semana. Segunda e sexta são do agronegócio e do empresarial. Quem aprova as peças é a Dra. Elisa.",
   "deslocamento": "O pilar trabalhista (itens 25 em diante) correu 28 dias para frente: a NR-31 abre em 24/11 em vez de 27/10. O que ocupou o lugar foi o estoque de vídeo gravado mais o bloco ambiental que o acompanha.",
@@ -249,12 +249,12 @@
     {
       "data": "2026-12-04",
       "slot": "sexta",
-      "pilar": "Agronegócio · Trabalhista rural",
-      "tipo": "Relevante",
-      "tema": "Falta de EPI pode gerar multa e até interdição da fazenda",
-      "origem": "item 27",
-      "status": "arte pronta · com a legenda",
-      "formato": "estático"
+      "pilar": "Agronegócio · Fundiário",
+      "tipo": "Extra",
+      "tema": "Cerca divisória: quem paga a conta (no lugar do EPI)",
+      "origem": "fora da agenda, revisado pela Dra. Elisa em 02/11",
+      "status": "publicado em 04/12",
+      "formato": "carrossel"
     },
     {
       "data": "2026-12-05",
@@ -269,11 +269,11 @@
     {
       "data": "2026-12-07",
       "slot": "segunda",
-      "pilar": "Empresarial · Sucessão e holding rural",
+      "pilar": "Agronegócio · Trabalhista rural",
       "tipo": "Relevante",
-      "tema": "Fim de ano, reunião de família: o momento certo para falar de sucessão",
-      "origem": "item 45",
-      "status": "roteiro aprovado · produzir a arte",
+      "tema": "Falta de EPI pode gerar multa e até interdição da fazenda",
+      "origem": "item 27",
+      "status": "arte pronta · com a legenda · remarcado de 04/12",
       "formato": "estático"
     },
     {
@@ -301,18 +301,18 @@
       "slot": "sexta",
       "pilar": "Empresarial · Sucessão e holding rural",
       "tipo": "Relevante",
-      "tema": "Holding familiar x inventário: diferenças de custo, tempo e conflito",
-      "origem": "item 40",
+      "tema": "Fim de ano, reunião de família: o momento certo para falar de sucessão",
+      "origem": "item 45",
       "status": "roteiro aprovado · produzir a arte",
-      "formato": "carrossel"
+      "formato": "estático"
     },
     {
       "data": "2026-12-14",
       "slot": "segunda",
       "pilar": "Empresarial · Sucessão e holding rural",
       "tipo": "Relevante",
-      "tema": "Sem planejamento, a fazenda pode ser dividida ou vendida no inventário",
-      "origem": "item 39",
+      "tema": "Holding familiar x inventário: diferenças de custo, tempo e conflito",
+      "origem": "item 40",
       "status": "roteiro aprovado · produzir a arte",
       "formato": "carrossel"
     },
@@ -329,6 +329,16 @@
     {
       "data": "2026-12-18",
       "slot": "sexta",
+      "pilar": "Empresarial · Sucessão e holding rural",
+      "tipo": "Relevante",
+      "tema": "Sem planejamento, a fazenda pode ser dividida ou vendida no inventário",
+      "origem": "item 39",
+      "status": "roteiro aprovado · produzir a arte",
+      "formato": "carrossel"
+    },
+    {
+      "data": "2026-12-21",
+      "slot": "segunda",
       "pilar": "Empresarial · Sucessão e holding rural",
       "tipo": "Relevante",
       "tema": "Passo a passo para constituir uma holding rural com segurança jurídica",
