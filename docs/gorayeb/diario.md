@@ -1604,3 +1604,5 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 - Reunião de família: estático com a foto de uma mesa de café da família, sem rosto. Auxílio-doença: estático tipográfico, com o nome antigo riscado e o novo embaixo. Frase e apoio são dos roteiros, sem mudança. Nas legendas traduzi CAR, ITR e CID, e cada peça tem as notas de fonte no JSON. Mandei as duas pra revisão.
 - Ambiente novo: o repositório veio sem a pasta img/ (ela é ignorada pelo git), então as fotos antigas não estão aqui. As artes prontas estão em saida/ e não dependem delas.
 - A revisão aprovou os dois com ajustes, e apliquei todos. No auxílio, entrou o teto de 90 dias pelo atestado, a identificação no atestado e a doença do trabalho sem carência. Na reunião de família, 'metade do patrimônio' virou 'metade da herança', e a foto agora é uma mesa vazia na varanda (a anterior tinha rótulo de marca e gente de verdade). Os selos estão na cor da tabela. A regra 'o roteiro contra a fonte' foi pro formato-01.
+
+**06/12/2026** · Arte pronta, pelos commits da produção (5fd9ae1 e 94701ad, com a revisão de 05/12): auxílio-doença (09/12) e reunião de família (11/12).
