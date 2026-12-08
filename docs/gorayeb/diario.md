@@ -1615,3 +1615,4 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 - Pedido do Victor (terceira vez sobre espaçamento): tirei o @ do alto, separei 'Uma iniciativa...' numa linha só com respiro, a logo desceu longe dela, e abri mais espaço entre o nome do Dr. Gilberto e o 'FTG Advogados'.
 - Pedido do Victor: o rodapé voltou a ter a logo e o 'Uma iniciativa...' lado a lado, o bloco da data desceu pra baixo do aperto de mão e o resto ficou mais compacto.
 - Foto do Dr. Gilberto, enviada pelo Victor, no lugar da reunião do flyer. Nada passa por cima do rosto.
+- Pedido do Victor: foto com mais zoom no rosto e centralizada, ocupando mais da tela. O texto desceu inteiro, o nome do Dr. Gilberto ficou maior e em dourado, e a logo do rodapé foi pro pé da tela. Regra pra próxima: rodapé de stories mora embaixo, perto da borda, nunca colado no conteúdo.
