@@ -1606,3 +1606,7 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 - A revisão aprovou os dois com ajustes, e apliquei todos. No auxílio, entrou o teto de 90 dias pelo atestado, a identificação no atestado e a doença do trabalho sem carência. Na reunião de família, 'metade do patrimônio' virou 'metade da herança', e a foto agora é uma mesa vazia na varanda (a anterior tinha rótulo de marca e gente de verdade). Os selos estão na cor da tabela. A regra 'o roteiro contra a fonte' foi pro formato-01.
 
 **06/12/2026** · Arte pronta, pelos commits da produção (5fd9ae1 e 94701ad, com a revisão de 05/12): auxílio-doença (09/12) e reunião de família (11/12).
+
+### 08/12 · Stories da palestra do Dr. Gilberto (pedido da Dra. Elisa)
+
+- Stories informativo na IDV nova (`modelos/palestra-gilberto.html`), com a data em destaque, o tema, o nome do Dr. Gilberto e o local. Sem chamada de inscrição na arte, por causa da OAB. Plano do Victor: hoje a arte nossa, amanhã o repost da arte oficial com o link. Convite salvo em `referencias/`.
