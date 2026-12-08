@@ -1612,3 +1612,4 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 - Stories informativo na IDV nova (`modelos/palestra-gilberto.html`), com a data em destaque, o tema, o nome do Dr. Gilberto e o local. Sem chamada de inscrição na arte, por causa da OAB. Plano do Victor: hoje a arte nossa, amanhã o repost da arte oficial com o link. Convite salvo em `referencias/`.
 - Revisão aplicada: o horário foi pra caixa do evento, porque são quatro palestras no intervalo. Entrou a cidade, Uberlândia (MG), pela praça, e isso falta confirmar com a Dra. Elisa. O link fica só pro repost de amanhã.
 - Pedido do Victor: a foto da reunião, recortada do flyer oficial, foi pro alto do stories, sem o texto do flyer, e a data grande ficou sobre a foto.
+- Pedido do Victor (terceira vez sobre espaçamento): tirei o @ do alto, separei 'Uma iniciativa...' numa linha só com respiro, a logo desceu longe dela, e abri mais espaço entre o nome do Dr. Gilberto e o 'FTG Advogados'.
