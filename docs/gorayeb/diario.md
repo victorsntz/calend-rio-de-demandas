@@ -1610,3 +1610,4 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 ### 08/12 · Stories da palestra do Dr. Gilberto (pedido da Dra. Elisa)
 
 - Stories informativo na IDV nova (`modelos/palestra-gilberto.html`), com a data em destaque, o tema, o nome do Dr. Gilberto e o local. Sem chamada de inscrição na arte, por causa da OAB. Plano do Victor: hoje a arte nossa, amanhã o repost da arte oficial com o link. Convite salvo em `referencias/`.
+- Revisão aplicada: o horário foi pra caixa do evento, porque são quatro palestras no intervalo. Entrou a cidade, Uberlândia (MG), pela praça, e isso falta confirmar com a Dra. Elisa. O link fica só pro repost de amanhã.
