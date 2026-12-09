@@ -1624,3 +1624,4 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 
 **09/12/2026** · Pela produção: o EPI saiu em 07/12 sem legenda, porque a imagem foi renomeada e o .txt não foi junto. Regra nova: toda imagem sobe com um .txt de mesmo nome, e se o nome muda os dois mudam. A Dra. Elisa trocou o parágrafo do acidentário na legenda de 09/12; o .txt do Drive está velho e o Victor recebeu o novo pra trocar.
 - Pedido do Victor: o estático agora sai com a imagem e a legenda com o mesmo nome (ex.: ftg-09-12-auxilio-incapacidade.jpg + .txt). Refiz os zips de 07, 09 e 11/12 assim, e a regra foi pro formato-01.
+- 09/12: legenda do EPI (07/12) com o ajuste da Dra. Elisa: CA só pro EPI, chapéu/perneira/roupa como outros itens de proteção, saiu o reajuste anual, salário na interdição garantido pela CLT.
