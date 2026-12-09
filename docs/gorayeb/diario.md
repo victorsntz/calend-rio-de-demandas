@@ -1621,3 +1621,5 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 
 - O EPI saiu em 07/12 sem legenda: na pasta do Drive faltava o .txt de mesmo nome da imagem (a imagem foi renomeada de 04-12 pra 07-12 e a legenda não foi junto). Criei '07-12 ftg-epi.txt' na pasta e a regra foi pro formato-01.
 - Ajuste da Dra. Elisa no 09/12: o último parágrafo da legenda (o acidentário) virou o texto dela, que inclui o avulso e quem trabalha na roça com a família. O .txt do Drive precisa ser trocado pelo novo, porque não tenho como editar o conteúdo de lá.
+
+**09/12/2026** · Pela produção: o EPI saiu em 07/12 sem legenda, porque a imagem foi renomeada e o .txt não foi junto. Regra nova: toda imagem sobe com um .txt de mesmo nome, e se o nome muda os dois mudam. A Dra. Elisa trocou o parágrafo do acidentário na legenda de 09/12; o .txt do Drive está velho e o Victor recebeu o novo pra trocar.
