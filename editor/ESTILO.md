@@ -86,6 +86,11 @@ proporção 3:2. É a medida de entrega, em MP4.
 Também existe o perfil `youtube` (1920x1080) para quando o mesmo material virar
 vídeo de canal. O telão manda; o 16:9 é derivado.
 
+E o perfil `vertical` (1080x1920) para Reels, Stories e trend de rede social. Aqui
+a regra do "vídeo em pé não entra" vira o contrário: o material já nasce em pé.
+A zona segura (x de 60 a 1020, y de 220 a 1540) desconta o que o Instagram cobre
+no topo e embaixo. Título centralizado no alto, rodapé com o lugar acima do y 1540.
+
 ### Tipografia na tela
 
 | Peça | Tamanho | Peso |
@@ -307,6 +312,11 @@ cada um o que roubar (o princípio) e o que deixar (o visual que é dele).
 ## 8. Notas
 
 *Cresce a cada vídeo. Formato: data · vídeo · o que mudou e por quê.*
+
+- 09/dez/2026 · trend de Natal · entrou o perfil `vertical` (1080x1920) no
+  `estilo.json`, pra o fiscal conferir vídeo em pé. Nitidez de IA
+  (Real-ESRGAN) foi testada no material de WhatsApp e descartada: ela deforma
+  rosto pequeno de multidão. Fica o aumento clássico com nitidez leve.
 
 - 20/out/2026 · créditos da confraternização · peça nova no kit: créditos de fim
   de filme, com 396 colaboradores. A regra que saiu daqui é a de velocidade:

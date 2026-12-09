@@ -26,7 +26,7 @@ export const estilo = JSON.parse(readFileSync(join(R, "estilo.json"), "utf8"));
 
 export function formato(nome = "telao") {
   const f = estilo.formatos[nome];
-  if (!f) throw new Error(`formato desconhecido: ${nome}. Use telao ou youtube.`);
+  if (!f) throw new Error(`formato desconhecido: ${nome}. Use telao, youtube ou vertical.`);
   return f;
 }
 

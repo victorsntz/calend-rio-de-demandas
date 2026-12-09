@@ -209,6 +209,62 @@
         "minimoNaTela": 1.2,
         "respiroDepoisDaFrase": 0.4
       }
+    },
+    "vertical": {
+      "_leia": "Reels, Stories e status: 1080x1920 em pé. A zona segura desconta o que o Instagram cobre (topo, legenda e botões).",
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "video": "libx264",
+      "audio": "aac",
+      "cores": "bt709",
+      "zonaSegura": {
+        "x1": 60,
+        "x2": 1020,
+        "y1": 220,
+        "y2": 1540
+      },
+      "legenda": {
+        "tamanhoMin": 40,
+        "tamanhoMax": 46,
+        "linhasMax": 2,
+        "palavrasPorVez": [
+          4,
+          8
+        ],
+        "faixaY": [
+          1290,
+          1420
+        ],
+        "alinhamento": "centro"
+      },
+      "titulo": {
+        "tamanhoMin": 70,
+        "tamanhoMax": 80,
+        "alinhamento": "centro",
+        "margemLateral": 70,
+        "escurecerBase": 0.55
+      },
+      "cartela": {
+        "tamanhoMin": 110,
+        "tamanhoMax": 132
+      },
+      "linhaDoTempo": {
+        "y": 1477,
+        "espessura": 2,
+        "raioPonto": 7,
+        "raioPontoAtivo": 13,
+        "recuoLateral": 252
+      },
+      "marca": {
+        "altura": 96,
+        "canto": "superior-direito"
+      },
+      "ritmo": {
+        "marcoHistorico": 3,
+        "minimoNaTela": 1.2,
+        "respiroDepoisDaFrase": 0.4
+      }
     }
   },
   "legenda": {
