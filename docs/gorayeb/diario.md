@@ -1616,3 +1616,8 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 - Pedido do Victor: o rodapé voltou a ter a logo e o 'Uma iniciativa...' lado a lado, o bloco da data desceu pra baixo do aperto de mão e o resto ficou mais compacto.
 - Foto do Dr. Gilberto, enviada pelo Victor, no lugar da reunião do flyer. Nada passa por cima do rosto.
 - Pedido do Victor: foto com mais zoom no rosto e centralizada, ocupando mais da tela. O texto desceu inteiro, o nome do Dr. Gilberto ficou maior e em dourado, e a logo do rodapé foi pro pé da tela. Regra pra próxima: rodapé de stories mora embaixo, perto da borda, nunca colado no conteúdo.
+
+### 09/12 · EPI sem legenda e ajuste da Dra. Elisa no 09/12
+
+- O EPI saiu em 07/12 sem legenda: na pasta do Drive faltava o .txt de mesmo nome da imagem (a imagem foi renomeada de 04-12 pra 07-12 e a legenda não foi junto). Criei '07-12 ftg-epi.txt' na pasta e a regra foi pro formato-01.
+- Ajuste da Dra. Elisa no 09/12: o último parágrafo da legenda (o acidentário) virou o texto dela, que inclui o avulso e quem trabalha na roça com a família. O .txt do Drive precisa ser trocado pelo novo, porque não tenho como editar o conteúdo de lá.

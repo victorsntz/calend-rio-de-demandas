@@ -437,3 +437,11 @@ O erro que a Dra. Elisa mais pega é a condição ou a palavra exata que some qu
 - **A exceção inteira:** quando a lei lista três casos, a peça traz os três ou não cita nenhum.
 - **Foto:** sem rótulo de marca legível e sem gente identificável sem autorização.
 - **Selo:** na cor da tabela acima.
+
+## Toda arte sobe com a legenda do lado (09/12)
+
+O estático do EPI foi postado em 07/12 sem legenda. O zip tinha a legenda, mas na pasta do Drive a imagem ficou sozinha: ela foi renomeada de 04-12 pra 07-12 e o .txt de mesmo nome nunca foi criado. O portal só acha a legenda pelo arquivo de mesmo nome (`07-12 ftg-epi.jpg` + `07-12 ftg-epi.txt`).
+
+- Toda imagem que sobe pro Drive leva um .txt com **o mesmo nome**, na mesma pasta.
+- Mudou a data ou o nome da imagem: muda o do .txt junto.
+- Antes de dar a semana como pronta, confere a pasta: cada .jpg com o seu .txt.
