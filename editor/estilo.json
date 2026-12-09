@@ -218,6 +218,7 @@
       "video": "libx264",
       "audio": "aac",
       "cores": "bt709",
+      "laco": false,
       "zonaSegura": {
         "x1": 60,
         "x2": 1020,

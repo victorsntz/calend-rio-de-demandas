@@ -84,7 +84,9 @@ if (arquivo && existsSync(arquivo)) {
       const luma = (c) => 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
       const salto = Math.abs(luma(A_) - luma(B_));
       const azulNosDois = A_[2] > A_[0] + 8 && B_[2] > B_[0] + 8;
-      if (salto > 28) {
+      if (salto > 28 && F.laco === false) {
+        cuidado("loop", `a volta salta ${salto.toFixed(0)} de brilho. Em rede social o vídeo recomeça sozinho e essa emenda é o recomeço; no telão seria erro.`);
+      } else if (salto > 28) {
         erro("loop", `a volta salta ${salto.toFixed(0)} de brilho entre o último quadro e o primeiro. No telão isso pisca.`);
       } else if (!azulNosDois) {
         cuidado("loop", "uma das pontas não é azul. A emenda vai aparecer.");

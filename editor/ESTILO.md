@@ -90,6 +90,8 @@ E o perfil `vertical` (1080x1920) para Reels, Stories e trend de rede social. Aq
 a regra do "vídeo em pé não entra" vira o contrário: o material já nasce em pé.
 A zona segura (x de 60 a 1020, y de 220 a 1540) desconta o que o Instagram cobre
 no topo e embaixo. Título centralizado no alto, rodapé com o lugar acima do y 1540.
+Vídeo em pé não precisa fechar em laço: o Reels recomeça sozinho e a emenda
+brilhante vira aviso, não reprovação.
 
 ### Tipografia na tela
 
@@ -317,6 +319,9 @@ cada um o que roubar (o princípio) e o que deixar (o visual que é dele).
   `estilo.json`, pra o fiscal conferir vídeo em pé. Nitidez de IA
   (Real-ESRGAN) foi testada no material de WhatsApp e descartada: ela deforma
   rosto pequeno de multidão. Fica o aumento clássico com nitidez leve.
+- 09/dez/2026 · trend de Natal · no perfil `vertical` o laço deixou de ser
+  obrigatório (`"laco": false`). O vídeo abre no pátio e fecha no cartão azul,
+  e a rede social já trata o recomeço.
 
 - 20/out/2026 · créditos da confraternização · peça nova no kit: créditos de fim
   de filme, com 396 colaboradores. A regra que saiu daqui é a de velocidade:
