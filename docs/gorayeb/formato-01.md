@@ -445,3 +445,7 @@ O estático do EPI foi postado em 07/12 sem legenda. O zip tinha a legenda, mas 
 - Toda imagem que sobe pro Drive leva um .txt com **o mesmo nome**, na mesma pasta.
 - Mudou a data ou o nome da imagem: muda o do .txt junto.
 - Antes de dar a semana como pronta, confere a pasta: cada .jpg com o seu .txt.
+
+## Estático: imagem e legenda com o mesmo nome (09/12)
+
+Pedido do Victor: todo estático sai com a imagem e a legenda nomeadas, e com **exatamente o mesmo nome**, não só a pasta. Ex.: `ftg-09-12-auxilio-incapacidade.jpg` + `ftg-09-12-auxilio-incapacidade.txt`. Nada de `01.jpg` e `legenda.txt` em estático. As notas de fonte ficam no `notas-de-fonte.txt`, que é pra Dra. Elisa e não sobe pra pasta do portal.
