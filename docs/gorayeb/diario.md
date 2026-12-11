@@ -1627,3 +1627,4 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 - 09/12: legenda do EPI (07/12) com o ajuste da Dra. Elisa: CA só pro EPI, chapéu/perneira/roupa como outros itens de proteção, saiu o reajuste anual, salário na interdição garantido pela CLT.
 
 **09/12/2026, conferência** · Instagram barrado. EPI marcado como publicado em 07/12 pelo aviso da produção de hoje.
+- 11/12: placa de mesa "Cobramos consulta" (20x20 cm, pedida pra mandar ao TED) refeita na IDV nova: modelos/placa-cobramos-consulta.html, logo em vetor tirada do timbrado (assets/simbolo-ftg.svg).
