@@ -1631,3 +1631,4 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 - 11/12: placa ganhou a faixa com a fachada (gorayeb(202).jpg do banco FOTOS GORAYEB, cortada na entrada, sem a logo antiga do telhado). Foto em img/fachada-entrada-faixa.jpg (img/ fica fora do git).
 - 11/12: placa trocou a fachada pela águia (gorayeb(230).jpg), em coluna vertical à direita, a pedido do Victor.
 - 11/12: placa rediagramada pra fechar o vazio: nota da OAB desceu pra coluna creme, faixa verde ficou só com a logo deitada e a subseção.
+- 11/12: logo da placa estava com a ponta do chifre esquerdo cortada (recorte do vetor curto). assets/simbolo-ftg.svg corrigido pela caixa real do desenho.
