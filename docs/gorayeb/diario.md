@@ -1632,3 +1632,10 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 - 11/12: placa trocou a fachada pela águia (gorayeb(230).jpg), em coluna vertical à direita, a pedido do Victor.
 - 11/12: placa rediagramada pra fechar o vazio: nota da OAB desceu pra coluna creme, faixa verde ficou só com a logo deitada e a subseção.
 - 11/12: logo da placa estava com a ponta do chifre esquerdo cortada (recorte do vetor curto). assets/simbolo-ftg.svg corrigido pela caixa real do desenho.
+
+**11/12/2026 · semana de 14 a 18/12 produzida**
+
+- 14/12 holding x inventário (C1, F1), 16/12 salário-maternidade rural (C4 em HTML, F3) e 18/12 fazenda no inventário (C2, desenho do condomínio, F1). Capas e telas em HTML em `modelos/sucessao-capas.html` e `modelos/salario-maternidade.html`.
+- Roteiro contra a fonte mudou duas coisas: no salário-maternidade, o INSS não exige mais os 10 meses (IN 188/2025 e Portaria DIRBEN 1.301/2025, cumprindo a ADI 2.110), e o aborto não criminoso entrou com as duas semanas. Na holding, a frase dos cinco anos ficou como a lei diz (bens integralizados há menos de cinco anos, valor venal atualizado; Lei 14.941, art. 5º, §2º). ITCD segue 5%: PL 2.881/2024 ainda sem relator na FFO.
+- 18/12: exceção inteira do CC 2.019 (meação do cônjuge) e do 1.322 (preferência em igualdade de oferta).
+- Fotos novas do Pinterest no img/ com crédito no _creditos-pinterest.tsv.

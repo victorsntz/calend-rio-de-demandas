@@ -1,0 +1,109 @@
+{
+ "id": "holding-x-inventario",
+ "idv": 2,
+ "titulo": "Holding familiar x inventário: diferenças de custo, tempo e conflito",
+ "nota": "Post de 14/12. Roteiro aprovado pela Dra. Elisa (linha editorial de dezembro, agro_sucessao.py). Capa C1 (foto em cartão) em HTML (modelos/sucessao-capas.html, #hold1), selo de Área Empresarial. Foto em 4 telas, tabela inventário x holding, fecho F1. Alíquota do ITCD reconferida em 11/12/2026.",
+ "legenda_instagram": "HOLDING OU INVENTÁRIO? OS DOIS CUSTAM. MUDA QUANDO SE PAGA, QUANTO TEMPO LEVA E QUEM DECIDE.\n\nO inventário é o caminho de quem não planejou. Ele deve ser aberto em até dois meses depois do falecimento. Se todos os herdeiros concordam e têm advogado, pode ser feito em cartório. Desde 2024, o Conselho Nacional de Justiça permite o inventário em cartório mesmo com herdeiro menor ou incapaz, desde que a parte dele fique em fração de todos os bens e o Ministério Público concorde. Se há briga, o caminho é a Justiça.\n\nEm Minas, o ITCD, imposto sobre a herança, é de 5% e vence em 180 dias do falecimento. Pago em até 90 dias, com a declaração de bens entregue, tem desconto de 15%. A reforma tributária obriga os estados a adotar alíquotas progressivas, e o projeto mineiro ainda está na Assembleia. Até ele ser aprovado e entrar em vigor, vale a alíquota de hoje.\n\nNa holding familiar, a família organiza a sucessão em vida. Os bens entram como capital de uma empresa da família, e os pais doam as quotas aos filhos com reserva de usufruto. Quando os pais falecem, as quotas já estão com os filhos. A holding também paga imposto: a doação das quotas paga ITCD, e o valor dos imóveis que passar do capital social paga ITBI.\n\nA diferença que mais pesa costuma ser o conflito. No inventário, a divisão é discutida no luto. Na holding, ela é combinada em vida, no contrato social e no acordo de sócios. O que ficar fora da empresa ainda passa por inventário.\n\nHolding não serve para toda família. Ela exige contador e manutenção todo ano, e depende do patrimônio, das dívidas e de quem vai tocar a fazenda. Marque aqui quem está pesando essa decisão.\n\nFontes: CPC, arts. 610 e 611; CNJ, Resolução 35/2007, art. 12-A; Lei estadual 14.941/2003, arts. 5º, 10 e 13; Decreto estadual 43.981/2005, arts. 23 e 26; Código Civil, arts. 544, 1.390 e 1.410; Constituição Federal, art. 156, §2º, I; STF, Tema 796.",
+ "slides": [
+  {
+   "tipo": "capa-tipo",
+   "titulo": "capa em HTML (modelos/sucessao-capas.html, #hold1)"
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/nelore-pasto-serra.jpg",
+   "veu": "verde",
+   "foco": "center 55%",
+   "tese": "O inventário é o caminho\nde quem não planejou.",
+   "texto": "Deve ser aberto em até dois meses depois do falecimento.\nSe todos concordam e têm advogado, pode ser feito em cartório.\nSe há briga, vai para a Justiça."
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/chave-antiga-mao.jpg",
+   "veu": "marrom",
+   "foco": "center 45%",
+   "tese": "No cartório, é mais simples.\nMas exige acordo.",
+   "texto": "Desde 2024, o CNJ, o Conselho Nacional de Justiça, permite inventário em cartório mesmo com herdeiro menor ou incapaz.\nA parte dele fica em fração de todos os bens, e o Ministério Público precisa concordar."
+  },
+  {
+   "tipo": "cifra",
+   "fundo": "creme",
+   "escala": "gigante",
+   "centro": true,
+   "etiqueta": "O imposto",
+   "numero": "5%",
+   "leitura": "de ITCD em Minas,\no imposto sobre a herança",
+   "texto": "Vence em 180 dias do falecimento.\nPago em até 90 dias, com a declaração de bens entregue, tem desconto de 15%.\nDepois do prazo, vêm multa e juros.",
+   "fonte": "Lei estadual 14.941/2003 e Decreto 43.981/2005"
+  },
+  {
+   "tipo": "corpo-foto",
+   "foto": "../img/maos-idosas-assinando.jpg",
+   "foco": "center 50%",
+   "titulo": "A holding organiza\nem vida.",
+   "paragrafos": [
+    "Os bens entram como capital de uma empresa da família, e os pais doam as quotas aos filhos com reserva de usufruto.",
+    "Quando os pais falecem, as quotas já estão com os filhos e o usufruto se encerra."
+   ]
+  },
+  {
+   "tipo": "tese",
+   "fundo": "bordo",
+   "tese": "A holding também\npaga imposto.",
+   "texto": "A doação das quotas paga ITCD.\nEm Minas, se os bens entraram na empresa há menos de cinco anos, a base não fica abaixo do valor venal atualizado deles.\nE o valor dos imóveis que passar do capital social paga ITBI, o imposto de transmissão de imóveis."
+  },
+  {
+   "tipo": "figura",
+   "figura": "tabela",
+   "fundo": "offwhite",
+   "titulo": "Regra combinada antes\nevita briga depois.",
+   "colunas": [
+    "Inventário",
+    "Holding"
+   ],
+   "realce": "b",
+   "linhas": [
+    {
+     "criterio": "Quando se divide",
+     "a": "depois do falecimento, no luto",
+     "b": "em vida, com os pais"
+    },
+    {
+     "criterio": "Onde fica a regra",
+     "a": "na partilha",
+     "b": "no contrato social e no acordo de sócios"
+    },
+    {
+     "criterio": "Sem acordo",
+     "a": "o juiz decide",
+     "b": "vale o que foi assinado"
+    }
+   ],
+   "legenda": "O que ficar fora da empresa ainda passa por inventário.",
+   "fonte": "Código Civil e CPC",
+   "alt": "Tabela comparando inventário e holding"
+  },
+  {
+   "tipo": "fecho",
+   "textura": "listras",
+   "sintese": "Holding não serve\npara toda família.",
+   "paragrafos": [
+    "Ela exige contador e manutenção todo ano, e depende do patrimônio, das dívidas e de quem vai tocar a fazenda."
+   ],
+   "salvar": "*Salve este carrossel* e marque quem está pesando essa decisão."
+  }
+ ],
+ "notas": [
+  "Inventário aberto em até dois meses do falecimento: CPC (Lei 13.105/2015), art. 611, publicado no DOU em 17/03/2015. https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+  "Inventário em cartório quando todos são capazes e concordes, com advogado; havendo litígio, judicial: CPC, art. 610, §§1º e 2º.",
+  "Inventário em cartório com herdeiro menor ou incapaz, com a parte dele em fração ideal de cada bem e manifestação favorável do Ministério Público: CNJ, Resolução 35/2007, art. 12-A, incluído pela Resolução 571, de 26/08/2024. https://atos.cnj.jus.br/atos/detalhar/179",
+  "ITCD de 5% em Minas: Lei estadual 14.941/2003, art. 10 (texto consolidado da ALMG, atualizado em 15/12/2025). https://www.almg.gov.br/legislacao-mineira/texto/LEI/14941/2003/",
+  "Prazo de 180 dias na herança: Lei 14.941/2003, art. 13, I; Decreto estadual 43.981/2005, art. 26, I.",
+  "Desconto de 15% se pago em até 90 dias, condicionado à entrega da Declaração de Bens e Direitos no mesmo prazo: Decreto 43.981/2005, art. 23 e §1º (texto consolidado da ALMG, atualizado em 10/06/2026). https://www.almg.gov.br/legislacao-mineira/texto/DEC/43981/2005/",
+  "ITCD progressivo ainda não aprovado em Minas: PL 2.881/2024, com a emenda do governo da Mensagem 254/2026, aguardando relator na Comissão de Fiscalização Financeira e Orçamentária da ALMG em 11/12/2026. https://www.almg.gov.br/projetos-de-lei/PL/2881/2024",
+  "Doação com reserva de usufruto e fim do usufruto com a morte do usufrutuário: Código Civil (Lei 10.406/2002), arts. 1.390 e 1.410, I.",
+  "Base do ITCD na doação de quotas quando o capital foi integralizado com bens há menos de cinco anos, não inferior ao valor venal atualizado dos bens: Lei 14.941/2003, art. 5º, §2º, na redação da Lei 20.824/2013; Decreto 43.981/2005, art. 13, §4º.",
+  "ITBI sobre o valor dos imóveis que exceder o capital social a integralizar: Constituição Federal, art. 156, §2º, I; STF, Tema 796 (RE 796.376), julgado em 05/08/2020.",
+  "O que fica fora da empresa passa por inventário: CPC, art. 610; Código Civil, art. 1.784."
+ ]
+}
