@@ -322,6 +322,9 @@ cada um o que roubar (o princípio) e o que deixar (o visual que é dele).
 - 09/dez/2026 · trend de Natal · no perfil `vertical` o laço deixou de ser
   obrigatório (`"laco": false`). O vídeo abre no pátio e fecha no cartão azul,
   e a rede social já trata o recomeço.
+- 11/dez/2026 · trend de Natal (horizontal) · o perfil `youtube` também
+  deixou de exigir laço (`"laco": false`). O YouTube não recomeça o vídeo
+  sozinho; quem roda em laço é o telão, que tem perfil próprio.
 
 - 20/out/2026 · créditos da confraternização · peça nova no kit: créditos de fim
   de filme, com 396 colaboradores. A regra que saiu daqui é a de velocidade:
