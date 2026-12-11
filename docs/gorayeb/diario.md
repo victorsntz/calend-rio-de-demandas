@@ -1641,3 +1641,5 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 - Fotos novas do Pinterest no img/ com crédito no _creditos-pinterest.tsv.
 - Revisão de 11/12 aplicada nas três: foto nova na tela 5 da holding (a das mãos tinha cara de IA) e LC 227/2026 na avaliação das quotas (artigo a confirmar com a Dra. Elisa); no salário-maternidade, "desde julho de 2025, para pedidos desde abril de 2024", quem teve o pedido negado pode pedir de novo, e o valor sem o número de 2026; no 18/12, "metade da herança" e arrendamento pela maioria (CC 1.323 e 1.325), a confirmar com a Dra. Elisa antes de subir.
 - Padrão: "metade do patrimônio" no lugar de "metade da herança" veio do roteiro aprovado duas vezes (11/12 e 18/12). Em agro_sucessao.py ainda aparece nas peças de 07/12 e na tela Caminhos; buscar antes da próxima peça de sucessão.
+
+**11/12/2026** · Arte pronta, pelos commits da produção (f780c6a e ca29283, com revisão): holding x inventário (14/12), salário-maternidade (16/12) e fazenda no inventário (18/12). ITCD de Minas reconferido pela produção: segue 5%, o PL 2.881/2024 está sem relator. Pendência fechada.
