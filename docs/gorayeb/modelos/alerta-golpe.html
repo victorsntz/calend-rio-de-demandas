@@ -1,0 +1,113 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Arvo;src:url(file:///home/user/calendario/docs/gorayeb/fontes/arvo/Arvo-Regular.ttf);font-weight:400}
+@font-face{font-family:HN;src:url(file:///home/user/calendario/docs/gorayeb/fontes/helvetica/HelveticaNeueLight.otf);font-weight:300}
+@font-face{font-family:HN;src:url(file:///home/user/calendario/docs/gorayeb/fontes/helvetica/HelveticaNeueRoman.otf);font-weight:400}
+@font-face{font-family:HN;src:url(file:///home/user/calendario/docs/gorayeb/fontes/helvetica/HelveticaNeueMedium.otf);font-weight:500}
+@font-face{font-family:HN;src:url(file:///home/user/calendario/docs/gorayeb/fontes/helvetica/HelveticaNeueBold.otf);font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0} body{background:#777;font-family:HN}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;margin:20px;background:#12160f;color:#ebe3c8}
+.s.st{height:1920px}
+.s::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;mix-blend-mode:overlay;z-index:9;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.claro{background:#e9e1c6;color:#1b2316}.claro::after{mix-blend-mode:multiply;opacity:.14}
+.arroba{position:absolute;top:70px;left:86px;font:400 26px Arvo;z-index:3}
+.st .arroba{top:150px}
+.alerta{display:inline-flex;align-items:center;gap:14px;font:700 24px HN;letter-spacing:.16em;text-transform:uppercase;padding:14px 22px;border-radius:10px;background:#a8321a;color:#fff}
+.alerta svg{flex:none}
+.bloco{position:absolute;left:86px;right:86px;z-index:3}
+h1{font:300 74px/1.04 HN;letter-spacing:-.04em;margin-top:30px}
+h1 b{display:block;font-weight:700;color:#b8943d}
+.claro h1 b{color:#63260f}
+.txt{font:300 31px/1.42 HN;margin-top:26px}
+.txt b{font-weight:700}
+.pe{position:absolute;left:86px;right:86px;bottom:66px;display:flex;justify-content:space-between;align-items:center;z-index:3}
+.pe img{height:56px}
+.desl{display:flex;align-items:center;gap:14px;font:400 26px HN}
+.desl i{width:42px;height:42px;border-radius:10px;background:#b8943d;display:flex;align-items:center;justify-content:center}
+/* conversa */
+.chat{position:absolute;left:150px;right:150px;top:640px;background:#1d241a;border:1.5px solid rgba(235,227,200,.18);border-radius:30px;padding:30px 32px 38px;transform:rotate(-2deg)}
+.chat .cab{display:flex;align-items:center;gap:18px;padding-bottom:22px;border-bottom:1px solid rgba(235,227,200,.15)}
+.chat .av{width:66px;height:66px;border-radius:50%;background:#55604c;display:flex;align-items:center;justify-content:center}
+.chat .nm{font:700 27px HN}.chat .nu{font:400 21px HN;opacity:.6;margin-top:4px}
+.bal{background:#2c3527;border-radius:6px 22px 22px 22px;padding:20px 24px;font:400 27px/1.38 HN;margin-top:22px;max-width:100%}
+.carimbo{position:absolute;right:-30px;bottom:-40px;border:6px solid #c0391e;color:#c0391e;font:700 74px HN;letter-spacing:.08em;padding:6px 26px;border-radius:14px;transform:rotate(-14deg);background:rgba(18,22,15,.75)}
+/* listas */
+.sec{font:700 22px HN;letter-spacing:.16em;text-transform:uppercase;color:#8a6c22;margin-top:44px}
+.it{display:flex;gap:22px;align-items:flex-start;font:400 33px/1.38 HN;margin-top:30px}
+.it .ic{flex:none;width:44px;height:44px;border-radius:50%;background:#63260f;display:flex;align-items:center;justify-content:center;margin-top:-2px}
+.box{margin-top:50px;background:#1b2316;color:#ebe3c8;border-radius:22px;padding:34px 38px}
+.box .t{font:700 40px/1.2 HN}
+.box .t b{color:#b8943d}
+.tel{font:700 78px HN;letter-spacing:-.02em;color:#b8943d;margin-top:14px}
+.box p{font:300 27px/1.4 HN;margin-top:10px;opacity:.92}
+.num{flex:none;width:54px;height:54px;border-radius:50%;background:#b8943d;color:#1b2316;font:700 26px HN;display:flex;align-items:center;justify-content:center}
+.passo{display:flex;gap:24px;align-items:center;font:400 34px/1.35 HN;margin-top:36px}
+.passo b{font-weight:700}
+.comp{position:absolute;left:86px;right:86px;bottom:150px;font:400 28px/1.4 HN;border-top:1px solid rgba(235,227,200,.25);padding-top:26px}
+.comp b{color:#b8943d}
+.golpe{font:700 283px/.82 HN;letter-spacing:-.05em;color:#d2492a;margin:34px 0 0 -14px}
+.h1g{font-size:52px;margin-top:40px;line-height:1.1}
+.chat2{left:auto;right:86px;width:600px;top:905px;transform:rotate(-3deg);padding:24px 26px 30px;opacity:.95}
+.chat2 .bal{font-size:24px}
+.xis{position:absolute;right:-26px;top:-26px;width:76px;height:76px;border-radius:50%;background:#d2492a;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+</style></head><body>
+
+<!-- 1 -->
+<div class="s" id="g1"><div class="arroba">@ftgadvogados_</div>
+ <div class="bloco" style="top:150px">
+  <span class="alerta"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M12 3 L22 20 H2 Z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 10 V14" stroke="#fff" stroke-width="2.4"/><circle cx="12" cy="17" r="1.3" fill="#fff"/></svg>Alerta</span>
+  <div class="golpe">GOLPE</div>
+  <h1 class="h1g">Alguém está se passando pelo<b>Dr. Fernando Torbay Gorayeb.</b></h1>
+  <p class="txt">Dizem que <b>"saiu a sentença"</b> ou que<br><b>"há valores a receber"</b> no seu processo.</p>
+ </div>
+ <div class="chat chat2">
+  <div class="cab"><span class="av"><svg width="34" height="34" viewBox="0 0 24 24"><circle cx="12" cy="9" r="4.2" fill="#8d9683"/><path d="M4 21 Q12 12 20 21" fill="#8d9683"/></svg></span><div><div class="nm">Dr. Fernando</div><div class="nu">número desconhecido</div></div></div>
+  <div class="bal">Saiu a sentença do seu processo.<br>Para liberar, pague as custas por Pix.</div>
+  <span class="xis"><svg width="46" height="46" viewBox="0 0 20 20"><path d="M5 5 L15 15 M15 5 L5 15" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg></span>
+ </div>
+ <div class="pe"><img src="file:///home/user/calendario/docs/gorayeb/assets/logo-horizontal-claro.png"><span class="desl">Deslize <i><svg width="18" height="18" viewBox="0 0 20 20"><path d="M7 3 L14 10 L7 17" fill="none" stroke="#1b2316" stroke-width="3.5"/></svg></i></span></div>
+</div>
+
+<!-- 2 -->
+<div class="s claro" id="g2"><div class="arroba">@ftgadvogados_</div>
+ <div class="bloco" style="top:150px">
+  <span class="alerta" style="background:#63260f">Como o golpe funciona</span>
+  <div class="it"><span class="ic"><svg width="22" height="22" viewBox="0 0 20 20"><path d="M4 4 H16 V16 H4 Z M7 8 H13 M7 12 H11" fill="none" stroke="#ebe3c8" stroke-width="2"/></svg></span><span>Usam informações públicas dos processos,<br>como nome das partes, número e vara,<br>para parecer confiáveis.</span></div>
+  <div class="it"><span class="ic"><svg width="22" height="22" viewBox="0 0 20 20"><path d="M10 3 V17 M14 6 Q14 4 10 4 Q6 4 6 7 Q6 10 10 10 Q14 10 14 13 Q14 16 10 16 Q6 16 6 14" fill="none" stroke="#ebe3c8" stroke-width="2"/></svg></span><span>Depois pedem dinheiro para "liberar" o valor: taxas, custas, impostos, "alvará" ou "honorários adiantados".</span></div>
+  <div class="box"><div class="t">Nunca pedimos Pix, depósito<br>ou taxa <b>para liberar valores de processo.</b></div></div>
+  <p class="sec">Nosso único número oficial</p>
+  <div class="tel" style="color:#63260f">(34) 3246-0017</div>
+  <p class="txt" style="margin-top:12px">Mensagem de qualquer outro número, mesmo<br>com a nossa foto, não é nossa.</p>
+ </div>
+ <div class="pe" style="justify-content:flex-end"><span class="desl">Deslize <i><svg width="18" height="18" viewBox="0 0 20 20"><path d="M7 3 L14 10 L7 17" fill="none" stroke="#1b2316" stroke-width="3.5"/></svg></i></span></div>
+</div>
+
+<!-- 3 -->
+<div class="s" id="g3"><div class="arroba">@ftgadvogados_</div>
+ <div class="bloco" style="top:150px">
+  <span class="alerta">Recebeu contato suspeito?</span>
+  <h1 style="font-size:72px">Não responda, não pague<b>e não clique em links.</b></h1>
+  <p class="txt">Ligue para o escritório e confirme.</p>
+  <p class="sec" style="color:#b8943d;margin-top:64px">Se você já fez algum pagamento</p>
+  <div class="passo"><span class="num">1</span><span>Ligue na hora para o seu banco e peça<br>a devolução pelo <b>MED</b>, o Mecanismo<br>Especial de Devolução do Pix</span></div>
+  <div class="passo"><span class="num">2</span><span>Registre um <b>boletim de ocorrência</b> (pode ser on-line)</span></div>
+  <div class="passo"><span class="num">3</span><span>Avise o nosso escritório: <b>(34) 3246-0017</b></span></div>
+ </div>
+ <p class="comp"><b>Compartilhe com amigos e familiares.</b><br>Informação é a melhor proteção.</p>
+ <div class="pe"><img src="file:///home/user/calendario/docs/gorayeb/assets/logo-horizontal-claro.png"></div>
+</div>
+
+<!-- stories -->
+<div class="s st" id="gst"><div class="arroba">@ftgadvogados_</div>
+ <div class="bloco" style="top:340px">
+  <span class="alerta" style="font-size:30px"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M12 3 L22 20 H2 Z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 10 V14" stroke="#fff" stroke-width="2.4"/><circle cx="12" cy="17" r="1.3" fill="#fff"/></svg>Golpe</span>
+  <h1 style="font-size:90px">Estão usando o nome do<b>Dr. Fernando Torbay<br>Gorayeb.</b></h1>
+  <p class="txt" style="font-size:40px">Dizem que <b>"saiu a sentença"</b><br>e pedem pagamento.</p>
+  <div class="box" style="margin-top:80px;padding:44px 46px;background:#1d241a;border:1.5px solid rgba(184,148,61,.5)"><div class="t" style="font-size:48px">Não pedimos Pix nem taxas<br><b>para liberar valores.</b></div></div>
+  <p class="sec" style="color:#b8943d;margin-top:90px;font-size:28px">Número oficial</p>
+  <div class="tel" style="font-size:100px">(34) 3246-0017</div>
+  <p class="txt" style="font-size:40px">Na dúvida, ligue e confirme antes<br>de pagar qualquer coisa.</p>
+ </div>
+ <div class="pe" style="bottom:200px"><img src="file:///home/user/calendario/docs/gorayeb/assets/logo-horizontal-claro.png"></div>
+</div>
+</body></html>

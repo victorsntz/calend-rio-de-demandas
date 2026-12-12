@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:H;src:url(../fontes/helvetica/HelveticaNeueBold.otf);font-weight:700}
+@font-face{font-family:H;src:url(../fontes/helvetica/HelveticaNeueBlack.otf);font-weight:900}
+@font-face{font-family:H;src:url(../fontes/helvetica/HelveticaNeueRoman.otf);font-weight:400}
+@font-face{font-family:H;src:url(../fontes/helvetica/HelveticaNeueLight.otf);font-weight:300}
+@font-face{font-family:H;src:url(../fontes/helvetica/HelveticaNeueMedium.otf);font-weight:500}
+@page{size:206mm 206mm;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:206mm;height:206mm}
+body{font-family:H;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#placa{position:relative;width:206mm;height:206mm;overflow:hidden;background:#e9e1c6}
+.foto{position:absolute;right:0;top:0;width:82mm;height:162mm;background:url(../img/aguia-coluna.jpg) center/cover no-repeat}
+.col{position:absolute;left:18mm;width:100mm;top:20mm;bottom:58mm;display:flex;flex-direction:column;justify-content:space-between}
+h1{font-weight:900;color:#12160f;font-size:16.2mm;line-height:.92;letter-spacing:-.45mm;text-transform:uppercase}
+.fio{width:24mm;height:1.2mm;background:#b8943d;margin:9mm 0 8mm}
+.sub{font-weight:400;color:#12160f;font-size:6.4mm;line-height:1.26;letter-spacing:-.1mm}
+.nota{color:#12160f;font-size:3.05mm;line-height:1.45;border-top:.35mm solid #12160f;padding-top:4mm}
+.nota b{display:block;font-weight:700;font-size:3.3mm;letter-spacing:.3mm;text-transform:uppercase;margin-bottom:1.4mm;color:#63260f}
+.base{position:absolute;left:0;right:0;bottom:0;height:44mm;background:#12160f;padding:0 18mm 3mm;display:flex;align-items:center;justify-content:space-between}
+.marca{display:flex;align-items:center;gap:6mm}
+.marca img{width:31.5mm;display:block}
+.marca span{font-weight:700;color:#e9e1c6;font-size:5.2mm;letter-spacing:1.1mm;padding-top:5mm}
+.oab{color:#e9e1c6;text-align:right;font-size:3.2mm;line-height:1.45;opacity:.85;padding-top:5mm}
+</style></head><body>
+<div id="placa">
+ <div class="foto"></div>
+ <div class="col">
+  <div>
+   <h1>Cobramos<br>consulta</h1>
+   <div class="fio"></div>
+   <p class="sub">Toda causa exige<br>do advogado muito estudo,<br>trabalho e dedicação.</p>
+  </div>
+  <p class="nota"><b>Recomendação da OAB</b>Este escritório segue a recomendação<br>do Código de Ética da OAB, cobrando consultas,<br>de acordo com os arts. 9º e 122<br>da Resolução CP nº 01/15 da OAB/MG.</p>
+ </div>
+ <div class="base">
+  <div class="marca"><img src="../assets/simbolo-ftg.svg"><span>ADVOGADOS</span></div>
+  <p class="oab">OAB Minas Gerais<br>Subseção Araguari (MG)</p>
+ </div>
+</div></body></html>

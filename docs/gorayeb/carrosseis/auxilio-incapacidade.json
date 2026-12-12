@@ -1,0 +1,24 @@
+{
+  "id": "auxilio-incapacidade",
+  "idv": 2,
+  "titulo": "Auxílio-doença mudou de nome",
+  "nota": "Post de 09/12. Estático do cronograma previdenciário da Dra. Elisa. Tipográfico em HTML (modelos/estaticos-dezembro.html, #auxilio): o nome antigo riscado e o novo embaixo. Frase e apoio do roteiro sem mudança. Na legenda, CID traduzido. Revisão de 05/12 aplicada: teto de 90 dias pelo atestado, identificação no atestado, doença do trabalho sem carência, selo na cor da tabela. Ajuste da Dra. Elisa em 09/12: último parágrafo da legenda (acidentário) trocado pelo texto dela.",
+  "legenda_instagram": "AUXÍLIO-DOENÇA MUDOU DE NOME. AGORA É AUXÍLIO POR INCAPACIDADE TEMPORÁRIA.\n\nO nome mudou com a Reforma da Previdência, mas o benefício é o mesmo: para quem fica mais de 15 dias seguidos sem conseguir trabalhar por doença ou acidente, comprovado em perícia.\n\nEm regra, são exigidas 12 contribuições. Para quem trabalha na roça com a família, contam 12 meses de trabalho rural comprovado. Não há carência em acidente de qualquer natureza, em doença ligada ao trabalho e em algumas doenças graves listadas pelo governo.\n\nO pedido pode ser feito pelo Meu INSS, com análise do atestado, sem perícia presencial. Por esse caminho, o benefício vale por até 90 dias; se precisar de mais tempo, pede-se a prorrogação. O atestado precisa trazer o seu nome, o CID (o código da doença) ou a descrição dela, a data, o tempo de afastamento, e a assinatura e a identificação do médico.\n\nE existe o acidentário: quando o afastamento vem do próprio trabalho. Têm direito o empregado com carteira (inclusive no campo), o empregado doméstico, o trabalhador avulso e quem trabalha na roça com a família. Ele não exige carência. Para quem tem patrão, ainda garante 12 meses de estabilidade depois da volta, e a empresa continua depositando o FGTS durante o afastamento.\n\nFontes: INSS, páginas do auxílio por incapacidade temporária e da diferença entre o comum e o acidentário.",
+  "notas": [
+    "Novo nome, auxílio por incapacidade temporária: Constituição Federal, art. 201, I, na redação da Emenda Constitucional 103, de 12/11/2019, publicada no DOU em 13/11/2019.",
+    "Mais de 15 dias seguidos sem conseguir trabalhar, comprovado em perícia: Lei 8.213/1991 (publicada no DOU em 25/07/1991), arts. 59 e 60.",
+    "Carência de 12 contribuições: Lei 8.213/1991, art. 25, I.",
+    "Sem carência em acidente de qualquer natureza, em doença profissional ou do trabalho e nas doenças da lista: Lei 8.213/1991, arts. 26, II, e 151; lista das Portarias Interministeriais MTP/MS nº 22, de 31/08/2022, e nº 15, de 03/07/2026; INSS, página do auxílio por incapacidade temporária, atualizada em 20/08/2026.",
+    "12 meses de trabalho rural no lugar das contribuições: Lei 8.213/1991, art. 39, I.",
+    "Pedido pelo Meu INSS com análise do atestado (Atestmed), sem perícia presencial, por até 90 dias, com prorrogação depois: INSS, página do auxílio por incapacidade temporária, atualizada em 20/08/2026; Lei 8.213/1991, art. 60, §14, incluído pela Lei 14.441/2022 (data de publicação a confirmar).",
+    "Acidentário para empregado, doméstico, trabalhador avulso e segurado especial: Lei 8.213/1991, arts. 18, §1º, e 19, na redação da Lei Complementar 150, de 01/06/2015, publicada no DOU em 02/06/2015.",
+    "12 meses de estabilidade na volta: Lei 8.213/1991, art. 118.",
+    "FGTS continua sendo depositado no afastamento por acidente do trabalho: Lei 8.036/1990, art. 15, §5º."
+  ],
+  "slides": [
+    {
+      "tipo": "estatico",
+      "frase": "arte em HTML (modelos/estaticos-dezembro.html, #auxilio)"
+    }
+  ]
+}
