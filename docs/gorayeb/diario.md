@@ -1643,3 +1643,4 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 - Padrão: "metade do patrimônio" no lugar de "metade da herança" veio do roteiro aprovado duas vezes (11/12 e 18/12). Em agro_sucessao.py ainda aparece nas peças de 07/12 e na tela Caminhos; buscar antes da próxima peça de sucessão.
 
 **11/12/2026** · Arte pronta, pelos commits da produção (f780c6a e ca29283, com revisão): holding x inventário (14/12), salário-maternidade (16/12) e fazenda no inventário (18/12). ITCD de Minas reconferido pela produção: segue 5%, o PL 2.881/2024 está sem relator. Pendência fechada.
+- 12/12: capa do 18/12 trocada pela foto da sede amarela com palmeiras (a da serra estava embaçada na origem).
