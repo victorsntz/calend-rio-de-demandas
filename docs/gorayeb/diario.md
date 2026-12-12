@@ -1644,3 +1644,5 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 
 **11/12/2026** · Arte pronta, pelos commits da produção (f780c6a e ca29283, com revisão): holding x inventário (14/12), salário-maternidade (16/12) e fazenda no inventário (18/12). ITCD de Minas reconferido pela produção: segue 5%, o PL 2.881/2024 está sem relator. Pendência fechada.
 - 12/12: capa do 18/12 trocada pela foto da sede amarela com palmeiras (a da serra estava embaçada na origem).
+
+**12/12/2026, conferência** · Vi no feed o auxílio-doença (09/12) e a reunião de família (11/12). Marcados como publicados. Fora da agenda: um post com a Sicoob e "Lançamento oficial de um movimento empresarial".
