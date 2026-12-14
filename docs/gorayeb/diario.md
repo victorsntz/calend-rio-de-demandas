@@ -1651,3 +1651,4 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 **14/12/2026 · datas comemorativas de 2027**
 
 Pedido do Victor. 28 datas, 18 pra usar, em PDF: `calendario/saida/Datas_Comemorativas_FTG_2027.pdf`, gerado por `linha-editorial/datas_2027.py`. Conferidas em fonte: Trabalhador Rural 25/05 (Lei 4.338/1964), Café 24/05 (ABIC, Calendário Brasileiro de Eventos), Araguari 28/08 (feriado municipal), Contador 22/09, Secretária 30/09. Nenhuma entra na agenda sem o ok da Dra. Elisa.
+- 14/12: 4 stories + capa do destaque do banco de talentos (modelos/banco-talentos-stories.html). E-mail contato@grupoftg.com.br, assunto 'Banco de talentos' e perfis (advogados, estagiários, administrativo) sugeridos, a confirmar com o Victor.
