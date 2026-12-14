@@ -1647,3 +1647,7 @@ Pelo aviso do Victor passado pela produção: o EPI não saiu em 04/12, entrou a
 
 **12/12/2026, conferência** · Vi no feed o auxílio-doença (09/12) e a reunião de família (11/12). Marcados como publicados. Fora da agenda: um post com a Sicoob e "Lançamento oficial de um movimento empresarial".
 - 14/12: artes de aniversário da equipe (modelos/aniversario-equipe.html, retratos da pasta do Drive em img/equipe/), 11 pessoas; Roberto sem retrato e a Jéssica de blazer preto com cargo a confirmar. Datas virão do Victor.
+
+**14/12/2026 · datas comemorativas de 2027**
+
+Pedido do Victor. 28 datas, 18 pra usar, em PDF: `calendario/saida/Datas_Comemorativas_FTG_2027.pdf`, gerado por `linha-editorial/datas_2027.py`. Conferidas em fonte: Trabalhador Rural 25/05 (Lei 4.338/1964), Café 24/05 (ABIC, Calendário Brasileiro de Eventos), Araguari 28/08 (feriado municipal), Contador 22/09, Secretária 30/09. Nenhuma entra na agenda sem o ok da Dra. Elisa.
