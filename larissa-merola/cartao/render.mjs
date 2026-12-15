@@ -20,7 +20,7 @@ await p.waitForTimeout(300);
 await p.pdf({ path: resolve(saida, 'cartao-10x7-com-sangria.pdf'), width: '106mm', height: '76mm', printBackground: true, preferCSSPageSize: true });
 
 const faces = await p.$$('.face');
-const nomes = ['frente', 'verso'];
+const nomes = faces.length === 1 ? ['cartao'] : ['frente', 'verso'];
 for (let i = 0; i < faces.length; i++) {
   const box = await faces[i].boundingBox();
   // com sangria (300 dpi) e recortado no tamanho final 100x70 (300 dpi = 1181 x 827 px)
