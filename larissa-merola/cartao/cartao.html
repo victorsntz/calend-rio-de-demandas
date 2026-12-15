@@ -23,11 +23,12 @@
                       color: rgba(246,240,227,.10); }
   .fundo-script div:nth-child(even) { margin-left: -12mm; }
 
-  .bloco { position: absolute; left: 0; right: 0; top: 47%; transform: translateY(-50%); text-align: center; }
+  /* estrela, título, texto e logo formam um bloco só, centralizado na altura e na largura do painel */
+  .bloco { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
   .estrela { width: 4.4mm; height: 4.4mm; display: block; margin: 0 auto 1.2mm; }
   .titulo { font-family: 'Pinyon Script', cursive; font-size: 23pt; line-height: 1.15; color: #FBF7EE; white-space: nowrap; }
   .bloco p { margin: 2.2mm 0 0; font-family: var(--sans); font-weight: 300; font-size: 6.4pt; line-height: 1.6; color: rgba(246,240,227,.94); }
-  .logo { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: center; }
+  .logo { margin-top: 5mm; display: flex; justify-content: center; }
   .logo img { height: 4.2mm; opacity: .9; }
 </style></head><body>
 
@@ -70,8 +71,8 @@
       <svg class="estrela" viewBox="-50 -50 100 100"><path id="est" fill="#CCD77F"/></svg>
       <div class="titulo">Boas Festas</div>
       <p>Obrigada por fazer parte do meu ano.<br>Que a paz que nasceu em Belém chegue até a sua casa,<br>e que 2027 venha com saúde, leveza e fé<br>pra recomeçar sempre que for preciso.</p>
+      <div class="logo"><img src="../capa/logo-branca.png" alt="Dra. Larissa Merola"></div>
     </div>
-    <div class="logo"><img src="../capa/logo-branca.png" alt="Dra. Larissa Merola"></div>
   </div>
 </section>
 
