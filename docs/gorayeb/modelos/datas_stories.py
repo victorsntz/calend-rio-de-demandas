@@ -116,6 +116,89 @@ def svg_sol():
     raios = "".join(f'<rect x="-6" y="-470" width="12" height="150" rx="6" fill="{OURO}" transform="rotate({a})" opacity="{.9 if a % 30 == 0 else .45}"/>' for a in range(-90, 91, 15))
     return f'<svg viewBox="-520 -500 1040 520" width="1000" height="500"><g>{raios}</g><circle r="280" fill="{OURO}"/><rect x="-520" y="0" width="1040" height="30" fill="{VERDE}"/></svg>'
 
+# ---------------------------------------------------------------- desenhos da rodada 2 (comentários de 15/12)
+def svg_bandeira_araguari(w=880):
+    # Bandeira de Araguari pela descrição do FOTW (fonte: site oficial do município):
+    # azul com cruz e aspas vermelhas filetadas de branco, retângulo branco ao centro
+    # com o brasão e quatro periquitos verdes voando para a direita.
+    AZ, VM = "#0b1f8c", "#d8191f"
+    per = lambda x, y, s=1: (f'<g transform="translate({x} {y}) scale({s})"><path d="M0 0 C18 -10 40 -12 58 -6 L96 -20 L66 2 C50 10 22 12 0 0Z" fill="#2e7d32"/>'
+                             f'<path d="M20 -6 L44 -26 L40 -4Z" fill="#1b5e20"/><circle cx="56" cy="-6" r="3" fill="{CREME}"/></g>')
+    bras = (f'<g transform="translate(450 300)"><path d="M-52 -64 L52 -64 L52 10 C52 50 0 70 0 70 C0 70 -52 50 -52 10Z" fill="#c8662b" stroke="#7a3b1c" stroke-width="5"/>'
+            f'<path d="M-52 22 L52 22" stroke="#1f4fa0" stroke-width="16"/><path d="M-22 -40 L22 -40 L22 8 L-22 8Z" fill="#a33a1c"/>'
+            f'<path d="M-60 -70 L-48 -96 L-30 -78 L-14 -100 L0 -80 L14 -100 L30 -78 L48 -96 L60 -70Z" fill="#9aa1a5"/>'
+            f'<path d="M-70 -10 C-86 30 -60 74 -12 84" fill="none" stroke="#2e7d32" stroke-width="10" stroke-linecap="round"/>'
+            f'<path d="M70 -10 C86 30 60 74 12 84" fill="none" stroke="#2e7d32" stroke-width="10" stroke-linecap="round"/></g>')
+    cruz = (f'<path d="M0 0 L900 600 M900 0 L0 600" stroke="#fff" stroke-width="70"/><path d="M0 0 L900 600 M900 0 L0 600" stroke="{VM}" stroke-width="26"/>'
+            f'<path d="M450 0 V600 M0 300 H900" stroke="#fff" stroke-width="90"/><path d="M450 0 V600 M0 300 H900" stroke="{VM}" stroke-width="40"/>')
+    return (f'<svg viewBox="0 0 900 600" width="{w}" height="{w*2//3}" style="box-shadow:0 18px 50px rgba(0,0,0,.35)"><rect width="900" height="600" fill="{AZ}"/>{cruz}'
+            f'<rect x="250" y="170" width="400" height="260" fill="#fff"/>{per(280,200,.9)}{per(530,200,.9)}{per(280,415,.9)}{per(530,415,.9)}{bras}</svg>')
+
+def svg_bando_periquitos():
+    import random
+    rnd = random.Random(3)
+    def ave(x, y, s, r, c1, c2):
+        return (f'<g transform="translate({x} {y}) rotate({r:.0f}) scale({s:.2f})">'
+                f'<path d="M-60 6 L-170 40 L-150 22 L-175 24 L-58 -4Z" fill="{c2}"/>'
+                f'<ellipse cx="0" cy="0" rx="62" ry="30" fill="{c1}"/>'
+                f'<path d="M10 4 C0 26 -30 30 -44 22 C-24 16 -8 10 10 4Z" fill="#d9d36a"/>'
+                f'<circle cx="58" cy="-14" r="28" fill="{c1}"/>'
+                f'<path d="M80 -20 C98 -18 100 -4 88 2 C86 -6 82 -10 76 -10Z" fill="#f0e2b0"/>'
+                f'<circle cx="64" cy="-20" r="5.5" fill="{TINTA}"/><circle cx="65.5" cy="-21.5" r="1.8" fill="#fff"/>'
+                f'<path d="M-10 -14 C-30 -70 -80 -100 -120 -104 C-90 -70 -60 -40 -40 -10Z" fill="{c2}"/>'
+                f'<path d="M-24 -30 C-50 -62 -84 -82 -110 -88" fill="none" stroke="{c1}" stroke-width="4" opacity=".7"/></g>')
+    pos = [(170, 120, .95, -8), (420, 70, .75, -14), (640, 150, 1.05, -4), (880, 80, .8, -12), (330, 230, .7, -2), (790, 250, .65, -10)]
+    cores = [("#3fa34d", "#2a7a35"), ("#52b45a", "#2e7d32"), ("#3a9a44", "#226b2c")]
+    return f'<svg viewBox="0 0 1080 320" width="1080" height="320">{"".join(ave(x, y, s, r, *cores[i % 3]) for i, (x, y, s, r) in enumerate(pos))}</svg>'
+
+def svg_perfil_solo():
+    import random
+    rnd = random.Random(5)
+    camadas = [(0, 70, "#3b2a1a"), (70, 260, "#6b3a1f"), (260, 470, "#9a4a24"), (470, 760, "#c27a45")]
+    out = [f'<rect x="0" y="{a}" width="1080" height="{b-a}" fill="{c}"/>' for a, b, c in camadas]
+    for a, b, c in camadas[1:]:
+        pts = " ".join(f"{x},{a + rnd.randint(-14, 14)}" for x in range(0, 1081, 60))
+        out.append(f'<polyline points="{pts}" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="6"/>')
+    out += [f'<ellipse cx="{rnd.randint(40, 1040)}" cy="{rnd.randint(300, 740)}" rx="{rnd.randint(14, 40)}" ry="{rnd.randint(10, 26)}" fill="rgba(235,227,200,.{rnd.randint(15, 35)})"/>' for _ in range(26)]
+    raiz = lambda x: (f'<path d="M{x} 70 C{x-20} 160 {x+30} 220 {x-10} 330 M{x-6} 150 C{x-60} 190 {x-90} 230 {x-120} 300 M{x+6} 200 C{x+50} 240 {x+80} 300 {x+90} 380" '
+                      f'fill="none" stroke="#e8d9a8" stroke-width="5" stroke-linecap="round" opacity=".8"/>')
+    broto = lambda x, h: (f'<path d="M{x} 70 V{70-h}" stroke="#4f8a3a" stroke-width="10" stroke-linecap="round"/>'
+                          f'<path d="M{x} {70-h+30} C{x-70} {70-h-10} {x-90} {70-h+40} {x-10} {70-h+60}Z" fill="#5fa046"/>'
+                          f'<path d="M{x} {70-h+10} C{x+80} {70-h-40} {x+100} {70-h+20} {x+8} {70-h+40}Z" fill="#6fb552"/>')
+    out += [raiz(300), raiz(760), broto(300, 170), broto(760, 120)]
+    rotulos = [("Camada fértil", 160), ("Subsolo", 365), ("Rocha alterada", 615)]
+    out += [f'<text x="1040" y="{y}" text-anchor="end" font-family="HN" font-size="30" font-weight="400" fill="{CREME}" opacity=".85">{t}</text>' for t, y in rotulos]
+    return f'<svg viewBox="0 -140 1080 900" width="1080" height="900">{"".join(out)}</svg>'
+
+def svg_estetoscopio():
+    return (f'<svg viewBox="0 0 900 900" width="900" height="900">'
+            f'<path d="M190 120 C120 240 110 620 300 760 C420 850 560 830 640 760" fill="none" stroke="{OURO}" stroke-width="18" stroke-linecap="round"/>'
+            f'<path d="M710 120 C780 240 790 520 700 640" fill="none" stroke="{OURO}" stroke-width="18" stroke-linecap="round"/>'
+            f'<circle cx="190" cy="112" r="20" fill="{CREME}"/><circle cx="710" cy="112" r="20" fill="{CREME}"/>'
+            f'<path d="M640 760 C700 720 720 690 700 640" fill="none" stroke="{OURO}" stroke-width="18" stroke-linecap="round"/>'
+            f'<circle cx="700" cy="610" r="52" fill="{CREME}" stroke="{OURO}" stroke-width="12"/><circle cx="700" cy="610" r="24" fill="#9aa1a5"/></svg>')
+
+def svg_armazem():
+    toldo = "".join(f'<path d="M{120+i*70} 300 h70 v40 a35 35 0 0 1 -70 0Z" fill="{OURO if i % 2 == 0 else CREME}"/>' for i in range(10))
+    return (f'<svg viewBox="0 0 960 760" width="960" height="760">'
+            f'<rect x="120" y="160" width="700" height="140" fill="{BORDO}"/><text x="470" y="255" text-anchor="middle" font-family="HN" font-weight="700" font-size="64" fill="{CREME}" letter-spacing="6">ARMAZÉM</text>'
+            f'<rect x="140" y="340" width="660" height="380" fill="{CREME}"/>{toldo}'
+            f'<rect x="200" y="420" width="220" height="180" fill="#2a3a28"/><rect x="200" y="420" width="220" height="180" fill="none" stroke="{MARROM}" stroke-width="14"/>'
+            f'<path d="M310 420 V600 M200 510 H420" stroke="{MARROM}" stroke-width="10"/>'
+            f'<rect x="510" y="440" width="190" height="280" fill="{MARROM}"/><circle cx="676" cy="590" r="10" fill="{OURO}"/>'
+            f'<rect x="90" y="720" width="760" height="20" fill="{TINTA}"/>'
+            f'<path d="M860 720 V420" stroke="#4f8a3a" stroke-width="12"/><circle cx="860" cy="380" r="80" fill="#5fa046"/><circle cx="820" cy="430" r="50" fill="#4f8a3a"/></svg>')
+
+def svg_curvas_terra():
+    linhas = "".join(f'<path d="M-40 {120+i*58} C240 {60+i*58} 520 {200+i*58} 1120 {100+i*58}" fill="none" stroke="{OURO}" stroke-width="3" opacity="{.25 + (i % 3) * .1:.2f}"/>' for i in range(14))
+    return f'<svg viewBox="0 0 1080 900" width="1080" height="900">{linhas}</svg>'
+
+def L_livre(d):
+    fundo, tinta = d.get("fundo", VERDE), d.get("tinta", CREME)
+    claro = d.get("claro", fundo not in (CREME,))
+    return (f'<div class="s" id="{d["id"]}" style="background:{fundo};color:{tinta}">{d["html"]}'
+            f'<div class="topo">{chip(d["data"], "" if claro else "tinta")}</div>{pe(claro)}</div>')
+
 # ---------------------------------------------------------------- moldes
 def pe(claro=True, cor=None):
     return f'<div class="pe"><img src="{LOGO_C if claro else LOGO_E}"></div>'
@@ -136,7 +219,7 @@ def L_card(d):
     return f'''<div class="s" id="{d["id"]}" style="background:{fundo};color:{tinta}">
 <div class="topo">{chip(d["data"], "" if claro else "tinta")}</div>
 <div class="cartao" style="{d.get("cart", "")}"><img src="{src}" style="object-position:{d.get("foco", "center")}"></div>
-<div class="meio" style="top:{d.get("ytexto", 1130)}px"><p class="kick">{d["kick"]}</p><h1 class="m">{d["titulo"]}</h1><p class="msg">{d["msg"]}</p></div>{pe(claro)}</div>'''
+<div class="meio" style="top:{d.get("ytexto", 1130)}px"><p class="kick">{d["kick"]}</p><h1 class="m" style="{d.get("h1", "")}">{d["titulo"]}</h1><p class="msg" style="{d.get("ms", "")}">{d["msg"]}</p></div>{pe(claro)}</div>'''
 
 def L_circulo(d):
     fundo = d.get("fundo", BORDO)
@@ -148,7 +231,7 @@ def L_circulo(d):
 def L_moldura(d):
     src = d.get("src") or IMG + d["foto"]
     return f'''<div class="s esc" id="{d["id"]}"><img class="cheia" src="{src}" style="object-position:{d.get("foco", "center")};filter:brightness(.82) saturate(.9)">
-<div class="borda"></div>
+<div class="veu" style="background:linear-gradient(180deg,rgba(18,22,15,0) 72%,rgba(18,22,15,.97) 94%)"></div><div class="borda"></div>
 <div class="caixa"><p class="kick">{d["data"]}</p><h1 class="m">{d["titulo"]}</h1><p class="msg">{d["msg"]}</p></div>{pe()}</div>'''
 
 def L_split(d):
@@ -175,7 +258,7 @@ def L_ilustra(d):
 <div class="desenho" style="top:{d.get("ydes", 260)}px">{d["svg"]}</div>
 <div class="meio{' cen' if d.get('centro') else ''}" style="top:{d.get("ytexto", 1100)}px"><p class="kick">{d["kick"]}</p><h1 class="m" style="{d.get("h1", "")}">{d["titulo"]}</h1><p class="msg">{d["msg"]}</p></div>{pe(claro)}</div>'''
 
-L = dict(full=L_full, card=L_card, circulo=L_circulo, moldura=L_moldura, split=L_split, numero=L_numero, ilustra=L_ilustra)
+L = dict(livre=L_livre, full=L_full, card=L_card, circulo=L_circulo, moldura=L_moldura, split=L_split, numero=L_numero, ilustra=L_ilustra)
 
 pino, ramo = svg_pino_cafe()
 
@@ -186,16 +269,19 @@ DATAS = [
  dict(id="v26", ano=2026, arq="31-12-ano-novo", L="ilustra", data="31 de dezembro", fundo="#0d120b", svg=svg_fogos(), ydes=250, centro=True, ytexto=1000,
       kick="Feliz ano novo", titulo="2027", h1="font-size:300px;color:#b8943d;letter-spacing:-.06em", msg="Que venha um ano de boa safra.<br>Obrigado pela confiança em 2026."),
  # ---------------------------------------------------------------- 2027
- dict(id="d01", ano=2027, arq="24-01-dia-do-aposentado", L="ilustra", data="24 de janeiro", fundo=CREME, tinta=TINTA, svg=svg_chapeu_gancho(), ydes=250,
-      kick="Dia do Aposentado", titulo="O chapéu pendurado<br>conta uma história.", msg="Uma vida inteira de trabalho<br>merece descanso com dignidade."),
- dict(id="d02", ano=2027, arq="22-03-dia-mundial-da-agua", L="card", data="22 de março", foto="agua.jpg", fundo="#1f3b4a", tinta=CREME, foco="center",
-      kick="Dia Mundial da Água", titulo="Cuidar da água<br>é cuidar da safra.", msg="Uso consciente hoje, lavoura viva amanhã."),
- dict(id="d03", ano=2027, arq="15-04-dia-da-conservacao-do-solo", L="circulo", data="15 de abril", foto="solo-maos.jpg", fundo="#7a3b1c",
-      titulo="Dia Nacional da<br>Conservação do Solo", msg="A terra bem cuidada<br>é a herança que mais rende."),
+ dict(id="d01", ano=2027, arq="24-01-dia-do-aposentado", L="livre", data="24 de janeiro", fundo=CREME, tinta=TINTA, claro=False,
+      html=f'<div class="arco"><img src="{IMG}aposentado-campo.jpg" style="object-position:center 45%"></div><div class="chapeu-canto">{svg_chapeu_gancho()}</div>'
+           + '<div class="meio" style="top:1220px"><p class="kick">Dia do Aposentado</p><h1 class="m" style="font-size:96px">Hora do merecido<br>descanso.</h1><p class="msg">Uma vida de trabalho merece<br>descanso com dignidade.</p></div>'),
+ dict(id="d02", ano=2027, arq="22-03-dia-mundial-da-agua", L="livre", data="22 de março", fundo="#123445",
+      html=f'<div class="gotas"></div><div class="gota"><img src="{IMG}agua-aspersao.jpg" style="object-position:center 60%"></div>'
+           + '<div class="meio cen" style="top:1250px"><p class="kick">Dia Mundial da Água</p><h1 class="m" style="font-size:110px">Cuidar da água<br>é cuidar da safra.</h1><p class="msg">Uso consciente hoje, lavoura viva amanhã.</p></div>'),
+ dict(id="d03", ano=2027, arq="15-04-dia-da-conservacao-do-solo", L="livre", data="15 de abril", fundo="#1c140c",
+      html=f'<div class="desenho" style="top:1020px">{svg_perfil_solo()}</div>'
+           + '<div class="meio" style="top:300px"><p class="kick">Dia Nacional da Conservação do Solo</p><h1 style="font-size:118px">A terra bem<br>cuidada é a<br>herança que<br>mais rende.</h1></div>'),
  dict(id="d04", ano=2027, arq="01-05-dia-do-trabalhador", L="split", data="1º de maio", foto="trabalhador.jpg", fundo="#2a1a10", foco="center 40%",
       titulo="Dia do<br>Trabalhador", msg="A quem acorda antes do sol<br>e faz o país andar, nossa homenagem."),
- dict(id="d05", ano=2027, arq="09-05-dia-das-maes", L="card", data="9 de maio", foto="mae-bebe-costas-pasto.jpg", foco="center 55%", fundo=CREME, tinta=TINTA, cart="height:900px", ytexto=1230,
-      kick="Com carinho", titulo="Feliz Dia das Mães", msg="Às mães que dividem o dia<br>entre a lida e a família."),
+ dict(id="d05", ano=2027, arq="09-05-dia-das-maes", L="card", data="9 de maio", foto="mae-bebe-costas-pasto.jpg", foco="center 55%", fundo=CREME, tinta=TINTA, cart="height:840px", ytexto=1150,
+      kick="Com carinho", titulo="Feliz Dia<br>das Mães", h1="font-size:128px", ms="font-size:50px", msg="Às mães que dividem o dia<br>entre a lida e a família."),
  dict(id="d06", ano=2027, arq="24-05-dia-nacional-do-cafe", L="full", data="24 de maio", foto="cafe.jpg", foco="center 30%", veu="rgba(74,28,11,.94)",
       titulo="Dia Nacional<br>do Café", msg="Ao cafeicultor do Cerrado Mineiro,<br>que faz da nossa região terra de café."),
  dict(id="d07", ano=2027, arq="25-05-dia-do-trabalhador-rural", L="full", data="25 de maio", foto="aposentado.jpg", foco="center 40%",
@@ -210,10 +296,12 @@ DATAS = [
       kick="Feliz Dia dos Pais", titulo="O exemplo passa<br>de pai pra filho.", msg="Ao pai que ensinou o valor da terra<br>com o próprio trabalho."),
  dict(id="d12", ano=2027, arq="11-08-dia-do-advogado", L="card", data="11 de agosto", src=EQ + "socios-4.jpg", fundo=CREME, tinta=TINTA, foco="center", cart="top:300px;height:490px", ytexto=930,
       kick="Dia do Advogado", titulo="Advogar para<br>quem produz.", msg="A todos os advogados e advogadas,<br>nossa homenagem."),
- dict(id="d13", ano=2027, arq="28-08-aniversario-de-araguari", L="ilustra", data="28 de agosto", fundo=VERDE, svg=f'<div class="duo">{pino}{ramo}</div>', ydes=230,
-      kick="Feliz aniversário", titulo="Araguari", h1="font-size:150px", msg="A cidade que é a nossa casa.<br>Parabéns a quem vive e trabalha aqui."),
- dict(id="d14", ano=2027, arq="09-09-dia-do-medico-veterinario", L="circulo", data="9 de setembro", foto="veterinario.jpg", fundo="#2f4a2a", foco="center 60%",
-      titulo="Dia do Médico<br>Veterinário", msg="Ao parceiro que cuida<br>da saúde do rebanho."),
+ dict(id="d13", ano=2027, arq="28-08-aniversario-de-araguari", L="livre", data="28 de agosto", fundo=VERDE,
+      html=f'<div class="desenho" style="top:290px">{svg_bandeira_araguari(880)}</div><div class="desenho" style="top:920px">{svg_bando_periquitos()}</div>'
+           + '<div class="meio" style="top:1270px"><p class="kick">Feliz aniversário</p><h1 style="font-size:170px">Araguari</h1><p class="msg">A cidade que é a nossa casa.<br>Parabéns a quem vive e trabalha aqui.</p></div>'),
+ dict(id="d14", ano=2027, arq="09-09-dia-do-medico-veterinario", L="livre", data="9 de setembro", fundo="#2f4a2a",
+      html=f'<div class="anel" style="top:330px"><img src="{IMG}veterinario.jpg" style="object-position:center 60%"></div><div class="desenho" style="top:230px">{svg_estetoscopio()}</div>'
+           + '<div class="meio cen" style="top:1220px"><p class="kick">9 de setembro</p><h1 class="m" style="font-size:104px">Dia do Médico<br>Veterinário</h1><p class="msg">Ao parceiro que cuida<br>da saúde do rebanho.</p></div>'),
  dict(id="d15", ano=2027, arq="21-09-dia-da-arvore", L="full", data="21 de setembro", foto="ipe.jpg", foco="center", veu="rgba(18,30,22,.94)",
       titulo="Dia da<br>Árvore", msg="Quem planta uma árvore<br>pensa nas próximas gerações."),
  dict(id="d16", ano=2027, arq="22-09-dia-do-contador", L="ilustra", data="22 de setembro", fundo=CREME, tinta=TINTA, svg=svg_calculadora(), ydes=230,
@@ -222,8 +310,9 @@ DATAS = [
       kick="Dia da Secretária", titulo="A primeira voz<br>de quem nos procura.", msg="Obrigado, Janaina, pelo cuidado<br>com cada pessoa que atendemos."),
  dict(id="d18", ano=2027, arq="01-10-dia-nacional-do-idoso", L="moldura", data="1º de outubro", foto="idoso.jpg", foco="center",
       titulo="Dia Nacional do Idoso", msg="Respeito a quem construiu<br>o campo que temos hoje."),
- dict(id="d19", ano=2027, arq="05-10-dia-da-micro-e-pequena-empresa", L="ilustra", data="5 de outubro", fundo="#2a2016", svg=svg_barras(), ydes=300,
-      kick="Dia da Micro e Pequena Empresa", titulo="Todo grande negócio<br>começou pequeno.", msg="A quem empreende no campo e na cidade."),
+ dict(id="d19", ano=2027, arq="05-10-dia-da-micro-e-pequena-empresa", L="livre", data="5 de outubro", fundo="#2a2016",
+      html=f'<div class="desenho" style="top:290px">{svg_armazem()}</div>'
+           + '<div class="meio" style="top:1160px"><p class="kick">Dia da Micro e Pequena Empresa</p><h1 class="m" style="font-size:108px">Todo grande<br>negócio começou<br>pequeno.</h1><p class="msg">A quem empreende no campo e na cidade.</p></div>'),
  dict(id="d20", ano=2027, arq="12-10-dia-do-engenheiro-agronomo", L="full", data="12 de outubro", foto="agronomo.jpg", foco="center 40%",
       titulo="Dia do Engenheiro<br>Agrônomo", msg="Ciência e campo, lado a lado<br>com o produtor."),
  dict(id="d21", ano=2027, arq="14-10-dia-da-pecuaria", L="split", data="14 de outubro", foto="nelore-pasto-serra.jpg", fundo="#3a2a18", foco="center 60%",
@@ -233,8 +322,10 @@ DATAS = [
  dict(id="d23", ano=2027, arq="15-11-proclamacao-da-republica", L="numero", data="15 de novembro", numero="15", fundo=VERDE, tinta=CREME, destaque=OURO, num="font-size:700px;top:330px",
       extra=f'<div class="desenho" style="top:150px">{svg_estrelas()}</div>', ytexto=1180,
       kick="Proclamação da República", titulo="As instituições<br>que nos protegem.", msg="São elas que garantem<br>os direitos de cada cidadão."),
- dict(id="d24", ano=2027, arq="30-11-estatuto-da-terra-63-anos", L="numero", data="30 de novembro", numero="63", fundo=CREME, tinta=TINTA, destaque=BORDO, num="font-size:720px;top:260px", ytexto=1080,
-      kick="Estatuto da Terra", titulo="63 anos da lei-base<br>do direito agrário.", msg="Lei 4.504, de 30 de novembro de 1964."),
+ dict(id="d24", ano=2027, arq="30-11-estatuto-da-terra-63-anos", L="livre", data="30 de novembro", fundo=CREME, tinta=TINTA, claro=False,
+      html=f'<div class="desenho" style="top:220px">{svg_curvas_terra()}</div><div class="numero" style="color:{BORDO};font-size:760px;top:230px">63</div>'
+           + '<div class="selo-lei">Lei nº 4.504<br><b>30 · 11 · 1964</b></div>'
+           + '<div class="meio" style="top:1150px"><p class="kick">Estatuto da Terra</p><h1 class="m" style="font-size:96px">63 anos da lei<br>que rege o campo.</h1><p class="msg">Lei 4.504, de 30 de novembro de 1964,<br>a base do direito agrário.</p></div>'),
  dict(id="d25", ano=2027, arq="05-12-dia-mundial-do-solo", L="full", data="5 de dezembro", foto="solo-vermelho.jpg", foco="center", veu="rgba(60,20,8,.94)",
       titulo="Dia Mundial<br>do Solo", msg="Solo vivo, fazenda viva."),
  dict(id="d26", ano=2027, arq="08-12-dia-da-justica", L="moldura", data="8 de dezembro", foto="justica-223.jpg", foco="center 45%",
@@ -275,6 +366,14 @@ h1.m{{font-size:84px;line-height:1.04;letter-spacing:-.04em}}
 .corte{{position:absolute;left:0;right:0;top:960px;height:0;border-left:1080px solid transparent;border-bottom:100px solid}}
 .numero{{position:absolute;left:70px;right:70px;top:250px;font:700 560px/.82 HN;letter-spacing:-.07em;z-index:2}}
 .desenho{{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:2}}
+.arco{{position:absolute;left:110px;right:110px;top:250px;height:900px;border-radius:430px 430px 0 0;overflow:hidden;box-shadow:0 0 0 4px {OURO}}}
+.arco img{{width:100%;height:100%;object-fit:cover}}
+.chapeu-canto{{position:absolute;right:40px;top:800px;transform:scale(.68);transform-origin:right top;z-index:3}}
+.gota{{position:absolute;left:150px;top:250px;width:780px;height:960px;clip-path:path("M390 0 C390 0 0 470 0 650 C0 830 175 960 390 960 C605 960 780 830 780 650 C780 470 390 0 390 0Z")}}
+.gota img{{width:100%;height:100%;object-fit:cover}}
+.gotas{{position:absolute;inset:0;background:radial-gradient(circle at 12% 30%,rgba(235,227,200,.18) 0 18px,transparent 19px),radial-gradient(circle at 88% 22%,rgba(235,227,200,.14) 0 26px,transparent 27px),radial-gradient(circle at 84% 55%,rgba(235,227,200,.12) 0 14px,transparent 15px),radial-gradient(circle at 10% 62%,rgba(235,227,200,.1) 0 22px,transparent 23px)}}
+.selo-lei{{position:absolute;right:96px;top:860px;width:250px;height:250px;border-radius:50%;border:4px solid {TINTA};display:flex;align-items:center;justify-content:center;text-align:center;font:400 30px/1.3 HN;transform:rotate(-12deg);z-index:3}}
+.selo-lei b{{font-weight:700}}
 .duo{{display:flex;flex-direction:column;align-items:center}} .duo svg+svg{{margin-top:-150px}}
 .esc h1,.esc .msg{{text-shadow:0 2px 24px rgba(0,0,0,.25)}}
 '''
