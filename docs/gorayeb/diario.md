@@ -1656,3 +1656,4 @@ Pedido do Victor. 28 datas, 18 pra usar, em PDF: `calendario/saida/Datas_Comemor
 
 **14/12/2026, conferência** · A holding x inventário de hoje não apareceu no feed. Entrou um post fora da agenda: vídeo da confraternização, "Obrigado, 2026".
 - 15/12: aniversários pela planilha do Victor (11 pessoas, cargos da planilha): saíram Fabiana e a Jéssica de blazer; entraram Lucas (estagiário) e Graziele (advogada), ainda sem retrato, com o símbolo no lugar da foto. Data no selo, arquivos nomeados aniversario-DD-MM-nome.
+- 15/12: 9 artes de aniversário (as com foto) salvas no Drive, em CRIATIVOS/ARTES ANIVERSÁRIO, sem legenda. Lucas e Graziele sobem quando chegarem as fotos. Regra da entrega no Drive anotada no formato-01.

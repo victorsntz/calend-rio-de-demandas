@@ -449,3 +449,11 @@ O estático do EPI foi postado em 07/12 sem legenda. O zip tinha a legenda, mas 
 ## Estático: imagem e legenda com o mesmo nome (09/12)
 
 Pedido do Victor: todo estático sai com a imagem e a legenda nomeadas, e com **exatamente o mesmo nome**, não só a pasta. Ex.: `ftg-09-12-auxilio-incapacidade.jpg` + `ftg-09-12-auxilio-incapacidade.txt`. Nada de `01.jpg` e `legenda.txt` em estático. As notas de fonte ficam no `notas-de-fonte.txt`, que é pra Dra. Elisa e não sobe pra pasta do portal.
+
+## Entrega direto no Drive da FTG (15/12)
+
+Pedido do Victor: em vez de mandar zip, a peça aprovada vai direto pro Drive da FTG, na pasta CRIATIVOS (`1Y82l_m9TR6O10NXjt8ftqpoFMeVIoOGd`).
+
+- **Conteúdo do mês:** depois de aprovado, entra em `CRIATIVOS/<ano>/<MÊS>` (ex.: `2026/DEZEMBRO`), com a legenda de mesmo nome do lado.
+- **O que não é do mês** (aniversários, placas, peças avulsas): uma pasta própria dentro de CRIATIVOS, com nome em caixa alta (ex.: `ARTES ANIVERSÁRIO`, id `1hZVdbZfAhY0VFL_4hd3IS2oyLYaTStgF`).
+- **Artes de aniversário não levam legenda:** a equipe escreve na hora de postar.
