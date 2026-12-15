@@ -1,12 +1,12 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Cartão de fim de ano 2026</title>
 <link rel="stylesheet" href="../capa/fonts/fonts.css"><link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="../capa/tokens.css">
 <style>
-  /* 7 x 10 cm retrato + 3 mm de sangria = 76 x 106 mm. Margem de segurança: 5 mm do corte (8 mm da borda do arquivo).
+  /* 10 x 7 cm paisagem + 3 mm de sangria = 106 x 76 mm. Margem de segurança: 5 mm do corte (8 mm da borda do arquivo).
      Frente (Natal): verde com branco. Verso (Ano Novo): branco com verde. Mesma moldura de selo, cores trocadas. */
-  @page { size: 76mm 106mm; margin: 0; }
+  @page { size: 106mm 76mm; margin: 0; }
   :root { --verde: #42542F; --verde-escuro: #36452A; --creme: #F6F0E3; }
   html, body { margin: 0; padding: 0; }
-  .face { position: relative; width: 76mm; height: 106mm; overflow: hidden; page-break-after: always; }
+  .face { position: relative; width: 106mm; height: 76mm; overflow: hidden; page-break-after: always; }
   .face:last-child { page-break-after: auto; }
   .face > svg.fundo { position: absolute; inset: 0; width: 100%; height: 100%; }
   .miolo { position: absolute; left: 11mm; right: 11mm; top: 11mm; bottom: 11mm; }
@@ -17,28 +17,28 @@
   /* FRENTE */
   .frente { color: var(--creme); }
   .frente .canto { color: rgba(246,240,227,.82); }
-  .frente .arvore { position: absolute; left: 50%; top: 13mm; width: 25mm; transform: translateX(-50%); }
-  .frente .bloco { position: absolute; left: 0; right: 0; top: 47mm; text-align: center; }
-  .frente .script { font-family: 'Pinyon Script', cursive; font-size: 27pt; line-height: .95; color: #FBF7EE; }
+  .frente .arvore { position: absolute; left: 12mm; top: 50%; width: 25mm; transform: translateY(-52%); }
+  .frente .bloco { position: absolute; left: 36mm; right: 2mm; top: 50%; transform: translateY(-50%); text-align: center; }
+  .frente .script { font-family: 'Pinyon Script', cursive; font-size: 25pt; line-height: .95; color: #FBF7EE; }
   .frente .script span { display: block; padding-left: 9mm; }
-  .frente .linha { margin-top: 4.2mm; font-family: 'Courier Prime', monospace; font-size: 5.6pt; line-height: 1.5; color: rgba(246,240,227,.9); }
+  .frente .linha { margin-top: 3.4mm; font-family: 'Courier Prime', monospace; font-size: 5.6pt; line-height: 1.5; color: rgba(246,240,227,.9); }
 
   /* VERSO */
   .verso { color: var(--verde); }
   .verso .canto { color: rgba(66,84,47,.8); }
-  .verso .janela { position: absolute; left: -2.6mm; right: -2.6mm; top: -2.6mm; height: 44mm; overflow: hidden; border-radius: 1.6mm 1.6mm 0 0;
-                   -webkit-mask: linear-gradient(#000 60%, transparent); mask: linear-gradient(#000 60%, transparent); }
-  .verso .fundo-script { position: absolute; left: -18mm; right: -18mm; top: 2mm; transform: rotate(-14deg); transform-origin: 50% 50%; }
+  .verso .janela { position: absolute; left: -2.6mm; top: -2.6mm; bottom: -2.6mm; width: 50mm; overflow: hidden; border-radius: 1.6mm 0 0 1.6mm;
+                   -webkit-mask: linear-gradient(90deg, #000 55%, transparent); mask: linear-gradient(90deg, #000 55%, transparent); }
+  .verso .fundo-script { position: absolute; left: -14mm; width: 90mm; top: 3mm; transform: rotate(-14deg); transform-origin: 50% 50%; }
   .verso .fundo-script div { font-family: 'Mrs Saint Delafield', cursive; font-size: 25pt; line-height: 1.02; white-space: nowrap;
                              color: rgba(66,84,47,.16); }
   .verso .fundo-script div:nth-child(even) { margin-left: -9mm; }
-  .verso .bloco { position: absolute; left: 1mm; right: 1mm; top: 37mm; text-align: center; }
-  .verso .estrela { width: 5.4mm; height: 5.4mm; display: block; margin: 0 auto 3.6mm; }
+  .verso .bloco { position: absolute; left: 34mm; right: 0; top: 50%; transform: translateY(-54%); text-align: center; }
+  .verso .estrela { width: 4.6mm; height: 4.6mm; display: block; margin: 0 auto 2.8mm; }
   .verso p { margin: 0; font-family: var(--sans); font-weight: 300; font-size: 6.6pt; line-height: 1.6; color: var(--verde-escuro); }
-  .verso p + p { margin-top: 2.2mm; }
-  .verso .ass { margin-top: 2.4mm; font-family: 'Mrs Saint Delafield', cursive; font-size: 19pt; line-height: 1; color: var(--verde); }
-  .verso .logo { position: absolute; left: 0; right: 0; bottom: 14mm; display: flex; justify-content: center; }
-  .verso .logo img { height: 4.6mm; opacity: .9; }
+  .verso p + p { margin-top: 1.8mm; }
+  .verso .ass { margin-top: 1.6mm; font-family: 'Mrs Saint Delafield', cursive; font-size: 19pt; line-height: 1; color: var(--verde); }
+  .verso .logo { position: absolute; left: 45mm; right: 11mm; bottom: 12.4mm; display: flex; justify-content: center; }
+  .verso .logo img { height: 4.2mm; opacity: .9; }
 </style></head><body>
 
 <svg width="0" height="0" style="position:absolute">
@@ -65,7 +65,7 @@
 </svg>
 
 <section class="face frente">
-  <svg class="fundo" viewBox="0 0 760 1060" preserveAspectRatio="none" data-selo="creme-sobre-verde"></svg>
+  <svg class="fundo" viewBox="0 0 1060 760" preserveAspectRatio="none" data-selo="creme-sobre-verde"></svg>
   <div class="miolo">
     <div class="canto te">Feliz Natal</div><div class="canto td">25.12.2026</div>
     <div class="canto be">Dra. Larissa Merola</div><div class="canto bd">Nutrologia</div>
@@ -90,7 +90,7 @@
 </section>
 
 <section class="face verso">
-  <svg class="fundo" viewBox="0 0 760 1060" preserveAspectRatio="none" data-selo="verde-sobre-creme"></svg>
+  <svg class="fundo" viewBox="0 0 1060 760" preserveAspectRatio="none" data-selo="verde-sobre-creme"></svg>
   <div class="miolo">
     <div class="janela"><div class="fundo-script">
       <div>Feliz Ano Novo · Feliz Ano Novo</div>
@@ -98,7 +98,7 @@
       <div>Feliz Ano Novo · Feliz Ano Novo</div>
       <div>Feliz Ano Novo · Feliz Ano Novo</div>
     </div></div>
-    <div class="canto te">Feliz Ano Novo</div><div class="canto td">01.01.2027</div>
+    <div class="canto be">Feliz Ano Novo</div><div class="canto td">01.01.2027</div>
     <div class="bloco">
       <svg class="estrela" viewBox="-50 -50 100 100"><path id="est" fill="#42542F"/></svg>
       <p>Obrigada por fazer parte do meu ano.</p>
@@ -123,7 +123,7 @@ document.querySelectorAll('svg.fundo').forEach((svg, k) => {
   const verdeFora = svg.dataset.selo === 'creme-sobre-verde';
   const VERDE = '#42542F', CREME = '#F6F0E3';
   const fora = verdeFora ? VERDE : CREME, selo = verdeFora ? CREME : VERDE, dentro = verdeFora ? VERDE : CREME;
-  const S = { x: 58, y: 58, w: 760 - 116, h: 1060 - 116 };
+  const S = { x: 58, y: 58, w: 1060 - 116, h: 760 - 116 };
   const raio = 15, passo = 44, furos = [];
   const lado = (x0, y0, x1, y1) => {
     const L = Math.hypot(x1 - x0, y1 - y0), n = Math.round(L / passo);
@@ -134,10 +134,10 @@ document.querySelectorAll('svg.fundo').forEach((svg, k) => {
   const P = { x: S.x + 36, y: S.y + 36, w: S.w - 72, h: S.h - 72 };
   const textura = c => c === VERDE ? 'filter="url(#reboco)"' : 'filter="url(#papel)"';
   svg.innerHTML = `
-    <mask id="m${k}"><rect width="760" height="1060" fill="#000"/><rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}" fill="#fff"/>
+    <mask id="m${k}"><rect width="1060" height="760" fill="#000"/><rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}" fill="#fff"/>
       ${furos.map(([x, y]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${raio}" fill="#000"/>`).join('')}</mask>
-    <rect width="760" height="1060" fill="${fora}" ${textura(fora)}/>
-    <rect width="760" height="1060" fill="${selo}" ${textura(selo)} mask="url(#m${k})"/>
+    <rect width="1060" height="760" fill="${fora}" ${textura(fora)}/>
+    <rect width="1060" height="760" fill="${selo}" ${textura(selo)} mask="url(#m${k})"/>
     <rect x="${P.x}" y="${P.y}" width="${P.w}" height="${P.h}" rx="16" fill="${dentro}" ${textura(dentro)}/>`;
 });
 </script>
