@@ -17,15 +17,15 @@ await p.goto(pathToFileURL(resolve(aqui, 'cartao.html')).href);
 await p.evaluate(() => document.fonts.ready);
 await p.waitForTimeout(300);
 
-await p.pdf({ path: resolve(saida, 'cartao-10x7-com-sangria.pdf'), width: '106mm', height: '76mm', printBackground: true, preferCSSPageSize: true });
+await p.pdf({ path: resolve(saida, 'cartao-7x10-com-sangria.pdf'), width: '76mm', height: '106mm', printBackground: true, preferCSSPageSize: true });
 
 const faces = await p.$$('.face');
 const nomes = ['frente', 'verso'];
 for (let i = 0; i < faces.length; i++) {
   const box = await faces[i].boundingBox();
-  // com sangria (300 dpi) e recortado no tamanho final 100x70 (300 dpi = 1181 x 827 px)
+  // com sangria (300 dpi) e recortado no tamanho final 70x100 (300 dpi = 827 x 1181 px)
   await p.screenshot({ path: resolve(saida, `${nomes[i]}-com-sangria.png`), clip: box });
-  await p.screenshot({ path: resolve(saida, `${nomes[i]}.png`), clip: { x: box.x + 3 * mm, y: box.y + 3 * mm, width: 100 * mm, height: 70 * mm } });
+  await p.screenshot({ path: resolve(saida, `${nomes[i]}.png`), clip: { x: box.x + 3 * mm, y: box.y + 3 * mm, width: 70 * mm, height: 100 * mm } });
 }
 await b.close();
 console.log('pronto:', saida);

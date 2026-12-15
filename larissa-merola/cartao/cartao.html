@@ -1,57 +1,144 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Cartão de fim de ano 2026</title>
-<link rel="stylesheet" href="../capa/fonts/fonts.css"><link rel="stylesheet" href="../capa/tokens.css">
+<link rel="stylesheet" href="../capa/fonts/fonts.css"><link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="../capa/tokens.css">
 <style>
-  /* 10 x 7 cm paisagem + 3 mm de sangria em cada lado = 106 x 76 mm.
-     Tudo que importa fica dentro da margem de segurança (5 mm a partir do corte). */
-  @page { size: 106mm 76mm; margin: 0; }
+  /* 7 x 10 cm retrato + 3 mm de sangria = 76 x 106 mm. Margem de segurança: 5 mm do corte (8 mm da borda do arquivo).
+     Frente (Natal): verde com branco. Verso (Ano Novo): branco com verde. Mesma moldura de selo, cores trocadas. */
+  @page { size: 76mm 106mm; margin: 0; }
+  :root { --verde: #42542F; --verde-escuro: #36452A; --creme: #F6F0E3; }
   html, body { margin: 0; padding: 0; }
-  .face { position: relative; width: 106mm; height: 76mm; overflow: hidden; page-break-after: always; }
+  .face { position: relative; width: 76mm; height: 106mm; overflow: hidden; page-break-after: always; }
   .face:last-child { page-break-after: auto; }
+  .face > svg.fundo { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .miolo { position: absolute; left: 11mm; right: 11mm; top: 11mm; bottom: 11mm; }
+  .canto { position: absolute; font-family: 'Courier Prime', monospace; font-size: 4.6pt; letter-spacing: .02em; }
+  .canto.te { left: 0; top: 0; } .canto.td { right: 0; top: 0; text-align: right; }
+  .canto.be { left: 0; bottom: 0; } .canto.bd { right: 0; bottom: 0; text-align: right; }
 
   /* FRENTE */
-  .frente { background: var(--musgo); color: #F7F6F2; }
-  .frente .iso { position: absolute; right: -6mm; top: 50%; height: 78mm; transform: translateY(-50%); opacity: .09; }
-  .frente .conteudo { position: absolute; left: 13mm; top: 11mm; bottom: 11mm; width: 64mm;
-                      display: flex; flex-direction: column; justify-content: center; }
-  .frente .rot { font-family: var(--sans); font-size: 5.6pt; letter-spacing: .32em; text-transform: uppercase;
-                 font-weight: 500; color: var(--saude); margin-bottom: 4.2mm; display: flex; align-items: center; gap: 2.4mm; }
-  .frente .rot svg { width: 2.6mm; height: 2.6mm; }
-  .frente h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 21pt; line-height: 1.06;
-               letter-spacing: -.01em; }
-  .frente h1 b { font-weight: 400; color: var(--saude); }
-  .frente .fio { width: 12mm; height: .25mm; background: rgba(204,215,127,.6); margin: 5mm 0 3.6mm; }
-  .frente .ano { font-family: var(--sans); font-size: 6.4pt; font-weight: 300; letter-spacing: .06em; color: rgba(247,246,242,.78); }
+  .frente { color: var(--creme); }
+  .frente .canto { color: rgba(246,240,227,.82); }
+  .frente .arvore { position: absolute; left: 50%; top: 13mm; width: 25mm; transform: translateX(-50%); }
+  .frente .bloco { position: absolute; left: 0; right: 0; top: 47mm; text-align: center; }
+  .frente .script { font-family: 'Pinyon Script', cursive; font-size: 27pt; line-height: .95; color: #FBF7EE; }
+  .frente .script span { display: block; padding-left: 9mm; }
+  .frente .linha { margin-top: 4.2mm; font-family: 'Courier Prime', monospace; font-size: 5.6pt; line-height: 1.5; color: rgba(246,240,227,.9); }
 
   /* VERSO */
-  .verso { background: #EFE8DC; color: #4D392A; }
-  .verso .conteudo { position: absolute; left: 14mm; right: 14mm; top: 10mm; bottom: 10mm;
-                     display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
-  .verso .estrela { width: 3mm; height: 3mm; margin-bottom: 3.4mm; }
-  .verso p { margin: 0; font-family: var(--sans); font-weight: 300; font-size: 7.4pt; line-height: 1.6; }
-  .verso p + p { margin-top: 2.4mm; }
-  .verso .ass { margin-top: 4.6mm; font-family: var(--serif); font-size: 11pt; color: #3A2B20; }
-  .verso .logo { position: absolute; left: 0; right: 0; bottom: 8.5mm; display: flex; justify-content: center; }
-  .verso .logo img { height: 6mm; opacity: .85; }
+  .verso { color: var(--verde); }
+  .verso .canto { color: rgba(66,84,47,.8); }
+  .verso .janela { position: absolute; left: -2.6mm; right: -2.6mm; top: -2.6mm; height: 44mm; overflow: hidden; border-radius: 1.6mm 1.6mm 0 0;
+                   -webkit-mask: linear-gradient(#000 60%, transparent); mask: linear-gradient(#000 60%, transparent); }
+  .verso .fundo-script { position: absolute; left: -18mm; right: -18mm; top: 2mm; transform: rotate(-14deg); transform-origin: 50% 50%; }
+  .verso .fundo-script div { font-family: 'Mrs Saint Delafield', cursive; font-size: 25pt; line-height: 1.02; white-space: nowrap;
+                             color: rgba(66,84,47,.16); }
+  .verso .fundo-script div:nth-child(even) { margin-left: -9mm; }
+  .verso .bloco { position: absolute; left: 1mm; right: 1mm; top: 40mm; text-align: center; }
+  .verso .estrela { width: 5.4mm; height: 5.4mm; display: block; margin: 0 auto 3.6mm; }
+  .verso p { margin: 0; font-family: var(--sans); font-weight: 300; font-size: 6.6pt; line-height: 1.6; color: var(--verde-escuro); }
+  .verso p + p { margin-top: 2.2mm; }
+  .verso .ass { margin-top: 2.4mm; font-family: 'Mrs Saint Delafield', cursive; font-size: 19pt; line-height: 1; color: var(--verde); }
+  .verso .logo { position: absolute; left: 0; right: 0; bottom: 14mm; display: flex; justify-content: center; }
+  .verso .logo img { height: 4.6mm; opacity: .9; }
 </style></head><body>
 
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <filter id="reboco" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="5" seed="7" result="manchas"/>
+      <feColorMatrix in="manchas" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 0.56" result="sombra"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="21" result="manchas2"/>
+      <feColorMatrix in="manchas2" type="matrix" values="0 0 0 0 .8  0 0 0 0 .85  0 0 0 0 .7  0 0 0 -0.45 0.24" result="clarao"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="1" seed="3" result="grao"/>
+      <feColorMatrix in="grao" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -0.3 0.17" result="luz"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sombra"/><feMergeNode in="luz"/></feMerge>
+    </filter>
+    <filter id="papel" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .25  0 0 0 -0.4 0.24" result="gc"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="gc"/></feMerge>
+    </filter>
+    <filter id="aquarela" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="3" seed="4" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+</svg>
+
 <section class="face frente">
-  <img class="iso" src="../capa/isotipo-saude.svg" alt="">
-  <div class="conteudo">
-    <div class="rot"><svg viewBox="0 0 20 20"><path d="M10 0 C10.8 7 13 9.2 20 10 C13 10.8 10.8 13 10 20 C9.2 13 7 10.8 0 10 C7 9.2 9.2 7 10 0Z" fill="#CCD77F"/></svg>Boas festas</div>
-    <h1>Feliz Natal e um <b>Ano Novo</b> de saúde</h1>
-    <div class="fio"></div>
-    <div class="ano">Natal 2026 · Ano Novo 2027</div>
+  <svg class="fundo" viewBox="0 0 760 1060" preserveAspectRatio="none" data-selo="creme-sobre-verde"></svg>
+  <div class="miolo">
+    <div class="canto te">Feliz Natal</div><div class="canto td">25.12.2026</div>
+    <div class="canto be">Dra. Larissa Merola</div><div class="canto bd">Nutrologia</div>
+    <svg class="arvore" viewBox="0 0 100 130">
+      <defs><filter id="borrao" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.11" numOctaves="3" seed="9" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation=".2"/></filter></defs>
+      <g filter="url(#borrao)" fill="#FBF7EE">
+        <path d="M50 14 C46 24 40 32 32 38 C40 39 46 37 50 35 C54 37 60 39 68 38 C60 32 54 24 50 14Z" opacity=".86"/>
+        <path d="M50 26 C45 38 36 48 25 55 C36 57 45 54 50 51 C55 54 64 57 75 55 C64 48 55 38 50 26Z" opacity=".78"/>
+        <path d="M50 40 C44 54 32 66 19 73 C33 76 44 72 50 69 C56 72 67 76 81 73 C68 66 56 54 50 40Z" opacity=".72"/>
+        <path d="M50 56 C43 72 28 84 12 91 C30 95 43 90 50 87 C57 90 70 95 88 91 C72 84 57 72 50 56Z" opacity=".66"/>
+        <path d="M50 20 C47 30 43 36 38 40 C44 40 48 38 50 37Z M50 44 C47 54 41 62 33 67 C41 67 47 64 50 62Z M50 62 C46 74 38 82 28 87 C38 88 46 85 50 82Z" opacity=".35"/>
+      </g>
+      <rect x="48.6" y="88" width="2.8" height="16" rx="1" fill="#C9A98A" opacity=".85"/>
+      <path d="M50 1 C50.7 7 52 8.3 58 9 C52 9.7 50.7 11 50 17 C49.3 11 48 9.7 42 9 C48 8.3 49.3 7 50 1Z" fill="#CCD77F"/>
+      <g fill="#E8EDB8"><circle cx="42" cy="48" r="1.3"/><circle cx="60" cy="66" r="1.4"/><circle cx="36" cy="80" r="1.4"/><circle cx="56" cy="32" r="1.1"/><circle cx="68" cy="84" r="1.2"/><circle cx="47" cy="70" r="1.1"/><circle cx="54" cy="52" r="1"/></g>
+    </svg>
+    <div class="bloco">
+      <div class="script">Feliz<span>Natal</span></div>
+      <div class="linha">Que o Natal encontre a sua casa<br>em paz, e a mesa cheia de gente.</div>
+    </div>
   </div>
 </section>
 
 <section class="face verso">
-  <div class="conteudo">
-    <svg class="estrela" viewBox="0 0 20 20"><path d="M10 0 C10.8 7 13 9.2 20 10 C13 10.8 10.8 13 10 20 C9.2 13 7 10.8 0 10 C7 9.2 9.2 7 10 0Z" fill="#9AA35A"/></svg>
-    <p>Obrigada pela confiança em cada consulta deste ano.</p>
-    <p>Que 2027 chegue com saúde no corpo,<br>paz no coração e Deus guiando cada passo.</p>
-    <div class="ass">Com carinho, Larissa</div>
+  <svg class="fundo" viewBox="0 0 760 1060" preserveAspectRatio="none" data-selo="verde-sobre-creme"></svg>
+  <div class="miolo">
+    <div class="janela"><div class="fundo-script">
+      <div>Feliz Ano Novo · Feliz Ano Novo</div>
+      <div>Feliz Ano Novo · Feliz Ano Novo</div>
+      <div>Feliz Ano Novo · Feliz Ano Novo</div>
+      <div>Feliz Ano Novo · Feliz Ano Novo</div>
+    </div></div>
+    <div class="canto te">Feliz Ano Novo</div><div class="canto td">01.01.2027</div>
+    <div class="bloco">
+      <svg class="estrela" viewBox="-50 -50 100 100"><path id="est" fill="#42542F"/></svg>
+      <p>Obrigada por cada história<br>que você me confiou este ano.</p>
+      <p>Que 2027 venha com mais cuidado,<br>menos culpa, e Deus à frente de tudo.</p>
+      <div class="ass">Larissa</div>
+    </div>
   </div>
   <div class="logo"><img src="../capa/logo.png" alt="Dra. Larissa Merola"></div>
 </section>
 
+<script>
+(() => {
+  const pts = [], n = 8, R = 48, r = 13;
+  for (let i = 0; i < n * 2; i++) {
+    const a = Math.PI * i / n - Math.PI / 2, d = i % 2 ? r : R;
+    pts.push(`${(Math.cos(a) * d).toFixed(2)},${(Math.sin(a) * d).toFixed(2)}`);
+  }
+  document.getElementById('est').setAttribute('d', 'M' + pts.join(' L') + 'Z');
+})();
+// moldura de selo: fundo sangrado, selo com mordidas em meia-lua, painel interno arredondado (unidades: décimos de mm)
+document.querySelectorAll('svg.fundo').forEach((svg, k) => {
+  const verdeFora = svg.dataset.selo === 'creme-sobre-verde';
+  const VERDE = '#42542F', CREME = '#F6F0E3';
+  const fora = verdeFora ? VERDE : CREME, selo = verdeFora ? CREME : VERDE, dentro = verdeFora ? VERDE : CREME;
+  const S = { x: 58, y: 58, w: 760 - 116, h: 1060 - 116 };
+  const raio = 15, passo = 44, furos = [];
+  const lado = (x0, y0, x1, y1) => {
+    const L = Math.hypot(x1 - x0, y1 - y0), n = Math.round(L / passo);
+    for (let i = 0; i <= n; i++) furos.push([x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n]);
+  };
+  lado(S.x, S.y, S.x + S.w, S.y); lado(S.x, S.y + S.h, S.x + S.w, S.y + S.h);
+  lado(S.x, S.y, S.x, S.y + S.h); lado(S.x + S.w, S.y, S.x + S.w, S.y + S.h);
+  const P = { x: S.x + 36, y: S.y + 36, w: S.w - 72, h: S.h - 72 };
+  const textura = c => c === VERDE ? 'filter="url(#reboco)"' : 'filter="url(#papel)"';
+  svg.innerHTML = `
+    <mask id="m${k}"><rect width="760" height="1060" fill="#000"/><rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}" fill="#fff"/>
+      ${furos.map(([x, y]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${raio}" fill="#000"/>`).join('')}</mask>
+    <rect width="760" height="1060" fill="${fora}" ${textura(fora)}/>
+    <rect width="760" height="1060" fill="${selo}" ${textura(selo)} mask="url(#m${k})"/>
+    <rect x="${P.x}" y="${P.y}" width="${P.w}" height="${P.h}" rx="16" fill="${dentro}" ${textura(dentro)}/>`;
+});
+</script>
 </body></html>
