@@ -193,6 +193,74 @@ def svg_curvas_terra():
     linhas = "".join(f'<path d="M-40 {120+i*58} C240 {60+i*58} 520 {200+i*58} 1120 {100+i*58}" fill="none" stroke="{OURO}" stroke-width="3" opacity="{.25 + (i % 3) * .1:.2f}"/>' for i in range(14))
     return f'<svg viewBox="0 0 1080 900" width="1080" height="900">{linhas}</svg>'
 
+def svg_balanca(w=220):
+    return (f'<svg viewBox="0 0 400 360" width="{w}" height="{w*360//400}" fill="none" stroke="{OURO}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">'
+            f'<path d="M200 40 V320 M120 320 H280 M60 90 H340"/><circle cx="200" cy="40" r="14" fill="{OURO}"/>'
+            f'<path d="M60 90 L20 200 M60 90 L100 200 M340 90 L300 200 M340 90 L380 200"/>'
+            f'<path d="M14 200 C20 250 100 250 106 200Z" fill="{OURO}"/><path d="M294 200 C300 250 380 250 386 200Z" fill="{OURO}"/></svg>')
+
+def svg_cena_pais():
+    morros = (f'<path d="M0 520 C200 430 380 470 560 420 C760 370 900 430 1080 400 V1000 H0Z" fill="#3b5d38"/>'
+              f'<path d="M0 640 C240 560 460 620 700 570 C860 540 980 580 1080 560 V1000 H0Z" fill="#2f4a2a"/>'
+              f'<path d="M0 760 C300 700 600 760 1080 700 V1000 H0Z" fill="#22361f"/>')
+    sol = f'<circle cx="760" cy="430" r="150" fill="{OURO}"/><circle cx="760" cy="430" r="200" fill="{OURO}" opacity=".18"/>'
+    cerca = "".join(f'<rect x="{60+i*90}" y="{690-i*4}" width="10" height="70" fill="#5a4630"/>' for i in range(6)) + \
+            '<path d="M60 705 L520 685 M60 730 L520 710" stroke="#5a4630" stroke-width="5"/>'
+    caminho = '<path d="M520 1000 C540 900 600 820 700 760 C720 750 740 745 760 740 L790 742 C740 770 680 830 660 1000Z" fill="#c9a875" opacity=".75"/>'
+    def pessoa(x, y, s):
+        return (f'<g transform="translate({x} {y}) scale({s})" fill="{TINTA}">'
+                f'<ellipse cx="0" cy="-232" rx="46" ry="11"/><path d="M-24 -232 C-24 -262 -14 -270 0 -270 C14 -270 24 -262 24 -232Z"/>'
+                f'<circle cx="0" cy="-210" r="22"/><path d="M-34 -186 C-38 -120 -34 -80 -26 -76 L26 -76 C34 -80 38 -120 34 -186 C20 -194 -20 -194 -34 -186Z"/>'
+                f'<path d="M-22 -80 L-30 0 L-14 0 L-4 -70 L4 -70 L14 0 L30 0 L22 -80Z"/></g>')
+    braco = f'<path d="M690 742 C700 760 720 770 752 768" stroke="{TINTA}" stroke-width="14" fill="none" stroke-linecap="round"/>'
+    return (f'<svg viewBox="0 0 1080 1000" width="1080" height="1000">{sol}{morros}{cerca}{caminho}'
+            f'{pessoa(660, 820, 1.25)}{pessoa(780, 812, .78)}{braco}</svg>')
+
+def svg_mesa_contador():
+    linhas = "".join(f'<line x1="{x0}" y1="{150+i*34}" x2="{x0+250}" y2="{150+i*34}" stroke="#b9ad8c" stroke-width="3"/>' for x0 in (150, 450) for i in range(10))
+    nums = "".join(f'<text x="{x0+240}" y="{176+i*34}" text-anchor="end" font-family="HN" font-size="22" fill="{TINTA}" opacity=".7">{n}</text>'
+                   for x0 in (150, 450) for i, n in enumerate(["1.250", "3.480", "920", "12.300", "4.075", "860", "2.140", "7.910", "530"]))
+    teclas = "".join(f'<rect x="{772+c*46}" y="{512+r*44}" width="36" height="34" rx="6" fill="{CREME if (r, c) != (3, 3) else OURO}"/>' for r in range(4) for c in range(4))
+    return (f'<svg viewBox="0 0 1080 1000" width="1080" height="1000">'
+            f'<rect x="110" y="90" width="620" height="460" rx="10" fill="#f3ecd6" transform="rotate(-4 420 320)"/>'
+            f'<g transform="rotate(-4 420 320)"><line x1="420" y1="100" x2="420" y2="540" stroke="#c9bd98" stroke-width="6"/>{linhas}{nums}'
+            f'<text x="150" y="128" font-family="HN" font-weight="700" font-size="26" fill="{BORDO}">RECEITAS</text>'
+            f'<text x="450" y="128" font-family="HN" font-weight="700" font-size="26" fill="{BORDO}">DESPESAS</text></g>'
+            f'<rect x="750" y="420" width="230" height="330" rx="26" fill="{TINTA}" transform="rotate(8 865 585)"/>'
+            f'<g transform="rotate(8 865 585)"><rect x="772" y="440" width="186" height="56" rx="8" fill="#2e3a24"/>'
+            f'<text x="948" y="480" text-anchor="end" font-family="HN" font-size="30" fill="{OURO}">36.465</text>{teclas}</g>'
+            f'<path d="M220 640 L560 720" stroke="{OURO}" stroke-width="16" stroke-linecap="round"/><path d="M560 720 L590 727" stroke="{TINTA}" stroke-width="10" stroke-linecap="round"/>'
+            f'<circle cx="300" cy="820" r="92" fill="{CREME}"/><circle cx="300" cy="820" r="70" fill="#4a2a14"/><path d="M392 800 C440 800 440 860 392 850" fill="none" stroke="{CREME}" stroke-width="16"/>'
+            f'<g fill="none" stroke="{TINTA}" stroke-width="8"><circle cx="640" cy="860" r="52"/><circle cx="770" cy="860" r="52"/><path d="M692 858 C700 842 710 842 718 858"/></g></svg>')
+
+def svg_natal_sede():
+    import random
+    rnd = random.Random(11)
+    estrelas = "".join(f'<circle cx="{rnd.randint(10, 1070)}" cy="{rnd.randint(10, 520)}" r="{rnd.choice([2, 2, 3, 4])}" fill="{CREME}" opacity="{rnd.uniform(.35, .9):.2f}"/>' for _ in range(90))
+    raios = "".join(f'<line x1="0" y1="0" x2="0" y2="-{rnd.randint(120, 230)}" transform="rotate({a})"/>' for a in range(0, 360, 20))
+    estrela = (f'<g transform="translate(540 190)"><g stroke="{OURO}" stroke-width="3" opacity=".6">{raios}</g>'
+               f'<path d="M0,-90 L18,-18 L90,0 L18,18 L0,90 L-18,18 L-90,0 L-18,-18Z" fill="{OURO}"/></g>')
+    morro = f'<path d="M0 760 C260 690 520 720 760 680 C900 660 1000 680 1080 670 V1000 H0Z" fill="#1d2b18"/>'
+    janela = lambda x, y: f'<rect x="{x}" y="{y}" width="56" height="70" fill="#f2c96b"/><path d="M{x+28} {y} V{y+70} M{x} {y+35} H{x+56}" stroke="#7a4a1e" stroke-width="6"/>'
+    casa = (f'<path d="M250 560 L540 420 L830 560Z" fill="{BORDO}"/><rect x="290" y="560" width="500" height="200" fill="{CREME}"/>'
+            + janela(330, 600) + janela(430, 600) + janela(640, 600) + janela(720, 600)
+            + f'<rect x="520" y="640" width="60" height="120" fill="#7a4a1e"/><circle cx="568" cy="700" r="5" fill="{OURO}"/>'
+            f'<path d="M290 560 H790" stroke="#4a1c0b" stroke-width="8"/>')
+    arvore = (f'<path d="M900 520 L960 640 L840 640Z" fill="#3b5d38"/><path d="M900 470 L950 570 L850 570Z" fill="#41663e"/>'
+              f'<rect x="892" y="640" width="16" height="40" fill="#5a3d22"/>'
+              + "".join(f'<circle cx="{x}" cy="{y}" r="7" fill="{c}"/>' for x, y, c in [(880, 600, OURO), (925, 615, BORDO), (900, 545, OURO), (870, 630, CREME), (940, 635, OURO)]))
+    cerca = "".join(f'<rect x="{30+i*60}" y="700" width="8" height="70" fill="#5a4630"/>' for i in range(4)) + '<path d="M30 715 H218 M30 740 H218" stroke="#5a4630" stroke-width="5"/>'
+    return f'<svg viewBox="0 0 1080 1000" width="1080" height="1000">{estrelas}{estrela}{morro}{casa}{arvore}{cerca}</svg>'
+
+def svg_amanhecer_lavoura():
+    sol = (f'<circle cx="540" cy="520" r="320" fill="{OURO}" opacity=".12"/><circle cx="540" cy="520" r="230" fill="{OURO}"/>'
+           + "".join(f'<rect x="-5" y="-470" width="10" height="140" rx="5" fill="{OURO}" opacity="{.8 if a % 30 == 0 else .4}" transform="translate(540 520) rotate({a})"/>' for a in range(-80, 81, 16)))
+    chao = f'<rect x="0" y="520" width="1080" height="480" fill="#2a1d12"/>'
+    sulcos = "".join(f'<path d="M540 520 L{x} 1000" stroke="{OURO}" stroke-width="{3 if abs(x-540) > 400 else 4}" opacity=".55"/>' for x in range(-900, 1981, 120))
+    plantas = "".join(f'<path d="M{540 + (x-540)*t:.0f} {520 + 480*t:.0f} l-{6*t+2:.0f} -{20*t+6:.0f} M{540 + (x-540)*t:.0f} {520 + 480*t:.0f} l{6*t+2:.0f} -{20*t+6:.0f}" stroke="#6fb552" stroke-width="{2+3*t:.1f}" stroke-linecap="round"/>'
+                      for x in range(-900, 1981, 120) for t in (.35, .55, .75, .95))
+    return f'<svg viewBox="0 0 1080 1000" width="1080" height="1000">{sol}{chao}{sulcos}{plantas}<rect x="0" y="512" width="1080" height="10" fill="{VERDE}"/></svg>'
+
 def L_livre(d):
     fundo, tinta = d.get("fundo", VERDE), d.get("tinta", CREME)
     claro = d.get("claro", fundo not in (CREME,))
@@ -292,10 +360,14 @@ DATAS = [
       kick="Dia Internacional do Cooperativismo", titulo="Juntos, o produtor<br>vai mais longe.", msg="Às cooperativas e a quem faz parte delas."),
  dict(id="d10", ano=2027, arq="28-07-dia-do-agricultor", L="full", data="28 de julho", foto="agricultor.jpg", foco="center 70%", veu="rgba(46,24,10,.94)",
       titulo="Dia do<br>Agricultor", msg="Toda mesa cheia começa<br>nas mãos de um agricultor."),
- dict(id="d11", ano=2027, arq="08-08-dia-dos-pais", L="ilustra", data="8 de agosto", fundo=VERDE, svg=svg_dois_chapeus(), listras=True, ydes=420,
-      kick="Feliz Dia dos Pais", titulo="O exemplo passa<br>de pai pra filho.", msg="Ao pai que ensinou o valor da terra<br>com o próprio trabalho."),
- dict(id="d12", ano=2027, arq="11-08-dia-do-advogado", L="card", data="11 de agosto", src=EQ + "socios-4.jpg", fundo=CREME, tinta=TINTA, foco="center", cart="top:300px;height:490px", ytexto=930,
-      kick="Dia do Advogado", titulo="Advogar para<br>quem produz.", msg="A todos os advogados e advogadas,<br>nossa homenagem."),
+ dict(id="d11", ano=2027, arq="08-08-dia-dos-pais", L="livre", data="8 de agosto", fundo="#1a2414",
+      html=f'<div class="desenho" style="top:0">{svg_cena_pais()}</div>'
+           + '<div class="meio" style="top:1110px"><p class="kick">Feliz Dia dos Pais</p><h1 style="font-size:124px">O exemplo<br>passa de pai<br>pra filho.</h1><p class="msg">Ao pai que ensinou o valor da terra<br>com o próprio trabalho.</p></div>'),
+ dict(id="d12", ano=2027, arq="11-08-dia-do-advogado", L="livre", data="11 de agosto", fundo=VERDE,
+      html='<div class="listras"></div><div class="fantasma">11</div>'
+           + f'<div class="cartao" style="top:560px;height:520px;box-shadow:0 0 0 4px {OURO},0 30px 60px rgba(0,0,0,.45)"><img src="{EQ}socios-4.jpg" style="object-position:center"></div>'
+           + f'<div class="desenho" style="top:250px;justify-content:flex-start;left:96px">{svg_balanca(230)}</div>'
+           + '<div class="meio" style="top:1180px"><p class="kick">11 de agosto</p><h1 style="font-size:150px">Dia do<br>Advogado</h1><p class="msg">A quem escolheu defender<br>o direito de quem produz.</p></div>'),
  dict(id="d13", ano=2027, arq="28-08-aniversario-de-araguari", L="livre", data="28 de agosto", fundo=VERDE,
       html=f'<div class="desenho" style="top:290px">{svg_bandeira_araguari(880)}</div><div class="desenho" style="top:920px">{svg_bando_periquitos()}</div>'
            + '<div class="meio" style="top:1270px"><p class="kick">Feliz aniversário</p><h1 style="font-size:170px">Araguari</h1><p class="msg">A cidade que é a nossa casa.<br>Parabéns a quem vive e trabalha aqui.</p></div>'),
@@ -304,8 +376,9 @@ DATAS = [
            + '<div class="meio cen" style="top:1220px"><p class="kick">9 de setembro</p><h1 class="m" style="font-size:104px">Dia do Médico<br>Veterinário</h1><p class="msg">Ao parceiro que cuida<br>da saúde do rebanho.</p></div>'),
  dict(id="d15", ano=2027, arq="21-09-dia-da-arvore", L="full", data="21 de setembro", foto="ipe.jpg", foco="center", veu="rgba(18,30,22,.94)",
       titulo="Dia da<br>Árvore", msg="Quem planta uma árvore<br>pensa nas próximas gerações."),
- dict(id="d16", ano=2027, arq="22-09-dia-do-contador", L="ilustra", data="22 de setembro", fundo=CREME, tinta=TINTA, svg=svg_calculadora(), ydes=230,
-      kick="Dia do Contador", titulo="Parceiro de mesa<br>no planejamento.", msg="A quem divide com a gente<br>o cuidado com o patrimônio do produtor."),
+ dict(id="d16", ano=2027, arq="22-09-dia-do-contador", L="livre", data="22 de setembro", fundo="#7a4a2a",
+      html='<div class="madeira"></div>' + f'<div class="desenho" style="top:190px">{svg_mesa_contador()}</div>'
+           + '<div class="meio" style="top:1210px"><p class="kick">Dia do Contador</p><h1 class="m" style="font-size:110px">Parceiro de mesa<br>no planejamento.</h1><p class="msg">A quem divide com a gente o cuidado<br>com o patrimônio do produtor.</p></div>'),
  dict(id="d17", ano=2027, arq="30-09-dia-da-secretaria", L="card", data="30 de setembro", src=EQ + "c_janaina.jpg", fundo=BORDO, tinta=CREME, foco="center 30%",
       kick="Dia da Secretária", titulo="A primeira voz<br>de quem nos procura.", msg="Obrigado, Janaina, pelo cuidado<br>com cada pessoa que atendemos."),
  dict(id="d18", ano=2027, arq="01-10-dia-nacional-do-idoso", L="moldura", data="1º de outubro", foto="idoso.jpg", foco="center",
@@ -323,17 +396,19 @@ DATAS = [
       extra=f'<div class="desenho" style="top:150px">{svg_estrelas()}</div>', ytexto=1180,
       kick="Proclamação da República", titulo="As instituições<br>que nos protegem.", msg="São elas que garantem<br>os direitos de cada cidadão."),
  dict(id="d24", ano=2027, arq="30-11-estatuto-da-terra-63-anos", L="livre", data="30 de novembro", fundo=CREME, tinta=TINTA, claro=False,
-      html=f'<div class="desenho" style="top:220px">{svg_curvas_terra()}</div><div class="numero" style="color:{BORDO};font-size:760px;top:230px">63</div>'
+      html=f'<div class="desenho" style="top:220px">{svg_curvas_terra()}</div><div class="numero" style="color:{BORDO};font-size:700px;top:330px">63</div>'
            + '<div class="selo-lei">Lei nº 4.504<br><b>30 · 11 · 1964</b></div>'
-           + '<div class="meio" style="top:1150px"><p class="kick">Estatuto da Terra</p><h1 class="m" style="font-size:96px">63 anos da lei<br>que rege o campo.</h1><p class="msg">Lei 4.504, de 30 de novembro de 1964,<br>a base do direito agrário.</p></div>'),
+           + '<div class="meio" style="top:1210px"><p class="kick">Estatuto da Terra</p><h1 class="m" style="font-size:96px">63 anos da lei<br>que rege o campo.</h1><p class="msg">Lei 4.504, de 30 de novembro de 1964,<br>a base do direito agrário.</p></div>'),
  dict(id="d25", ano=2027, arq="05-12-dia-mundial-do-solo", L="full", data="5 de dezembro", foto="solo-vermelho.jpg", foco="center", veu="rgba(60,20,8,.94)",
       titulo="Dia Mundial<br>do Solo", msg="Solo vivo, fazenda viva."),
  dict(id="d26", ano=2027, arq="08-12-dia-da-justica", L="moldura", data="8 de dezembro", foto="justica-223.jpg", foco="center 45%",
       titulo="Dia da Justiça", msg="A justiça começa no respeito<br>a cada direito."),
- dict(id="n27", ano=2027, arq="24-12-natal", L="ilustra", data="24 de dezembro", fundo=CREME, tinta=TINTA, svg=svg_arvore(), ydes=230, centro=True, ytexto=1100, h1="font-size:150px",
-      kick="Natal", titulo="Feliz Natal", msg="Que a família reunida seja<br>o melhor presente do ano."),
- dict(id="v27", ano=2027, arq="31-12-ano-novo", L="ilustra", data="31 de dezembro", fundo=VERDE, svg=svg_sol(), ydes=360, centro=True, ytexto=960, h1="font-size:260px;color:#b8943d",
-      kick="Feliz ano novo", titulo="2028", msg="Que o novo ano nasça<br>com boas safras e boas notícias."),
+ dict(id="n27", ano=2027, arq="24-12-natal", L="livre", data="24 de dezembro", fundo="#0e1a12",
+      html=f'<div class="desenho" style="top:120px">{svg_natal_sede()}</div>'
+           + '<div class="meio cen" style="top:1160px"><p class="kick">24 de dezembro</p><h1 style="font-size:170px">Feliz Natal</h1><p class="msg">Que a família reunida seja<br>o melhor presente do ano.</p></div>'),
+ dict(id="v27", ano=2027, arq="31-12-ano-novo", L="livre", data="31 de dezembro", fundo=VERDE,
+      html=f'<div class="desenho" style="top:120px">{svg_amanhecer_lavoura()}</div>'
+           + '<div class="meio cen" style="top:1140px"><p class="kick">Feliz ano novo</p><h1 style="font-size:270px;color:#b8943d;letter-spacing:-.06em">2028</h1><p class="msg">Que o novo ano nasça<br>com boas safras e boas notícias.</p></div>'),
 ]
 
 CSS = f'''@font-face{{font-family:HN;src:url({G}/fontes/helvetica/HelveticaNeueLight.otf);font-weight:300}}
@@ -372,7 +447,9 @@ h1.m{{font-size:84px;line-height:1.04;letter-spacing:-.04em}}
 .gota{{position:absolute;left:150px;top:250px;width:780px;height:960px;clip-path:path("M390 0 C390 0 0 470 0 650 C0 830 175 960 390 960 C605 960 780 830 780 650 C780 470 390 0 390 0Z")}}
 .gota img{{width:100%;height:100%;object-fit:cover}}
 .gotas{{position:absolute;inset:0;background:radial-gradient(circle at 12% 30%,rgba(235,227,200,.18) 0 18px,transparent 19px),radial-gradient(circle at 88% 22%,rgba(235,227,200,.14) 0 26px,transparent 27px),radial-gradient(circle at 84% 55%,rgba(235,227,200,.12) 0 14px,transparent 15px),radial-gradient(circle at 10% 62%,rgba(235,227,200,.1) 0 22px,transparent 23px)}}
-.selo-lei{{position:absolute;right:96px;top:860px;width:250px;height:250px;border-radius:50%;border:4px solid {TINTA};display:flex;align-items:center;justify-content:center;text-align:center;font:400 30px/1.3 HN;transform:rotate(-12deg);z-index:3}}
+.fantasma{{position:absolute;right:60px;top:180px;text-align:right;font:700 470px/.82 HN;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:3px rgba(184,148,61,.45)}}
+.madeira{{position:absolute;inset:0;background:repeating-linear-gradient(176deg,rgba(0,0,0,.08) 0 3px,transparent 3px 26px),linear-gradient(180deg,#8a5634,#5e3820 62%,#2a1a10 72%)}}
+.selo-lei{{position:absolute;right:96px;top:900px;width:250px;height:250px;border-radius:50%;border:4px solid {TINTA};display:flex;align-items:center;justify-content:center;text-align:center;font:400 30px/1.3 HN;transform:rotate(-12deg);z-index:3}}
 .selo-lei b{{font-weight:700}}
 .duo{{display:flex;flex-direction:column;align-items:center}} .duo svg+svg{{margin-top:-150px}}
 .esc h1,.esc .msg{{text-shadow:0 2px 24px rgba(0,0,0,.25)}}
