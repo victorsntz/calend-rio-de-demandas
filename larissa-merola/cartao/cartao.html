@@ -1,0 +1,112 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Cartão de fim de ano 2026</title>
+<link rel="stylesheet" href="../capa/fonts/fonts.css"><link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="../capa/tokens.css">
+<style>
+  /* Cartão de fim de ano, só frente. 10 x 7 cm paisagem + 3 mm de sangria = 106 x 76 mm.
+     Margem de segurança: 5 mm do corte (8 mm da borda do arquivo).
+     Cores da frente aprovada (verde com selo branco) e layout do verso (centralizado, estrela, mensagem, logo). */
+  @page { size: 106mm 76mm; margin: 0; }
+  :root { --verde: #42542F; --verde-escuro: #36452A; --creme: #F6F0E3; }
+  html, body { margin: 0; padding: 0; }
+  .face { position: relative; width: 106mm; height: 76mm; overflow: hidden; color: var(--creme); }
+  .face > svg.fundo { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .miolo { position: absolute; left: 11mm; right: 11mm; top: 11mm; bottom: 11mm; }
+  .canto { position: absolute; font-family: 'Courier Prime', monospace; font-size: 4.6pt; letter-spacing: .02em; color: rgba(246,240,227,.8); }
+  .canto.te { left: 0; top: 0; } .canto.td { right: 0; top: 0; text-align: right; }
+  .canto.be { left: 0; bottom: 0; } .canto.bd { right: 0; bottom: 0; text-align: right; }
+
+  /* "Feliz Natal · Feliz Ano Novo" escrito à mão no fundo, bem apagado nas bordas e sumindo no centro */
+  .janela { position: absolute; inset: -2.6mm; overflow: hidden; border-radius: 1.6mm;
+            -webkit-mask: radial-gradient(ellipse 46% 52% at 50% 50%, transparent 55%, #000 100%);
+                    mask: radial-gradient(ellipse 46% 52% at 50% 50%, transparent 55%, #000 100%); }
+  .fundo-script { position: absolute; left: -20mm; right: -20mm; top: -8mm; transform: rotate(-14deg); transform-origin: 50% 50%; }
+  .fundo-script div { font-family: 'Mrs Saint Delafield', cursive; font-size: 24pt; line-height: 1.02; white-space: nowrap;
+                      color: rgba(246,240,227,.10); }
+  .fundo-script div:nth-child(even) { margin-left: -12mm; }
+
+  /* estrela, título, texto e logo formam um bloco só, centralizado na altura e na largura do painel */
+  .bloco { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+  .estrela { width: 4.4mm; height: 4.4mm; display: block; margin: 0 auto 1.2mm; }
+  .titulo { font-family: 'Pinyon Script', cursive; font-size: 23pt; line-height: 1.15; color: #FBF7EE; white-space: nowrap; }
+  .bloco p { margin: 2.2mm 0 0; font-family: var(--sans); font-weight: 300; font-size: 6.4pt; line-height: 1.6; color: rgba(246,240,227,.94); }
+  .logo { margin-top: 5mm; display: flex; justify-content: center; }
+  .logo img { height: 4.2mm; opacity: .9; }
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <filter id="reboco" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="5" seed="7" result="manchas"/>
+      <feColorMatrix in="manchas" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 0.56" result="sombra"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="21" result="manchas2"/>
+      <feColorMatrix in="manchas2" type="matrix" values="0 0 0 0 .8  0 0 0 0 .85  0 0 0 0 .7  0 0 0 -0.45 0.24" result="clarao"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="1" seed="3" result="grao"/>
+      <feColorMatrix in="grao" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -0.3 0.17" result="luz"/>
+      <feComposite in="sombra" in2="SourceGraphic" operator="in" result="sombraDentro"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sombraDentro"/></feMerge>
+    </filter>
+    <filter id="papel" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .25  0 0 0 -0.4 0.24" result="gc"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="gc"/></feMerge>
+    </filter>
+    <filter id="aquarela" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="3" seed="4" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+</svg>
+
+<section class="face">
+  <svg class="fundo" viewBox="0 0 1060 760" preserveAspectRatio="none" data-selo="creme-sobre-verde"></svg>
+  <div class="miolo">
+    <div class="janela"><div class="fundo-script">
+      <div>Feliz Natal · Feliz Ano Novo · Feliz Natal · Feliz Ano Novo</div>
+      <div>Feliz Ano Novo · Feliz Natal · Feliz Ano Novo · Feliz Natal</div>
+      <div>Feliz Natal · Feliz Ano Novo · Feliz Natal · Feliz Ano Novo</div>
+      <div>Feliz Ano Novo · Feliz Natal · Feliz Ano Novo · Feliz Natal</div>
+      <div>Feliz Natal · Feliz Ano Novo · Feliz Natal · Feliz Ano Novo</div>
+      <div>Feliz Ano Novo · Feliz Natal · Feliz Ano Novo · Feliz Natal</div>
+    </div></div>
+
+    <div class="bloco">
+      <svg class="estrela" viewBox="-50 -50 100 100"><path id="est" fill="#CCD77F"/></svg>
+      <div class="titulo">Boas Festas</div>
+      <p>Obrigada por fazer parte do meu ano.<br>Que a paz que nasceu em Belém chegue até a sua casa,<br>e que 2027 venha com saúde, leveza e fé<br>pra recomeçar sempre que for preciso.</p>
+      <div class="logo"><img src="../capa/logo-branca.png" alt="Dra. Larissa Merola"></div>
+    </div>
+  </div>
+</section>
+
+<script>
+(() => {
+  const pts = [], n = 8, R = 48, r = 13;
+  for (let i = 0; i < n * 2; i++) {
+    const a = Math.PI * i / n - Math.PI / 2, d = i % 2 ? r : R;
+    pts.push(`${(Math.cos(a) * d).toFixed(2)},${(Math.sin(a) * d).toFixed(2)}`);
+  }
+  document.getElementById('est').setAttribute('d', 'M' + pts.join(' L') + 'Z');
+})();
+// moldura de selo: fundo sangrado, selo com mordidas em meia-lua, painel interno arredondado (unidades: décimos de mm)
+document.querySelectorAll('svg.fundo').forEach((svg, k) => {
+  const verdeFora = svg.dataset.selo === 'creme-sobre-verde';
+  const VERDE = '#42542F', CREME = '#F6F0E3';
+  const fora = verdeFora ? VERDE : CREME, selo = verdeFora ? CREME : VERDE, dentro = verdeFora ? VERDE : CREME;
+  const S = { x: 58, y: 58, w: 1060 - 116, h: 760 - 116 };
+  const raio = 15, passo = 44, furos = [];
+  const lado = (x0, y0, x1, y1) => {
+    const L = Math.hypot(x1 - x0, y1 - y0), n = Math.round(L / passo);
+    for (let i = 0; i <= n; i++) furos.push([x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n]);
+  };
+  lado(S.x, S.y, S.x + S.w, S.y); lado(S.x, S.y + S.h, S.x + S.w, S.y + S.h);
+  lado(S.x, S.y, S.x, S.y + S.h); lado(S.x + S.w, S.y, S.x + S.w, S.y + S.h);
+  const P = { x: S.x + 36, y: S.y + 36, w: S.w - 72, h: S.h - 72 };
+  const textura = c => c === VERDE ? 'filter="url(#reboco)"' : '';   // só a mancha suave no verde, sem grão
+  svg.innerHTML = `
+    <mask id="m${k}"><rect width="1060" height="760" fill="#000"/><rect x="${S.x}" y="${S.y}" width="${S.w}" height="${S.h}" fill="#fff"/>
+      ${furos.map(([x, y]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${raio}" fill="#000"/>`).join('')}</mask>
+    <rect width="1060" height="760" fill="${fora}" ${textura(fora)}/>
+    <rect width="1060" height="760" fill="${selo}" ${textura(selo)} mask="url(#m${k})"/>
+    <rect x="${P.x}" y="${P.y}" width="${P.w}" height="${P.h}" rx="16" fill="${dentro}" ${textura(dentro)}/>`;
+});
+</script>
+</body></html>
