@@ -98,6 +98,20 @@ def svg_arvore():
 <path d="M300,-10 L312,22 L346,22 L318,42 L328,74 L300,54 L272,74 L282,42 L254,22 L288,22Z" fill="{OURO}" transform="translate(0 0)"/>
 <line x1="120" y1="552" x2="480" y2="552" stroke="{TINTA}" stroke-width="3"/></svg>'''
 
+def svg_fogos():
+    import math, random
+    rnd = random.Random(7)
+    out = []
+    for cx, cy, r, n, cor in [(300, 300, 230, 28, OURO), (760, 210, 170, 22, CREME), (820, 560, 120, 18, OURO), (130, 640, 100, 16, CREME)]:
+        for i in range(n):
+            a = 2 * math.pi * i / n + rnd.uniform(-.05, .05)
+            r0, r1 = r * .28, r * rnd.uniform(.8, 1)
+            x0, y0, x1, y1 = cx + r0*math.cos(a), cy + r0*math.sin(a), cx + r1*math.cos(a), cy + r1*math.sin(a)
+            out.append(f'<line x1="{x0:.0f}" y1="{y0:.0f}" x2="{x1:.0f}" y2="{y1:.0f}" stroke="{cor}" stroke-width="5" stroke-linecap="round"/>')
+            out.append(f'<circle cx="{cx + (r1+16)*math.cos(a):.0f}" cy="{cy + (r1+16)*math.sin(a):.0f}" r="6" fill="{cor}"/>')
+    pts = "".join(f'<circle cx="{rnd.randint(20, 1040)}" cy="{rnd.randint(20, 860)}" r="{rnd.choice([2, 3, 4])}" fill="{CREME}" opacity="{rnd.uniform(.3, .8):.2f}"/>' for _ in range(70))
+    return f'<svg viewBox="0 0 1080 880" width="1080" height="880">{pts}{"".join(out)}</svg>'
+
 def svg_sol():
     raios = "".join(f'<rect x="-6" y="-470" width="12" height="150" rx="6" fill="{OURO}" transform="rotate({a})" opacity="{.9 if a % 30 == 0 else .45}"/>' for a in range(-90, 91, 15))
     return f'<svg viewBox="-520 -500 1040 520" width="1000" height="500"><g>{raios}</g><circle r="280" fill="{OURO}"/><rect x="-520" y="0" width="1040" height="30" fill="{VERDE}"/></svg>'
@@ -169,8 +183,8 @@ DATAS = [
  # ---------------------------------------------------------------- 2026
  dict(id="n26", ano=2026, arq="24-12-natal", L="ilustra", data="24 de dezembro", svg=svg_estrela(), listras=True, centro=True, ydes=260, ytexto=1060, h1="font-size:150px",
       kick="Natal", titulo="Feliz Natal", msg="Que a mesa cheia e a família reunida<br>sejam a melhor colheita do ano."),
- dict(id="v26", ano=2026, arq="31-12-ano-novo", L="numero", data="31 de dezembro", numero="2027", fundo=BORDO, tinta=CREME, destaque=OURO, num="font-size:390px;top:330px", ytexto=1040,
-      kick="Feliz ano novo", titulo="Que venha um ano<br>de boa safra.", msg="Obrigado pela confiança em 2026.<br>Seguimos juntos."),
+ dict(id="v26", ano=2026, arq="31-12-ano-novo", L="ilustra", data="31 de dezembro", fundo="#0d120b", svg=svg_fogos(), ydes=250, centro=True, ytexto=1000,
+      kick="Feliz ano novo", titulo="2027", h1="font-size:300px;color:#b8943d;letter-spacing:-.06em", msg="Que venha um ano de boa safra.<br>Obrigado pela confiança em 2026."),
  # ---------------------------------------------------------------- 2027
  dict(id="d01", ano=2027, arq="24-01-dia-do-aposentado", L="ilustra", data="24 de janeiro", fundo=CREME, tinta=TINTA, svg=svg_chapeu_gancho(), ydes=250,
       kick="Dia do Aposentado", titulo="O chapéu pendurado<br>conta uma história.", msg="Uma vida inteira de trabalho<br>merece descanso com dignidade."),
