@@ -1655,3 +1655,4 @@ Pedido do Victor. 28 datas, 18 pra usar, em PDF: `calendario/saida/Datas_Comemor
 - 14/12: story 1 do banco de talentos com a foto dos 4 sócios (gorayeb(8), cortada abaixo da logo antiga); a foto da equipe saiu porque uma advogada foi desligada.
 
 **14/12/2026, conferência** · A holding x inventário de hoje não apareceu no feed. Entrou um post fora da agenda: vídeo da confraternização, "Obrigado, 2026".
+- 15/12: aniversários pela planilha do Victor (11 pessoas, cargos da planilha): saíram Fabiana e a Jéssica de blazer; entraram Lucas (estagiário) e Graziele (advogada), ainda sem retrato, com o símbolo no lugar da foto. Data no selo, arquivos nomeados aniversario-DD-MM-nome.
