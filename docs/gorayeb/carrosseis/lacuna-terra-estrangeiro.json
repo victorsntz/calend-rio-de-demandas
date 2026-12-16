@@ -1,0 +1,112 @@
+{
+ "id": "lacuna-terra-estrangeiro",
+ "idv": 2,
+ "titulo": "A lacuna legal: terra rural, dívida e credor estrangeiro",
+ "nota": "Carrossel que o Fernando mandou (7 telas) refeito no padrão FTG, 8 telas. Capa, porteira aberta (tela 4), números (tela 6) e fecho em HTML (modelos/lacuna-terra.html, #lac1 #lac4 #lac6 #lac8). Foto em 4 telas. Fatos conferidos em 16/12: Lei 5.709/1971 arts. 1º, 5º e 12; Lei 8.629/1993 art. 23; STF, ADPF 342 e ACO 2.463 (23/04/2026); Lei 9.514/1997 arts. 26 e 27; Copom 9/12/2026; Imea Funding da soja 26/27; CC art. 167. Correções sobre o original: tirado 'sem prazo de revenda' (a lei manda leiloar em 60 dias) e dito que pode sobrar dívida depois do leilão.",
+ "slides": [
+  {
+   "tipo": "capa-tipo",
+   "titulo": "capa em HTML (modelos/lacuna-terra.html, #lac1)"
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/cerca-mourao-pasto.jpg",
+   "veu": "verde",
+   "foco": "center 40%",
+   "tese": "Para comprar,\nhá cerca.",
+   "texto": "Empresa estrangeira só compra\nterra rural com projeto aprovado.\nVale também para a brasileira\ncontrolada por estrangeiros.\nAcima de 100 módulos,\nsó com o aval do Congresso.\nO STF confirmou a regra\nem abril de 2026."
+  },
+  {
+   "tipo": "figura",
+   "figura": "blocos",
+   "titulo": "E cada município\ntem um teto.",
+   "valor": 25,
+   "destaque": "25%",
+   "rotulo": "da área do município, no máximo",
+   "resto": "cada quadrado é um por cento",
+   "legenda": "Somados, os estrangeiros não passam disso. Cada nacionalidade, de 10%.",
+   "fonte": "Lei 5.709/1971, art. 12",
+   "alt": "Cem blocos, 25 cheios",
+   "fundo": "offwhite"
+  },
+  {
+   "tipo": "capa-tipo",
+   "titulo": "porteira aberta em HTML (#lac4)"
+  },
+  {
+   "tipo": "figura",
+   "figura": "linha",
+   "titulo": "Como a terra\nmuda de mãos",
+   "itens": [
+    {
+     "numero": "1",
+     "rotulo": "A fazenda vai em garantia\nde um crédito, em alienação fiduciária"
+    },
+    {
+     "numero": "2",
+     "rotulo": "A parcela atrasa e o produtor\ntem 15 dias para pagar"
+    },
+    {
+     "numero": "3",
+     "rotulo": "Sem pagamento, a terra passa ao credor\ne vai a leilão em até 60 dias"
+    },
+    {
+     "numero": "4",
+     "rotulo": "Sem lance mínimo no 2º leilão,\no credor fica com a terra"
+    }
+   ],
+   "fonte": "Lei 9.514/1997, arts. 26 e 27",
+   "fundo": "creme"
+  },
+  {
+   "tipo": "capa-tipo",
+   "titulo": "números em HTML (#lac6)"
+  },
+  {
+   "tipo": "figura",
+   "figura": "tabela",
+   "titulo": "Lacuna não é\no mesmo que fraude",
+   "colunas": [
+    "Crédito de verdade",
+    "Dívida de fachada"
+   ],
+   "linhas": [
+    {
+     "criterio": "O dinheiro",
+     "a": "entrou e financiou a safra",
+     "b": "não entrou ou voltou"
+    },
+    {
+     "criterio": "O objetivo",
+     "a": "pagar insumo, plantar, colher",
+     "b": "driblar o limite de compra"
+    },
+    {
+     "criterio": "Na Justiça",
+     "a": "a garantia vale",
+     "b": "o negócio é nulo"
+    }
+   ],
+   "realce": "b",
+   "legenda": "Usar a exceção é legal. Simular uma dívida para encobrir uma compra, não.",
+   "fonte": "Código Civil, art. 167",
+   "fundo": "offwhite"
+  },
+  {
+   "tipo": "capa-tipo",
+   "titulo": "fecho em HTML (#lac8)"
+  }
+ ],
+ "legenda_instagram": "PARA COMPRAR TERRA NO BRASIL, A EMPRESA ESTRANGEIRA ENFRENTA LIMITES. PARA FICAR COM ELA POR DÍVIDA, NÃO.\n\nA regra de compra é dura. Empresa estrangeira, ou brasileira controlada por estrangeiros, só adquire imóvel rural com projeto aprovado e ligado à sua atividade. Acima de 100 módulos, depende do Congresso. E a soma das terras de estrangeiros não pode passar de 25% da área do município, com no máximo 10% para uma mesma nacionalidade. Em abril de 2026, o STF confirmou que essas restrições valem também para a empresa brasileira de controle estrangeiro.\n\nDesde 2020, porém, essas restrições não se aplicam quando a terra é dada em garantia a uma empresa, nacional ou estrangeira, nem quando ela é recebida para pagar uma dívida.\n\nNa alienação fiduciária, o caminho é este: a parcela atrasa, o produtor é intimado a pagar em 15 dias e, sem pagamento, a propriedade passa ao credor. A terra vai a leilão em até 60 dias, e o produtor tem preferência para recomprá-la até o segundo leilão. Se ninguém der o lance mínimo, o credor fica com a terra. E, fora do financiamento de casa própria, pode sobrar dívida.\n\nO assunto ganha peso agora. A Selic segue em 13,75%, e na safra 2026/27 as multinacionais, tradings e empresas de insumo, passaram os bancos e respondem por 40% do custeio da soja em Mato Grosso, segundo o Imea. Os financiadores privados também passaram a pedir mais garantia, com destaque para a alienação fiduciária.\n\nUsar a exceção da lei é legal. Simular uma dívida para encobrir uma compra é negócio nulo.\n\nNa sua opinião, a lei deveria tratar de forma diferente a terra que fica com o credor estrangeiro?\n\nConteúdo informativo.\n\nFontes: Lei 5.709/1971, arts. 1º, 5º e 12; Lei 8.629/1993, art. 23; STF, ADPF 342 e ACO 2.463; Lei 9.514/1997, arts. 26 e 27; Banco Central, Copom de 9/12/2026; Imea, Funding da soja 2026/27; Código Civil, art. 167.\n\n#direitoagrario #imovelrural #produtorrural #alienacaofiduciaria #agronegocio",
+ "notas": [
+  "Equiparação da empresa brasileira de controle estrangeiro: Lei 5.709/1971, art. 1º, §1º. Projeto vinculado aos objetivos estatutários, aprovado pelo Ministério da Agricultura: art. 5º e §1º; Decreto 74.965/1974, arts. 11 e 12. https://www.planalto.gov.br/ccivil_03/leis/l5709.htm",
+  "Congresso acima de 100 módulos de exploração indefinida para pessoa jurídica estrangeira: Lei 8.629/1993, art. 23, §2º. Os limites de 3 a 50 MEI são da pessoa física (Lei 5.709, art. 3º) e não entram.",
+  "Teto de um quarto da área do município e 40% dele (10% do município) por nacionalidade: Lei 5.709, art. 12 e §1º, com as exceções do §2º.",
+  "STF, ADPF 342 improcedente e ACO 2.463 procedente, Plenário, unânime, 23/04/2026; acórdão no DJe em 21/08/2026 (ConJur, 23/04/2026 e 21/08/2026).",
+  "Exceções da garantia real, inclusive propriedade fiduciária, e do imóvel recebido em liquidação de dívida: Lei 5.709, art. 1º, §2º, II e III, incluídos pela Lei 13.986/2020. Valem para credor pessoa jurídica.",
+  "Intimação com 15 dias (art. 26, §1º), consolidação (§7º), leilão em 60 dias e segundo leilão (art. 27 e §§1º e 2º), preferência do devedor até o segundo leilão (§2º-B), credor com a livre disponibilidade (§5º) e saldo da dívida que continua (§§5º-A e 6º-A): Lei 9.514/1997, com a Lei 14.711/2023. Quitação recíproca só no financiamento residencial (art. 26-A, §4º).",
+  "Selic mantida em 13,75% ao ano na 283ª reunião do Copom, 09/12/2026 (comunicado do BCB).",
+  "Multinacionais com 40,05% do custeio da soja em MT na safra 2026/27, contra 33,12% do sistema financeiro e 3,87% dos bancos federais; financiadores privados pedindo mais garantia, com destaque para a alienação fiduciária: Imea, Funding da soja 26/27, lançado em 07/12/2026 (CNA, 9/12/2026; Reuters/Investing, 07/12/2026). O PDF do Imea não abriu na checagem. 'Multinacional' é categoria de mercado: nem toda é estrangeira para a Lei 5.709.",
+  "Negócio simulado é nulo: Código Civil, art. 167."
+ ]
+}
