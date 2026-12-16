@@ -2,7 +2,7 @@
  "id": "lacuna-terra-estrangeiro",
  "idv": 2,
  "titulo": "A lacuna legal: terra rural, dívida e credor estrangeiro",
- "nota": "Carrossel que o Fernando mandou (7 telas) refeito no padrão FTG, 8 telas. Capa, porteira aberta (tela 4), números (tela 6) e fecho em HTML (modelos/lacuna-terra.html, #lac1 #lac4 #lac6 #lac8). Foto em 4 telas. Fatos conferidos em 16/12: Lei 5.709/1971 arts. 1º, 5º e 12; Lei 8.629/1993 art. 23; STF, ADPF 342 e ACO 2.463 (23/04/2026); Lei 9.514/1997 arts. 26 e 27; Copom 9/12/2026; Imea Funding da soja 26/27; CC art. 167. Correções sobre o original: tirado 'sem prazo de revenda' (a lei manda leiloar em 60 dias) e dito que pode sobrar dívida depois do leilão. Revisão de 16/12 aplicada: tela 4 só com o que a Lei 5.709 afasta (o Congresso acima de 100 MEI vem da Lei 8.629, que a 13.986 não mudou); 'módulos do Incra'; ressalva das multinacionais; foto da tela 2 trocada (a cerca já está no 18/12). Título 'A lacuna legal' e a pergunta da legenda ficam com o Dr. Fernando (revisão sugeriu 'A exceção da lei' e 'Marque quem está negociando crédito com a fazenda em garantia').",
+ "nota": "Carrossel que o Fernando mandou (7 telas) refeito no padrão FTG, 8 telas. Capa, porteira aberta (tela 4), números (tela 6) e fecho em HTML (modelos/lacuna-terra.html, #lac1 #lac4 #lac6 #lac8). Foto em 4 telas. Fatos conferidos em 16/12: Lei 5.709/1971 arts. 1º, 5º e 12; Lei 8.629/1993 art. 23; STF, ADPF 342 e ACO 2.463 (23/04/2026); Lei 9.514/1997 arts. 26 e 27; Copom 9/12/2026; Imea Funding da soja 26/27; CC art. 167. Correções sobre o original: tirado 'sem prazo de revenda' (a lei manda leiloar em 60 dias) e dito que pode sobrar dívida depois do leilão. Revisão de 16/12 aplicada: tela 4 só com o que a Lei 5.709 afasta (o Congresso acima de 100 MEI vem da Lei 8.629, que a 13.986 não mudou); 'módulos do Incra'; ressalva das multinacionais; foto da tela 2 trocada (a cerca já está no 18/12). Título 'A lacuna legal' e a pergunta da legenda ficam com o Dr. Fernando (revisão sugeriu 'A exceção da lei' e 'Marque quem está negociando crédito com a fazenda em garantia'). Conferência visual: tela 2 com sede-serra-mg (nenhuma peça de dezembro usa), tela 6 com a lavoura do agrônomo no lugar dos silos.",
  "slides": [
   {
    "tipo": "capa-tipo",
@@ -10,9 +10,9 @@
   },
   {
    "tipo": "tese",
-   "foto": "../img/nelore-pasto-serra.jpg",
+   "foto": "../img/sede-serra-mg.jpg",
    "veu": "verde",
-   "foco": "center 60%",
+   "foco": "center 70%",
    "tese": "Para comprar,\nhá cerca.",
    "texto": "Empresa estrangeira só compra\nterra rural com projeto aprovado.\nVale também para a brasileira\ncontrolada por estrangeiros.\nAcima de 100 módulos do Incra,\nsó com o aval do Congresso.\nO STF confirmou a regra\nem abril de 2026."
   },
