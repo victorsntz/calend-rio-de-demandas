@@ -1666,3 +1666,4 @@ Pedido do Victor. 28 datas, 18 pra usar, em PDF: `calendario/saida/Datas_Comemor
 - 16/12 12 stories de datas que a FTG pediu (e01 a e12 em datas_stories.py: Mulher, Páscoa, Tiradentes, Terra, 15 anos do Código Florestal, Leite, Dia de Minas, Avós, Corretor, Cerrado, Cliente, Café). Na página de aprovação; sobem pra 2027/DATAS COMEMORATIVAS depois do ok.
 - 16/12 os 12 stories novos aprovados e no Drive: CRIATIVOS/2027/DATAS COMEMORATIVAS (agora 40 artes em 2027).
 - 16/12 calendário do agro 2027 da FTG: 25 comemorações, 13 já tinham story; 12 novas (g01 a g12 em datas_stories.py) na página de aprovação.
+- 16/12 os 12 stories do agro aprovados e no Drive: CRIATIVOS/2027/DATAS COMEMORATIVAS (agora 52 artes em 2027).
