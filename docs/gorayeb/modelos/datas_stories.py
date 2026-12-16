@@ -261,6 +261,167 @@ def svg_amanhecer_lavoura():
                       for x in range(-900, 1981, 120) for t in (.35, .55, .75, .95))
     return f'<svg viewBox="0 0 1080 1000" width="1080" height="1000">{sol}{chao}{sulcos}{plantas}<rect x="0" y="512" width="1080" height="10" fill="{VERDE}"/></svg>'
 
+
+# ---------------------------------------------------------------- desenhos da rodada 3 (datas que a FTG pediu em 16/12)
+def _pessoa_chapeu(x, y, s, cor, cabelo=False):
+    c = (f'<path d="M-30 -214 C-44 -180 -40 -150 -30 -140 L-18 -170Z" fill="{cor}"/>' if cabelo else "")
+    return (f'<g transform="translate({x} {y}) scale({s})" fill="{cor}">'
+            f'<ellipse cx="0" cy="-232" rx="50" ry="12"/><path d="M-26 -232 C-26 -264 -14 -272 0 -272 C14 -272 26 -264 26 -232Z"/>'
+            f'<circle cx="0" cy="-208" r="22"/>{c}<path d="M-34 -184 C-40 -120 -36 -82 -28 -76 L28 -76 C36 -82 40 -120 34 -184 C20 -192 -20 -192 -34 -184Z"/>'
+            f'<path d="M-24 -80 L-32 0 L-14 0 L-4 -66 L4 -66 L14 0 L32 0 L24 -80Z"/></g>')
+
+def svg_mulher_campo():
+    sol = f'<circle cx="300" cy="420" r="210" fill="{OURO}"/><circle cx="300" cy="420" r="290" fill="{OURO}" opacity=".14"/>'
+    morros = (f'<path d="M0 560 C220 500 420 540 640 490 C820 450 960 500 1080 480 V1000 H0Z" fill="#7a3a1c"/>'
+              f'<path d="M0 680 C260 620 520 660 760 610 C900 590 1000 610 1080 600 V1000 H0Z" fill="#4a1c0b"/>')
+    fileiras = "".join(f'<path d="M{x} 1000 C{x+40} 860 {540+(x-540)*.3:.0f} 740 {540+(x-540)*.18:.0f} 690" fill="none" stroke="{OURO}" stroke-width="3" opacity=".35"/>' for x in range(-300, 1400, 110))
+    girassois = "".join(f'<g transform="translate({x} {y}) scale({k})"><path d="M0 0 V120" stroke="#3b5d38" stroke-width="8"/>'
+                        + "".join(f'<ellipse cx="0" cy="-34" rx="12" ry="30" fill="{OURO}" transform="rotate({a})"/>' for a in range(0, 360, 30))
+                        + f'<circle r="22" fill="#3a2414"/></g>' for x, y, k in [(120, 760, .9), (220, 800, .7), (930, 740, 1), (1010, 820, .75)])
+    return f'<svg viewBox="0 0 1080 1000" width="1080" height="1000">{sol}{morros}{fileiras}{girassois}{_pessoa_chapeu(560, 740, 1.5, TINTA, True)}</svg>'
+
+def svg_pascoa():
+    toalha = "".join(f'<rect x="{i*90}" y="640" width="45" height="360" fill="{BORDO}" opacity=".85"/>' for i in range(13)) + \
+             "".join(f'<rect x="0" y="{640+i*90}" width="1080" height="45" fill="{BORDO}" opacity=".45"/>' for i in range(4))
+    pao = (f'<ellipse cx="540" cy="660" rx="300" ry="54" fill="#5a3416" opacity=".35"/>'
+           f'<path d="M260 640 C260 470 400 400 540 400 C680 400 820 470 820 640Z" fill="#c98a45"/>'
+           f'<path d="M300 600 C320 500 420 450 540 450" fill="none" stroke="#e2b276" stroke-width="10" stroke-linecap="round" opacity=".7"/>'
+           + "".join(f'<path d="M{x} {470+abs(x-540)*.25:.0f} q24 40 0 80" fill="none" stroke="#8a5428" stroke-width="9" stroke-linecap="round"/>' for x in (420, 500, 580, 660)))
+    trigo = lambda x, r: (f'<g transform="translate({x} 640) rotate({r})"><path d="M0 0 V-420" stroke="{OURO}" stroke-width="6"/>'
+                          + "".join(f'<ellipse cx="{-14 if i%2 else 14}" cy="{-260-i*24}" rx="11" ry="24" fill="{OURO}" transform="rotate({-25 if i%2 else 25} {-14 if i%2 else 14} {-260-i*24})"/>' for i in range(7)) + '</g>')
+    return f'<svg viewBox="0 0 1080 1000" width="1080" height="1000">{toalha}{trigo(170,-14)}{trigo(230,-4)}{trigo(870,8)}{trigo(930,18)}{pao}</svg>'
+
+def svg_bandeira_minas(w=860):
+    VM = "#d8191f"
+    import math
+    lema = "LIBERTAS QUÆ SERA TAMEN"
+    return (f'<svg viewBox="0 0 900 640" width="{w}" height="{w*640//900}" style="box-shadow:0 18px 50px rgba(0,0,0,.3)"><rect width="900" height="640" fill="#fff"/>'
+            f'<defs><path id="arcoMG" d="M190 380 A260 260 0 1 1 710 380"/></defs>'
+            f'<path d="M450 150 L610 430 L290 430Z" fill="{VM}"/>'
+            f'<text font-family="HN" font-weight="700" font-size="46" fill="{VM}" letter-spacing="4"><textPath href="#arcoMG" startOffset="50%" text-anchor="middle">{lema}</textPath></text></svg>')
+
+def svg_planeta_terra():
+    fileiras = "".join(f'<path d="M{150+i*60} 560 C{250+i*40} 470 {830-i*40} 470 {930-i*60} 560" fill="none" stroke="#2f4a2a" stroke-width="10" opacity=".5"/>' for i in range(6))
+    return (f'<svg viewBox="0 0 1080 1080" width="1000" height="1000">'
+            f'<circle cx="540" cy="620" r="460" fill="#1f5a7a"/><circle cx="540" cy="620" r="460" fill="url(#luzT)"/>'
+            f'<defs><radialGradient id="luzT" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></radialGradient>'
+            f'<clipPath id="globoT"><circle cx="540" cy="620" r="460"/></clipPath></defs>'
+            f'<g clip-path="url(#globoT)"><path d="M0 560 C200 470 880 470 1080 560 V1100 H0Z" fill="#4f8a3a"/>{fileiras}'
+            f'<path d="M0 760 C300 690 780 690 1080 760 V1100 H0Z" fill="#9a4a24"/>'
+            + "".join(f'<path d="M{x} 1100 L540 700" stroke="#7a3a1c" stroke-width="6" opacity=".6"/>' for x in range(-200, 1300, 120)) +
+            f'</g><circle cx="540" cy="620" r="460" fill="none" stroke="{OURO}" stroke-width="6"/>'
+            f'<g transform="translate(360 0)"><rect x="-6" y="380" width="12" height="90" fill="#5a3d22"/><circle cx="0" cy="350" r="56" fill="#3b5d38"/><circle cx="-34" cy="384" r="36" fill="#41663e"/></g>'
+            f'<g transform="translate(640 400)"><path d="M-70 50 L0 0 L70 50Z" fill="{BORDO}"/><rect x="-56" y="50" width="112" height="70" fill="{CREME}"/><rect x="-12" y="76" width="24" height="44" fill="#7a4a1e"/></g>'
+            f'<circle cx="860" cy="170" r="70" fill="{OURO}"/></svg>')
+
+def svg_mata_ciliar():
+    rio = f'<path d="M-40 1000 C200 820 160 640 420 560 C640 490 760 380 1120 360 L1120 460 C800 470 700 590 470 650 C260 710 300 880 140 1000Z" fill="#2d6a8a"/>'
+    arv = lambda x, y, k, c: f'<g transform="translate({x} {y}) scale({k})"><rect x="-6" y="0" width="12" height="60" fill="#4a3220"/><circle cx="0" cy="-10" r="44" fill="{c}"/><circle cx="-28" cy="12" r="30" fill="{c}"/><circle cx="26" cy="14" r="28" fill="{c}"/></g>'
+    beira = "".join(arv(x, y, k, c) for x, y, k, c in [(90, 820, 1, "#2f5a2c"), (170, 700, .9, "#3b6a36"), (250, 600, .8, "#2f5a2c"), (360, 500, .75, "#3b6a36"), (520, 450, .7, "#2f5a2c"), (650, 390, .65, "#3b6a36"), (800, 330, .6, "#2f5a2c"), (950, 300, .55, "#3b6a36"),
+                                                    (330, 900, 1, "#3b6a36"), (440, 780, .9, "#2f5a2c"), (580, 700, .8, "#3b6a36"), (720, 620, .75, "#2f5a2c"), (880, 540, .7, "#3b6a36"), (1020, 510, .65, "#2f5a2c")])
+    lavoura = "".join(f'<path d="M{560+i*70} 1000 L{900+i*30} 700" stroke="{OURO}" stroke-width="4" opacity=".5"/>' for i in range(10))
+    reserva = "".join(arv(x, y, k, "#24461f") for x, y, k in [(70, 330, .7), (150, 300, .65), (230, 340, .6), (120, 400, .7), (210, 420, .6)])
+    return (f'<svg viewBox="0 0 1080 1000" width="1080" height="1000"><rect width="1080" height="1000" fill="#6f8f3a"/>'
+            f'<path d="M640 1000 L1080 640 V1000Z" fill="#c9a04a"/>{lavoura}{rio}{beira}{reserva}'
+            f'<g font-family="HN" font-size="28" font-weight="700" fill="{CREME}"><text x="40" y="250">Reserva legal</text><text x="600" y="300" transform="rotate(-14 600 300)">APP</text></g></svg>')
+
+def svg_latoes():
+    lata = lambda x, k: (f'<g transform="translate({x} 860) scale({k})"><path d="M-110 0 V-330 C-110 -360 -70 -380 -60 -400 V-450 H60 V-400 C70 -380 110 -360 110 -330 V0Z" fill="#c9ccc8"/>'
+                         f'<path d="M-110 -330 C-110 -360 -70 -380 -60 -400 V-450 H-30 V-400 C-40 -380 -80 -360 -80 -330 V0 H-110Z" fill="#fff" opacity=".35"/>'
+                         f'<rect x="-114" y="-120" width="228" height="22" fill="#9aa1a5"/><rect x="-114" y="-260" width="228" height="22" fill="#9aa1a5"/>'
+                         f'<rect x="-74" y="-480" width="148" height="34" rx="8" fill="#9aa1a5"/><path d="M-60 -300 C-110 -300 -110 -220 -60 -220" fill="none" stroke="#7a7f82" stroke-width="12"/></g>')
+    cerca = "".join(f'<rect x="{x}" y="420" width="22" height="320" fill="#6b4a2e"/>' for x in range(30, 1080, 210)) + \
+            '<rect x="0" y="470" width="1080" height="26" fill="#7a5636"/><rect x="0" y="580" width="1080" height="26" fill="#7a5636"/>'
+    respingo = (f'<circle cx="820" cy="160" r="70" fill="{CREME}"/><circle cx="850" cy="140" r="64" fill="#24414f"/>'
+                + "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{CREME}" opacity=".7"/>' for x, y, r in [(160, 120, 4), (300, 220, 3), (460, 90, 5), (600, 260, 3), (980, 300, 4), (700, 60, 3), (90, 300, 3)]))
+    copo = f'<g transform="translate(860 860)"><path d="M-70 0 L-84 -230 H84 L70 0Z" fill="#fff" opacity=".9"/><path d="M-84 -230 H84" stroke="{CREME}" stroke-width="6"/></g>'
+    return (f'<svg viewBox="0 0 1080 1000" width="1080" height="1000">{cerca}<rect x="0" y="860" width="1080" height="140" fill="#3b5d38"/>'
+            f'{lata(250, 1)}{lata(520, .82)}{respingo}{copo}</svg>')
+
+def svg_minas_montanhas():
+    camadas = [(380, "#5a7a4a"), (500, "#46603a"), (620, "#36502c"), (760, "#273d20")]
+    out = []
+    for i, (y, c) in enumerate(camadas):
+        pts = f"M0 {y} " + " ".join(f"Q{x+90} {y-140+(i*37 % 90)} {x+180} {y+((x//180) % 2)*40}" for x in range(0, 1080, 180)) + " V1000 H0Z"
+        out.append(f'<path d="{pts}" fill="{c}"/>')
+    igreja = (f'<g transform="translate(540 700)"><rect x="-150" y="-200" width="300" height="200" fill="{CREME}"/>'
+              f'<rect x="-190" y="-320" width="80" height="320" fill="{CREME}"/><rect x="110" y="-320" width="80" height="320" fill="{CREME}"/>'
+              f'<path d="M-200 -320 L-150 -400 L-100 -320Z M100 -320 L150 -400 L200 -320Z" fill="{OURO}"/>'
+              f'<path d="M-150 -200 C-100 -280 100 -280 150 -200Z" fill="{CREME}"/><circle cx="0" cy="-200" r="26" fill="{OURO}"/>'
+              f'<path d="M-40 0 V-110 C-40 -140 40 -140 40 -110 V0Z" fill="#5a3d22"/>'
+              f'<rect x="-170" y="-270" width="40" height="50" fill="#5a3d22"/><rect x="130" y="-270" width="40" height="50" fill="#5a3d22"/>'
+              f'<path d="M-150 -401 V-450 M-166 -434 H-134 M150 -401 V-450 M134 -434 H166" stroke="{OURO}" stroke-width="6"/></g>')
+    sol = f'<circle cx="840" cy="250" r="110" fill="{OURO}"/>'
+    return f'<svg viewBox="0 0 1080 1000" width="1080" height="1000">{sol}{"".join(out[:3])}{igreja}{out[3]}</svg>'
+
+def svg_arvore_familia():
+    galhos = (f'<path d="M540 1000 C520 820 560 720 540 600 M540 760 C460 700 360 680 280 560 M540 700 C640 640 740 620 820 500 M540 600 C520 500 470 430 420 330 M540 620 C600 520 650 440 700 340" '
+              f'fill="none" stroke="#5a3d22" stroke-width="26" stroke-linecap="round"/>')
+    import random
+    rnd = random.Random(21)
+    folhas = "".join(f'<ellipse cx="{x+rnd.randint(-60,60)}" cy="{y+rnd.randint(-50,50)}" rx="34" ry="18" fill="{rnd.choice(["#3b6a36", "#4f8a3a", "#2f5a2c", OURO])}" transform="rotate({rnd.randint(-60,60)} {x} {y})"/>'
+                     for x, y in [(280, 560), (820, 500), (420, 330), (700, 340), (360, 450), (740, 440), (560, 260)] for _ in range(9))
+    folhas += "".join(f'<ellipse cx="{x+rnd.randint(-90,90)}" cy="{y+rnd.randint(-70,70)}" rx="38" ry="20" fill="{rnd.choice(["#3b6a36", "#4f8a3a", "#2f5a2c", "#5fa046"])}" transform="rotate({rnd.randint(-60,60)} {x} {y})"/>'
+                      for x, y in [(280, 560), (820, 500), (420, 330), (700, 340), (360, 450), (740, 440), (560, 260), (560, 380), (470, 220), (650, 220)] for _ in range(14))
+    medalhoes = (f'<path d="M0 1000 H1080" stroke="#4a3220" stroke-width="4"/>' + _pessoa_chapeu(280, 1000, 1.05, CREME) +
+                 f'<g transform="translate(400 1000) scale(.58)" fill="{CREME}"><circle cx="0" cy="-208" r="26"/><path d="M-34 -180 C-40 -120 -36 -82 -28 -76 L28 -76 C36 -82 40 -120 34 -180 C20 -188 -20 -188 -34 -180Z"/><path d="M-24 -80 L-32 0 L-14 0 L-4 -66 L4 -66 L14 0 L32 0 L24 -80Z"/></g>'
+                 f'<path d="M314 880 C340 900 370 900 392 880" stroke="{CREME}" stroke-width="10" fill="none" stroke-linecap="round"/>')
+    return f'<svg viewBox="0 0 1080 1010" width="1080" height="1010">{galhos}{folhas}{medalhoes}</svg>'
+
+def svg_placa_vende():
+    return (f'<svg viewBox="0 0 1080 900" width="1080" height="900">'
+            f'<path d="M0 640 C300 590 700 620 1080 580 V900 H0Z" fill="#3b5d38"/><path d="M0 760 C400 720 700 760 1080 720 V900 H0Z" fill="#2f4a2a"/>'
+            + "".join(f'<rect x="{x}" y="{560-(x//200)*6}" width="14" height="140" fill="#5a4630"/>' for x in range(40, 1080, 160)) +
+            '<path d="M0 600 L1080 560 M0 640 L1080 600" stroke="#5a4630" stroke-width="5"/>'
+            f'<rect x="330" y="300" width="26" height="480" fill="#6b4a2e"/><rect x="724" y="300" width="26" height="480" fill="#6b4a2e"/>'
+            f'<rect x="290" y="250" width="500" height="250" fill="#8a5634" transform="rotate(-3 540 375)"/>'
+            f'<rect x="306" y="266" width="468" height="218" fill="none" stroke="{CREME}" stroke-width="4" transform="rotate(-3 540 375)"/>'
+            f'<text x="540" y="400" text-anchor="middle" font-family="HN" font-weight="700" font-size="84" fill="{CREME}" transform="rotate(-3 540 375)" letter-spacing="4">VENDE-SE</text></svg>')
+
+def svg_cerrado():
+    ceu = f'<defs><linearGradient id="ceuC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e98a3a"/><stop offset=".6" stop-color="#f2c36b"/><stop offset="1" stop-color="#f7dc9a"/></linearGradient></defs><rect width="1080" height="1000" fill="url(#ceuC)"/>'
+    sol = f'<circle cx="540" cy="560" r="160" fill="#fff3c4" opacity=".9"/>'
+    chao = f'<path d="M0 640 C300 610 700 630 1080 600 V1000 H0Z" fill="#9a7a3a"/><path d="M0 760 C360 720 700 750 1080 720 V1000 H0Z" fill="#7a5a28"/>'
+    capim = "".join(f'<path d="M{x} 1000 l-14 -{h} M{x} 1000 l6 -{h+10} M{x} 1000 l20 -{h-6}" stroke="#c9a04a" stroke-width="4" stroke-linecap="round"/>' for x, h in [(40, 90), (140, 70), (260, 100), (420, 80), (620, 96), (780, 74), (900, 104), (1030, 80)])
+    torta = lambda x, y, k: (f'<g transform="translate({x} {y}) scale({k})" fill="none" stroke="#3a2414" stroke-width="18" stroke-linecap="round">'
+                             f'<path d="M0 0 C-10 -80 30 -120 10 -200 C0 -240 -40 -260 -70 -300 M10 -200 C40 -230 80 -240 110 -290 M-20 -120 C-60 -140 -90 -130 -120 -170"/></g>'
+                             f'<g transform="translate({x} {y}) scale({k})" fill="#3d5a24"><ellipse cx="-70" cy="-320" rx="80" ry="36"/><ellipse cx="110" cy="-310" rx="90" ry="38"/><ellipse cx="-120" cy="-186" rx="60" ry="26"/><ellipse cx="20" cy="-260" rx="70" ry="30"/></g>')
+    ipe = (f'<g transform="translate(830 660)"><path d="M0 0 C-6 -100 10 -180 0 -260 M0 -180 C40 -220 70 -230 90 -270 M0 -150 C-40 -180 -70 -190 -100 -230" fill="none" stroke="#3a2414" stroke-width="14" stroke-linecap="round"/>'
+           + "".join(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#f2c200"/>' for cx, cy, r in [(0, -300, 70), (90, -290, 54), (-100, -250, 54), (-40, -340, 44), (50, -350, 40)]) + '</g>')
+    buriti = lambda x, k: (f'<g transform="translate({x} 640) scale({k})"><path d="M0 0 V-420" stroke="#5a4630" stroke-width="16"/>'
+                           + "".join(f'<path d="M0 -420 Q{70*__import__("math").cos(a):.0f} {-420-70*__import__("math").sin(a):.0f} {150*__import__("math").cos(a):.0f} {-420-110*__import__("math").sin(a)+40:.0f}" stroke="#3d5a24" stroke-width="12" fill="none" stroke-linecap="round"/>' for a in [i*0.35 for i in range(10)]) + '</g>')
+    lobo = (f'<g transform="translate(470 820)" fill="#b8562a"><ellipse cx="0" cy="-90" rx="110" ry="44"/>'
+            f'<path d="M-96 -80 L-104 0 L-90 0 L-78 -70Z M-60 -70 L-62 0 L-48 0 L-44 -66Z M60 -70 L64 0 L78 0 L76 -70Z M92 -82 L104 0 L118 0 L106 -86Z" fill="#2a1a10"/>'
+            f'<path d="M100 -110 C130 -150 150 -150 170 -140 L190 -150 L178 -120 C170 -100 140 -96 120 -90Z"/>'
+            f'<path d="M150 -146 L156 -186 L170 -150Z M168 -146 L182 -180 L184 -144Z" fill="#2a1a10"/>'
+            f'<path d="M-110 -100 C-150 -90 -170 -60 -180 -20 C-160 -50 -140 -66 -104 -76Z"/><path d="M-70 -126 C-20 -136 40 -136 80 -126" stroke="#2a1a10" stroke-width="12" fill="none"/></g>')
+    return f'<svg viewBox="0 0 1080 1000" width="1080" height="1000">{ceu}{sol}{chao}{buriti(150, 1)}{buriti(250, .7)}{torta(640, 700, 1)}{ipe}{capim}</svg>'
+
+def svg_carta_obrigado():
+    return (f'<svg viewBox="0 0 1080 1000" width="1080" height="1000">'
+            f'<g transform="rotate(-5 540 520)"><rect x="150" y="260" width="780" height="520" fill="#d9cfb0"/>'
+            f'<path d="M150 260 L540 560 L930 260" fill="none" stroke="#b9ad8c" stroke-width="6"/>'
+            f'<path d="M150 780 L460 500 M930 780 L620 500" stroke="#c9bd98" stroke-width="5"/></g>'
+            f'<g transform="rotate(4 540 400)"><rect x="230" y="120" width="620" height="520" fill="#f6f1e2"/>'
+            + "".join(f'<line x1="290" y1="{330+i*60}" x2="790" y2="{330+i*60}" stroke="#d6ccad" stroke-width="3"/>' for i in range(5)) +
+            f'<text x="540" y="290" text-anchor="middle" font-family="HN" font-weight="300" font-size="110" fill="{TINTA}" letter-spacing="-3">Obrigado</text>'
+            f'<path d="M330 420 C380 400 420 440 470 420 S560 400 600 420" fill="none" stroke="{TINTA}" stroke-width="4" opacity=".5"/>'
+            f'<path d="M330 480 C400 466 460 494 540 478" fill="none" stroke="{TINTA}" stroke-width="4" opacity=".5"/></g>'
+            f'<g transform="translate(700 640)"><circle r="96" fill="{BORDO}"/><circle r="72" fill="none" stroke="#8a3a1c" stroke-width="6"/>'
+            f'<path d="M-90 -30 C-110 -10 -104 30 -84 40 M90 30 C110 10 104 -30 84 -40" stroke="{BORDO}" stroke-width="18" fill="none" stroke-linecap="round"/>'
+            f'<text x="0" y="22" text-anchor="middle" font-family="HN" font-weight="700" font-size="62" fill="{OURO}">FTG</text></g></svg>')
+
+def svg_xicara():
+    vapor = "".join(f'<path d="M{x} 380 C{x-40} 320 {x+40} 280 {x} 220 C{x-30} 180 {x+20} 140 {x} 100" fill="none" stroke="{CREME}" stroke-width="10" stroke-linecap="round" opacity=".55"/>' for x in (450, 540, 630))
+    xicara = (f'<ellipse cx="540" cy="760" rx="330" ry="70" fill="{CREME}"/><ellipse cx="540" cy="750" rx="250" ry="46" fill="#d8ccab"/>'
+              f'<path d="M330 430 H750 C750 620 680 740 540 740 C400 740 330 620 330 430Z" fill="{CREME}"/>'
+              f'<path d="M750 480 C860 470 870 620 730 640" fill="none" stroke="{CREME}" stroke-width="34"/>'
+              f'<ellipse cx="540" cy="430" rx="210" ry="40" fill="#3a1d0e"/><ellipse cx="510" cy="424" rx="80" ry="12" fill="#6a3a1c" opacity=".7"/>'
+              f'<path d="M360 520 C420 540 660 540 720 520" stroke="{OURO}" stroke-width="10" fill="none"/>')
+    graos = "".join(f'<g transform="translate({x} {y}) rotate({r})"><ellipse rx="30" ry="20" fill="#4a2410"/><path d="M-26 0 C-8 -6 8 6 26 0" stroke="#2a1408" stroke-width="5" fill="none"/></g>'
+                    for x, y, r in [(170, 850, 20), (230, 900, -30), (120, 920, 60), (900, 860, -10), (960, 910, 40), (860, 930, 80), (300, 950, 10)])
+    return f'<svg viewBox="0 0 1080 1000" width="1080" height="1000">{vapor}{xicara}{graos}</svg>'
+
 def L_livre(d):
     fundo, tinta = d.get("fundo", VERDE), d.get("tinta", CREME)
     claro = d.get("claro", fundo not in (CREME,))
@@ -409,6 +570,47 @@ DATAS = [
  dict(id="v27", ano=2027, arq="31-12-ano-novo", L="livre", data="31 de dezembro", fundo=VERDE,
       html=f'<div class="desenho" style="top:120px">{svg_amanhecer_lavoura()}</div>'
            + '<div class="meio cen" style="top:1140px"><p class="kick">Feliz ano novo</p><h1 style="font-size:270px;color:#b8943d;letter-spacing:-.06em">2028</h1><p class="msg">Que o novo ano nasça<br>com boas safras e boas notícias.</p></div>'),
+ # ---------------------------------------------------------------- 2027, as datas que a FTG pediu em 16/12
+ dict(id="e01", ano=2027, arq="08-03-dia-internacional-da-mulher", L="livre", data="8 de março", fundo=BORDO,
+      html=f'<div class="desenho" style="top:120px">{svg_mulher_campo()}</div>'
+           + '<div class="meio" style="top:1170px"><p class="kick">Dia Internacional da Mulher</p><h1 style="font-size:116px">Ela planta,<br>decide e<br>herda a terra.</h1><p class="msg">À mulher do agro, com o mesmo direito<br>na lida e na sucessão da família.</p></div>'),
+ dict(id="e02", ano=2027, arq="28-03-pascoa", L="livre", data="28 de março", fundo=CREME, tinta=TINTA, claro=False,
+      html=f'<div class="desenho" style="top:140px">{svg_pascoa()}</div>'
+           + '<div class="meio cen" style="top:1190px"><p class="kick">Feliz Páscoa</p><h1 style="font-size:124px">O pão na mesa,<br>a família junta.</h1><p class="msg">Que a Páscoa renove a fé<br>e a esperança de cada casa.</p></div>'),
+ dict(id="e03", ano=2027, arq="21-04-tiradentes", L="livre", data="21 de abril", fundo=VERDE,
+      html='<div class="listras"></div><div class="fantasma" style="top:160px">21</div>'
+           + f'<div class="desenho" style="top:520px">{svg_bandeira_minas(860)}</div>'
+           + '<div class="meio" style="top:1230px"><p class="kick">Tiradentes · data magna de Minas</p><h1 style="font-size:116px">Liberdade<br>ainda que tardia.</h1><p class="msg">O lema da bandeira de Minas nasceu<br>com a Inconfidência Mineira.</p></div>'),
+ dict(id="e04", ano=2027, arq="22-04-dia-da-terra", L="livre", data="22 de abril", fundo="#0f1d26",
+      html='<div class="gotas"></div>' + f'<div class="desenho" style="top:200px">{svg_planeta_terra()}</div>'
+           + '<div class="meio cen" style="top:1260px"><p class="kick">Dia da Terra</p><h1 style="font-size:116px">Um planeta,<br>muitas safras.</h1><p class="msg">Cuidar do chão de hoje<br>é garantir a colheita de amanhã.</p></div>'),
+ dict(id="e05", ano=2027, arq="25-05-15-anos-do-codigo-florestal", L="livre", data="25 de maio", fundo=CREME, tinta=TINTA, claro=False,
+      html=f'<div class="desenho" style="top:0">{svg_mata_ciliar()}</div><div class="numero" style="color:{BORDO};font-size:440px;top:1070px;left:auto;right:80px;text-align:right;width:520px">15</div>'
+           + '<div class="selo-lei" style="top:840px;right:96px;background:#ebe3c8"><span>Lei nº 12.651<br><b>25 · 05 · 2012</b></span></div>'
+           + '<div class="meio" style="top:1110px;right:500px"><p class="kick">Código Florestal</p><h1 class="m" style="font-size:88px">15 anos<br>da lei do<br>campo e<br>da mata.</h1></div>'
+           + '<div class="meio" style="top:1590px"><p class="msg" style="margin-top:0;font-size:38px">APP, reserva legal e CAR<br>numa lei só, desde 2012.</p></div>'),
+ dict(id="e06", ano=2027, arq="01-06-dia-mundial-do-leite", L="livre", data="1º de junho", fundo="#24414f",
+      html=f'<div class="desenho" style="top:180px">{svg_latoes()}</div>'
+           + '<div class="meio" style="top:1210px"><p class="kick">Dia Mundial do Leite</p><h1 style="font-size:116px">O dia começa<br>no curral.</h1><p class="msg">Ao produtor de leite do Triângulo,<br>que tira o sustento antes do sol nascer.</p></div>'),
+ dict(id="e07", ano=2027, arq="16-07-dia-de-minas-gerais", L="livre", data="16 de julho", fundo="#3a2414",
+      html=f'<div class="desenho" style="top:0">{svg_minas_montanhas()}</div>'
+           + '<div class="meio" style="top:1110px"><p class="kick">Dia de Minas Gerais</p><h1 style="font-size:140px">Mineiro<br>com orgulho.</h1><p class="msg">Terra de montanha, de café<br>e de gente que trabalha.</p></div>'),
+ dict(id="e08", ano=2027, arq="26-07-dia-dos-avos", L="livre", data="26 de julho", fundo="#2a2016",
+      html=f'<div class="desenho" style="top:150px">{svg_arvore_familia()}</div>'
+           + '<div class="meio" style="top:1190px"><p class="kick">Dia dos Avós</p><h1 style="font-size:104px">Quem planta hoje<br>deixa raiz<br>para os netos.</h1><p class="msg">Com carinho aos avós que guardam<br>a história da família.</p></div>'),
+ dict(id="e09", ano=2027, arq="27-08-dia-do-corretor-de-imoveis", L="livre", data="27 de agosto", fundo="#1e2a1a",
+      html=f'<div class="desenho" style="top:200px">{svg_placa_vende()}</div>'
+           + f'<div class="anel" style="width:340px;height:340px;left:auto;right:80px;top:820px;z-index:3"><img src="{G}/img/chave-antiga-mao.jpg" style="object-position:center 40%"></div>'
+           + '<div class="meio" style="top:1220px"><p class="kick">Dia do Corretor de Imóveis</p><h1 style="font-size:92px">Parceiro na compra<br>e na venda da terra.</h1><p class="msg">A quem aproxima comprador e vendedor<br>e cuida de cada detalhe do negócio.</p></div>'),
+ dict(id="e10", ano=2027, arq="11-09-dia-nacional-do-cerrado", L="livre", data="11 de setembro", fundo="#3a2414",
+      html=f'<div class="desenho" style="top:110px">{svg_cerrado()}</div>'
+           + '<div class="meio" style="top:1190px"><p class="kick">Dia Nacional do Cerrado</p><h1 style="font-size:116px">Do Cerrado<br>Mineiro,<br>com orgulho.</h1><p class="msg">O bioma que é a nossa casa<br>e o nosso chão de trabalho.</p></div>'),
+ dict(id="e11", ano=2027, arq="15-09-dia-do-cliente", L="livre", data="15 de setembro", fundo=VERDE,
+      html='<div class="listras"></div>' + f'<div class="desenho" style="top:180px">{svg_carta_obrigado()}</div>'
+           + '<div class="meio" style="top:1200px"><p class="kick">Dia do Cliente</p><h1 style="font-size:112px">Obrigado pela<br>confiança.</h1><p class="msg">Cada caso é uma história<br>que vocês dividiram com a gente.</p></div>'),
+ dict(id="e12", ano=2027, arq="01-10-dia-internacional-do-cafe", L="livre", data="1º de outubro", fundo="#4a1c0b",
+      html=f'<div class="desenho" style="top:170px">{svg_xicara()}</div><div class="desenho" style="top:120px;justify-content:flex-end;right:30px;left:auto">{ramo}</div>'
+           + '<div class="meio" style="top:1200px"><p class="kick">Dia Internacional do Café</p><h1 style="font-size:116px">Do pé à xícara,<br>com sotaque<br>do Cerrado.</h1><p class="msg">Ao cafeicultor que leva<br>o café mineiro para o mundo.</p></div>'),
 ]
 
 CSS = f'''@font-face{{font-family:HN;src:url({G}/fontes/helvetica/HelveticaNeueLight.otf);font-weight:300}}
