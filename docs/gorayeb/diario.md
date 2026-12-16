@@ -1664,3 +1664,4 @@ Pedido do Victor. 28 datas, 18 pra usar, em PDF: `calendario/saida/Datas_Comemor
 - 16/12 'A lacuna legal' virou 'A exceção da lei' e a pergunta da legenda virou marcação (Victor, pela sugestão da revisão). Revisão de texto e visual aprovada. Aguarda ok pra subir no Drive.
 - 16/12 'A exceção da lei' no Drive: CRIATIVOS/2026/DEZEMBRO/CARROSSEIS/ftg-excecao-da-lei (8 JPGs, legenda.txt, notas-de-fonte.txt). Sem data de post definida.
 - 16/12 12 stories de datas que a FTG pediu (e01 a e12 em datas_stories.py: Mulher, Páscoa, Tiradentes, Terra, 15 anos do Código Florestal, Leite, Dia de Minas, Avós, Corretor, Cerrado, Cliente, Café). Na página de aprovação; sobem pra 2027/DATAS COMEMORATIVAS depois do ok.
+- 16/12 os 12 stories novos aprovados e no Drive: CRIATIVOS/2027/DATAS COMEMORATIVAS (agora 40 artes em 2027).
