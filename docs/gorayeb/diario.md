@@ -1669,3 +1669,4 @@ Pedido do Victor. 28 datas, 18 pra usar, em PDF: `calendario/saida/Datas_Comemor
 - 16/12 os 12 stories do agro aprovados e no Drive: CRIATIVOS/2027/DATAS COMEMORATIVAS (agora 52 artes em 2027).
 
 **16/12/2026, conferência** · Não apareceram a holding x inventário (14/12) nem o salário-maternidade (16/12). Entrou fora da agenda: "A exceção da lei", sobre empresa estrangeira comprando terra.
+- 17/12 holding x inventário: legenda trocada pela versão da Dra. Elisa (4 acertos de digitação). No Drive subiu como legenda-revisada-dra-elisa.txt; a legenda.txt antiga o conector não pode apagar, fica com o Victor.
