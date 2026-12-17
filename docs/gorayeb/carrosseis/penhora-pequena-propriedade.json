@@ -38,12 +38,12 @@
    "tipo": "tese",
    "fundo": "bordo",
    "tese": "Mesmo dada\nem garantia.",
-   "texto": "O STF já decidiu que a proteção vale\nmesmo quando o dono hipotecou a terra.\nEm 2026, decisões do Supremo\nestenderam isso à alienação fiduciária."
+   "texto": "O STF já decidiu que a proteção vale\nmesmo quando o dono hipotecou a terra.\nEm 2026, o STJ fixou que ela vale também\nna alienação fiduciária, e decisões do STF\nforam na mesma linha."
   },
   {
    "tipo": "itens",
    "foto": "../img/datas/justica-222.jpg",
-   "foco": "center 50%",
+   "foco": "center 100%",
    "etiqueta": "Na Justiça",
    "titulo": "O que precisa\nser provado",
    "itens": [
@@ -54,12 +54,9 @@
     {
      "icone": "pessoas",
      "texto": "Que a família trabalha\nna terra"
-    },
-    {
-     "icone": "documento",
-     "texto": "Quem alega a proteção\nprecisa provar"
     }
-   ]
+   ],
+   "remate": "Quem prova é o produtor, não o credor."
   },
   {
    "tipo": "tese",
@@ -80,12 +77,12 @@
    "salvar": "*Salve este post* e mande para quem tem dívida rural."
   }
  ],
- "legenda_instagram": "A PEQUENA PROPRIEDADE RURAL PODE SER PENHORADA?\n\nEm regra, não. A Constituição diz que a pequena propriedade rural, trabalhada pela família, não pode ser penhorada para pagar dívidas da atividade produtiva. Pequena propriedade é a de até 4 módulos fiscais, e o tamanho do módulo muda de município para município. O STF decidiu que a proteção vale também para mais de um terreno, desde que sejam contínuos e somem menos de 4 módulos.\n\nA proteção vale mesmo quando o dono deu a terra em hipoteca, como já decidiu o Supremo. Em 2026, decisões do STF estenderam esse entendimento à alienação fiduciária.\n\nNa Justiça, quem alega a proteção precisa provar que a área tem até 4 módulos fiscais e que a família trabalha nela.\n\nHá limites: a dívida do próprio imóvel, como a contraída para comprá-lo, não tem essa proteção, e a propriedade maior que 4 módulos segue a regra comum.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para quem tem dívida rural.\n\n#penhora #pequenapropriedaderural #direitodoagronegocio #produtorrural #creditorural",
+ "legenda_instagram": "A PEQUENA PROPRIEDADE RURAL PODE SER PENHORADA?\n\nEm regra, não. A Constituição diz que a pequena propriedade rural, trabalhada pela família, não pode ser penhorada para pagar dívidas da atividade produtiva. Pequena propriedade é a de até 4 módulos fiscais, e o tamanho do módulo muda de município para município. O STF decidiu que a proteção vale também para mais de um terreno, desde que sejam contínuos e somem menos de 4 módulos.\n\nA proteção vale mesmo quando o dono deu a terra em hipoteca, como o Supremo já reconheceu. Em 2026, o STJ fixou que ela vale também na alienação fiduciária, e decisões do STF foram na mesma linha.\n\nNa Justiça, quem prova é o produtor, não o credor: ele precisa mostrar que a área tem até 4 módulos fiscais e que a família trabalha nela.\n\nHá limites: a dívida do próprio imóvel, como a contraída para comprá-lo, não tem essa proteção, e a propriedade maior que 4 módulos segue a regra comum.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para quem tem dívida rural.\n\n#penhora #pequenapropriedaderural #direitodoagronegocio #produtorrural #creditorural",
  "notas": [
   "Impenhorabilidade da pequena propriedade rural trabalhada pela família: Constituição Federal, art. 5º, XXVI; CPC, art. 833, VIII. Exceção para dívida do próprio bem: CPC, art. 833, §1º.",
   "Pequena propriedade: até 4 módulos fiscais: Lei 8.629/1993, art. 4º, II, a.",
-  "STF, Tema 961 (ARE 1.038.507, 18/12/2020): impenhorável a pequena propriedade rural familiar com mais de um terreno, contínuos, com área total inferior a 4 módulos fiscais; proteção mesmo com hipoteca.",
-  "Decisões do STF em 2026 (ARE 1.615.067; Rcl 89.018 MC-Ref) estendendo a proteção a garantias voluntárias, inclusive alienação fiduciária (notícias do STF).",
+  "STF, Tema 961 (ARE 1.038.507, 18/12/2020): tese da impenhorabilidade da pequena propriedade rural familiar com mais de um terreno, contínuos, com área total inferior a 4 módulos fiscais; a proteção mesmo com hipoteca está nos fundamentos do julgado, não na tese.",
+  "Alienação fiduciária: STJ, tese fixada em fevereiro de 2026 (número do processo a confirmar com a Dra. Elisa); decisões do STF na mesma linha em 2026 (ARE 1.615.067; Rcl 89.018 MC-Ref).",
   "Ônus da prova do executado quanto à exploração familiar: STJ, Tema 1.234 (Corte Especial, 06/11/2024)."
  ]
 }

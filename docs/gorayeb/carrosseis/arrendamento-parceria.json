@@ -2,13 +2,13 @@
  "id": "arrendamento-parceria",
  "idv": 2,
  "titulo": "Arrendamento ou parceria: qual contrato a fazenda precisa",
- "nota": "Post de 08/01/2027. Checagem de 17/12: Estatuto da Terra arts. 92, 95 e 96; Decreto 59.566/1966 arts. 13, 18, 45 e 47. Foto em 4 de 7 telas.",
+ "nota": "Post de 08/01/2027. Checagem de 17/12: Estatuto da Terra arts. 92, 95 e 96; Decreto 59.566/1966 arts. 13, 18, 45 e 47. Foto em 4 de 7 telas. Revisão de 17/12: valor cadastral na tela, tetos da parceria, prazo de 6 meses do registro, fim da foto do café (cara de IA); tela do prazo presumido juntou com a do prazo mínimo (6 telas, foto em 3).",
  "slides": [
   {
    "tipo": "capa-faixa",
    "selo": "Agronegócio",
-   "foto": "../img/sede-branca-morro.jpg",
-   "foco": "center 50%",
+   "foto": "../img/datas/agua.jpg",
+   "foco": "center 60%",
    "alturaFoto": 760,
    "kicker": "Contratos agrários",
    "titulo": "Arrendamento\nou *parceria*?",
@@ -37,8 +37,8 @@
     },
     {
      "criterio": "O limite",
-     "a": "até 15% do valor do imóvel por ano",
-     "b": "de 20% a 75% para o dono, conforme o que ele entra"
+     "a": "até 15% do valor cadastral do imóvel por ano",
+     "b": "no máximo de 20% a 75% para o dono, conforme o que ele entra"
     }
    ],
    "legenda": "O nome no papel não decide. Vale o que acontece na prática.",
@@ -50,13 +50,7 @@
    "veu": "verde",
    "foco": "center 40%",
    "tese": "Prazo mínimo\nprotege a lavoura.",
-   "texto": "Três anos para lavoura temporária,\npecuária de pequeno e médio porte\ne para toda parceria.\nCinco para lavoura permanente\ne pecuária de grande porte."
-  },
-  {
-   "tipo": "tese",
-   "fundo": "bordo",
-   "tese": "Contrato sem prazo\nnão é contrato solto.",
-   "texto": "No arrendamento, presume-se o prazo\nde três anos.\nE o contrato só termina\ndepois da colheita."
+   "texto": "Três anos para lavoura temporária,\npecuária de pequeno e médio porte\ne toda parceria. Cinco para lavoura\npermanente e pecuária de grande porte.\nSem prazo escrito, valem três anos,\ne o contrato só termina depois da colheita."
   },
   {
    "tipo": "itens",
@@ -75,19 +69,15 @@
     },
     {
      "icone": "balanca",
-     "texto": "Sem aviso, pode depositar o preço\ne pedir o imóvel em até 6 meses"
+     "texto": "Sem aviso, pode depositar o preço e pedir\no imóvel em até 6 meses do registro da venda"
     }
    ]
   },
   {
-   "tipo": "corpo-foto",
-   "foto": "../img/datas/alimentacao.jpg",
-   "foco": "center 55%",
-   "titulo": "Preço em sacas\npede cuidado.",
-   "paragrafos": [
-    "O regulamento proíbe fixar o aluguel em quantidade certa de produto ou no equivalente em dinheiro.",
-    "Cláusula assim é comum no campo e costuma ser discutida na Justiça."
-   ]
+   "tipo": "tese",
+   "fundo": "bordo",
+   "tese": "Preço em sacas\npede cuidado.",
+   "texto": "O regulamento proíbe fixar o aluguel\nem quantidade certa de produto\nou no equivalente em dinheiro.\nCláusula assim é comum no campo\ne costuma ser discutida na Justiça."
   },
   {
    "tipo": "fecho",
@@ -100,7 +90,7 @@
    "salvar": "*Salve este post* e mande para quem arrenda ou toma terra."
   }
  ],
- "legenda_instagram": "ARRENDAMENTO OU PARCERIA? QUEM PAGA ALUGUEL E QUEM DIVIDE A COLHEITA.\n\nNo arrendamento, quem usa a terra paga um aluguel, e o risco da produção é dele. O valor anual tem limite: até 15% do valor cadastral do imóvel. Na parceria, o dono entra com a terra, e às vezes com benfeitorias, máquinas e insumos, e recebe uma parte da produção, de 20% a 75%, conforme o que ele oferece. O risco é dividido.\n\nA lei protege a lavoura com prazos mínimos: três anos para lavoura temporária, pecuária de pequeno e médio porte e toda parceria, e cinco para lavoura permanente e pecuária de grande porte. Arrendamento sem prazo escrito se presume de três anos, e o contrato só termina depois da colheita.\n\nSe o dono quiser vender, o arrendatário tem preferência. Ele precisa ser avisado e tem 30 dias para comprar nas mesmas condições. Sem o aviso, pode depositar o preço e pedir o imóvel em até seis meses do registro da venda.\n\nE cuidado com o preço em sacas: o regulamento proíbe fixar o aluguel em quantidade certa de produto ou no equivalente em dinheiro. Essa cláusula é comum no campo e costuma ser discutida na Justiça.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para quem arrenda ou toma terra.\n\n#arrendamentorural #parceriarural #direitodoagronegocio #produtorrural #contratosagrarios",
+ "legenda_instagram": "ARRENDAMENTO OU PARCERIA? QUEM PAGA ALUGUEL E QUEM DIVIDE A COLHEITA.\n\nNo arrendamento, quem usa a terra paga um aluguel, e o risco da produção é dele. O valor anual tem limite: até 15% do valor cadastral do imóvel. Na parceria, o dono entra com a terra, e às vezes com benfeitorias, máquinas e insumos, e recebe uma parte da produção, que pode ir, no máximo, de 20% a 75%, conforme o que ele oferece. O risco é dividido.\n\nA lei protege a lavoura com prazos mínimos: três anos para lavoura temporária, pecuária de pequeno e médio porte e toda parceria, e cinco para lavoura permanente e pecuária de grande porte. Arrendamento sem prazo escrito se presume de três anos, e o contrato só termina depois da colheita.\n\nSe o dono quiser vender, o arrendatário tem preferência. Ele precisa ser avisado e tem 30 dias para comprar nas mesmas condições. Sem o aviso, pode depositar o preço e pedir o imóvel em até seis meses do registro da venda.\n\nE cuidado com o preço em sacas: o regulamento proíbe fixar o aluguel em quantidade certa de produto ou no equivalente em dinheiro. Essa cláusula é comum no campo e costuma ser discutida na Justiça.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para quem arrenda ou toma terra.\n\n#arrendamentorural #parceriarural #direitodoagronegocio #produtorrural #contratosagrarios",
  "notas": [
   "Prazos mínimos de 3, 5 e 7 anos: Decreto 59.566/1966, art. 13, II, a; prazo presumido de 3 anos e término após a colheita: Estatuto da Terra (Lei 4.504/1964), art. 95, I e II; parceria com mínimo de 3 anos: art. 96, I.",
   "Preço do arrendamento até 15% do valor cadastral (30% em arrendamento parcial de exploração intensiva): Estatuto da Terra, art. 95, XII (Lei 11.443/2007).",

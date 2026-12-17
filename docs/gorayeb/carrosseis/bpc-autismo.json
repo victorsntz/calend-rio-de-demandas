@@ -7,21 +7,21 @@
   {
    "tipo": "capa-faixa",
    "selo": "Área Previdenciária",
-   "foto": "../img/mae-bebe-costas-campo.jpg",
-   "foco": "center 45%",
+   "foto": "../img/mae-bebe-costas-pasto.jpg",
+   "foco": "center 40%",
    "alturaFoto": 760,
    "kicker": "BPC/LOAS",
    "titulo": "Criança com autismo\npode ter *BPC*.",
    "escala": "menor",
-   "sub": "Um salário mínimo por mês,\npara famílias de baixa renda."
+   "sub": "O Benefício de Prestação Continuada\npaga um salário mínimo por mês\na famílias de baixa renda."
   },
   {
    "tipo": "tese",
-   "foto": "../img/mao-bebe-mao-mae.jpg",
+   "foto": "../img/mae-bebe-costas-campo.jpg",
    "veu": "verde",
    "foco": "center 45%",
    "tese": "Para a lei, autismo\né deficiência.",
-   "texto": "A pessoa com TEA é considerada\npessoa com deficiência\npara todos os efeitos legais.\nPor isso pode pedir o BPC,\nem qualquer idade."
+   "texto": "A pessoa com TEA, o transtorno\ndo espectro autista, é considerada\npessoa com deficiência para todos\nos efeitos legais. Por isso pode\npedir o BPC, em qualquer idade."
   },
   {
    "tipo": "cifra",
@@ -31,12 +31,12 @@
    "etiqueta": "A renda da família",
    "numero": "1/4",
    "leitura": "do salário mínimo por pessoa da casa",
-   "texto": "Soma a renda de todos\nque moram sob o mesmo teto.\nNa Justiça, outros meios de provar\na necessidade podem ser considerados.",
-   "fonte": "Lei 8.742/1993, art. 20, §§3º, 3º-A e 11"
+   "texto": "Conta a renda de pais, irmãos e outros\nparentes próximos que moram junto.\nAvós e tios não entram na conta.\nO BPC de outro idoso ou pessoa\ncom deficiência da casa também não.",
+   "fonte": "Lei 8.742/1993, art. 20, §§1º, 3º e 14"
   },
   {
    "tipo": "itens",
-   "foto": "../img/datas/solo-maos.jpg",
+   "foto": "../img/datas/justica-223.jpg",
    "foco": "center 50%",
    "etiqueta": "A avaliação",
    "titulo": "O que o INSS avalia",
@@ -57,14 +57,14 @@
   },
   {
    "tipo": "itens",
-   "foto": "../img/sede-amarela-palmeiras.jpg",
-   "foco": "center 40%",
+   "foto": "../img/equipe/fachada-sem-placa.jpg",
+   "foco": "center 50%",
    "etiqueta": "Antes de pedir",
    "titulo": "Deixe pronto",
    "itens": [
     {
      "icone": "documento",
-     "texto": "CadÚnico atualizado\nnos últimos 24 meses"
+     "texto": "CadÚnico, o cadastro do governo\npara programas sociais, atualizado\nnos últimos 24 meses"
     },
     {
      "icone": "pessoas",
@@ -80,12 +80,12 @@
    "tipo": "tese",
    "fundo": "bordo",
    "tese": "O que o BPC\nnão é.",
-   "texto": "Não é aposentadoria.\nNão paga 13º.\nNão deixa pensão por morte.\nE não pode ser somado a outro benefício."
+   "texto": "Não é aposentadoria.\nNão paga 13º.\nNão deixa pensão por morte.\nE não se acumula com aposentadoria,\npensão ou outro benefício da Previdência,\nsalvo poucas exceções."
   },
   {
    "tipo": "fecho",
    "textura": "listras",
-   "sintese": "Direito existe.\nO pedido bem montado\nfaz ele chegar.",
+   "sintese": "Direito existe.\nO pedido bem montado\najuda a chegar até ele.",
    "paragrafos": [
     "Conteúdo informativo.\nCada caso exige análise individual.",
     "Dr. Fernando Torbay Gorayeb\nOAB/MG 144.479"
@@ -93,11 +93,11 @@
    "salvar": "*Salve este post* e mande para uma família que precisa saber disso."
   }
  ],
- "legenda_instagram": "CRIANÇA COM AUTISMO PODE TER BPC.\n\nPara a lei, a pessoa com transtorno do espectro autista é pessoa com deficiência para todos os efeitos legais. Por isso pode pedir o BPC, o benefício de um salário mínimo por mês da Assistência Social, em qualquer idade.\n\nO limite de renda é de 1/4 do salário mínimo por pessoa da casa, somando a renda de todos que moram sob o mesmo teto. Na Justiça, outros meios de provar a necessidade da família podem ser considerados.\n\nO INSS faz perícia médica e avaliação social. Ele verifica se o impedimento é de longo prazo, de dois anos ou mais, e, na criança, o impacto nas atividades próprias da idade. Antes de pedir, deixe o CadÚnico atualizado nos últimos 24 meses, o CPF de todos da família e os laudos e relatórios de quem acompanha a criança.\n\nE vale saber: o BPC não é aposentadoria, não paga 13º, não deixa pensão por morte e não pode ser somado a outro benefício.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para uma família que precisa saber disso.\n\n#bpc #loas #autismo #tea #inss",
+ "legenda_instagram": "CRIANÇA COM AUTISMO PODE TER BPC.\n\nPara a lei, a pessoa com transtorno do espectro autista é pessoa com deficiência para todos os efeitos legais. Por isso pode pedir o BPC, o Benefício de Prestação Continuada, de um salário mínimo por mês, em qualquer idade.\n\nO limite de renda é de 1/4 do salário mínimo por pessoa. Conta a renda de pais, irmãos e outros parentes próximos que moram junto; avós e tios não entram, e o BPC de outro idoso ou pessoa com deficiência da casa também não. Na Justiça, outros meios de provar a necessidade da família podem ser considerados.\n\nO INSS faz perícia médica e avaliação social. Ele verifica se o impedimento é de longo prazo, de dois anos ou mais, e, na criança, o impacto nas atividades próprias da idade. Antes de pedir, deixe o CadÚnico, o cadastro do governo para programas sociais, atualizado nos últimos 24 meses, o CPF de todos da família e os laudos e relatórios de quem acompanha a criança.\n\nE vale saber: o BPC não é aposentadoria, não paga 13º, não deixa pensão por morte e não se acumula com aposentadoria, pensão ou outro benefício da Previdência, salvo poucas exceções.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para uma família que precisa saber disso.\n\n#bpc #loas #autismo #tea #inss",
  "notas": [
   "Pessoa com TEA é pessoa com deficiência para todos os efeitos legais: Lei 12.764/2012, art. 1º, §2º.",
   "BPC à pessoa com deficiência, sem idade mínima; impedimento de longo prazo, mínimo de 2 anos: Lei 8.742/1993 (LOAS), art. 20, caput e §10.",
-  "Renda per capita igual ou inferior a 1/4 do salário mínimo, somando quem mora sob o mesmo teto; outros meios de prova: LOAS, art. 20, §§3º, 3º-A (Lei 15.077/2024) e 11.",
+  "Renda per capita igual ou inferior a 1/4 do salário mínimo; composição da família (requerente, cônjuge ou companheiro, pais, padrasto ou madrasta, irmãos, filhos e enteados solteiros e menores tutelados, sob o mesmo teto); exclusão do benefício de até um salário mínimo de outro idoso ou pessoa com deficiência; outros meios de prova: LOAS, art. 20, §§1º, 3º, 3º-A, 11 e 14.",
   "Avaliação médica e social: LOAS, art. 20, §§2º-A e 6º; menores de 16 anos: Decreto 6.214/2007, art. 4º, §1º.",
   "CadÚnico e CPF obrigatórios, atualização em até 24 meses: LOAS, arts. 20, §12, e 21-B (Lei 15.077/2024).",
   "Sem abono anual e sem pensão por morte: Decreto 6.214/2007, arts. 22 e 23. Vedada a acumulação: LOAS, art. 20, §4º.",

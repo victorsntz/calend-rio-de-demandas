@@ -9,16 +9,16 @@
    "selo": "Agronegócio",
    "foto": "../img/datas/aposentado-campo.jpg",
    "foco": "center 40%",
-   "alturaFoto": 760,
+   "alturaFoto": 520,
    "kicker": "Usucapião especial rural",
-   "titulo": "Cinco anos na terra\npodem virar *escritura*.",
+   "titulo": "Cinco anos na terra\npodem virar *terra no seu nome*.",
    "escala": "menor",
    "sub": "Para quem mora e produz\nem área rural de até 50 hectares."
   },
   {
    "tipo": "itens",
-   "foto": "../img/porteira-madeira-estrada.jpg",
-   "foco": "center 60%",
+   "foto": "../img/datas/meio-ambiente.jpg",
+   "foco": "center 50%",
    "etiqueta": "Os requisitos",
    "titulo": "O que a lei pede",
    "itens": [
@@ -54,7 +54,9 @@
   },
   {
    "tipo": "tese",
-   "fundo": "bordo",
+   "foto": "../img/datas/ipe.jpg",
+   "veu": "marrom",
+   "foco": "center 60%",
    "tese": "Terra pública\nnão entra.",
    "texto": "Imóvel público não pode ser\nadquirido por usucapião.\nA terra devoluta, que é do Estado,\ntambém fica de fora."
   },
@@ -94,14 +96,10 @@
    "fonte": "Constituição Federal, art. 191; Código Civil, arts. 1.238 e 1.239"
   },
   {
-   "tipo": "corpo-foto",
-   "foto": "../img/sede-fazenda-colonial-branca.jpg",
-   "foco": "center 55%",
-   "titulo": "Dá para pedir\nno cartório.",
-   "paragrafos": [
-    "Se ninguém se opõe, a usucapião pode ser feita no cartório de registro de imóveis, com advogado, ata notarial e planta da área.",
-    "Se houver oposição, o caminho é a Justiça."
-   ]
+   "tipo": "tese",
+   "fundo": "marrom",
+   "tese": "Dá para pedir\nno cartório.",
+   "texto": "Se ninguém se opõe, a usucapião\npode ser feita no cartório de registro\nde imóveis, com advogado, ata notarial\ne planta da área.\nSe houver oposição, o caminho é a Justiça."
   },
   {
    "tipo": "fecho",
@@ -111,10 +109,10 @@
     "Conteúdo informativo.\nCada caso exige análise individual.",
     "Dr. Fernando Torbay Gorayeb\nOAB/MG 144.479"
    ],
-   "salvar": "*Salve este post* e mande para quem vive em terra sem escritura."
+   "salvar": "*Salve este post* e mande para quem vive em terra sem documento."
   }
  ],
- "legenda_instagram": "CINCO ANOS NA TERRA PODEM VIRAR ESCRITURA.\n\nA Constituição prevê a usucapião especial rural. Quem tem a posse de uma área rural de até 50 hectares por cinco anos, sem interrupção e sem oposição, mora nela e a torna produtiva com o próprio trabalho ou o da família, pode se tornar dono, desde que não seja proprietário de outro imóvel, rural ou urbano.\n\nNessa modalidade, a lei não pede escritura de compra nem boa-fé. Pede tempo, trabalho e moradia. E terra pública não entra: imóvel público, inclusive a terra devoluta, não pode ser adquirido por usucapião.\n\nQuem não cabe na especial pode caber na extraordinária, que exige 15 anos de posse, ou 10 se a pessoa mora no imóvel ou fez nele obras e serviços produtivos, sem limite de área.\n\nSe ninguém se opõe, o pedido pode ser feito no cartório de registro de imóveis, com advogado, ata notarial e planta da área. Havendo oposição, o caminho é a Justiça.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para quem vive em terra sem escritura.\n\n#usucapiao #direitodoagronegocio #imovelrural #produtorrural #regularizacaofundiaria",
+ "legenda_instagram": "CINCO ANOS NA TERRA PODEM VIRAR TERRA NO SEU NOME.\n\nA Constituição prevê a usucapião especial rural. Quem tem a posse de uma área rural de até 50 hectares por cinco anos, sem interrupção e sem oposição, mora nela e a torna produtiva com o próprio trabalho ou o da família, pode se tornar dono e registrar o imóvel no próprio nome, desde que não seja proprietário de outro imóvel, rural ou urbano.\n\nNessa modalidade, a lei não pede escritura de compra nem boa-fé. Pede tempo, trabalho e moradia. E terra pública não entra: imóvel público, inclusive a terra devoluta, não pode ser adquirido por usucapião.\n\nQuem não cabe na especial pode caber na extraordinária, que exige 15 anos de posse, ou 10 se a pessoa mora no imóvel ou fez nele obras e serviços produtivos, sem limite de área.\n\nSe ninguém se opõe, o pedido pode ser feito no cartório de registro de imóveis, com advogado, ata notarial e planta da área. Havendo oposição, o caminho é a Justiça.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para quem vive em terra sem documento.\n\n#usucapiao #direitodoagronegocio #imovelrural #produtorrural #regularizacaofundiaria",
  "notas": [
   "Usucapião especial rural: Constituição Federal, art. 191, caput; Código Civil, art. 1.239.",
   "Imóveis públicos não são adquiridos por usucapião: CF, art. 191, parágrafo único; CC, art. 102.",

@@ -13,7 +13,8 @@
    "kicker": "2027 no campo",
    "titulo": "O que muda para\no produtor em *2027*.",
    "escala": "menor",
-   "sub": "Imposto novo, licença do pai\ne imposto sobre herança."
+   "sub": "Imposto novo, licença do pai\ne imposto sobre herança.",
+   "arroba": "escuro"
   },
   {
    "tipo": "tese",
@@ -21,7 +22,7 @@
    "veu": "marrom",
    "foco": "center 50%",
    "tese": "A reforma tributária\ncomeça a valer.",
-   "texto": "Em 1º de janeiro, a CBS substitui\no PIS e a Cofins.\nO IBS entra em fase de teste,\ncom alíquota simbólica.\nICMS e ISS só começam a cair em 2029."
+   "texto": "Em 1º de janeiro, a CBS, a nova\ncontribuição federal, substitui o PIS e a Cofins.\nO IBS, o imposto novo de estados\ne municípios, segue em teste,\ncom alíquota simbólica.\nICMS e ISS só começam a cair em 2029."
   },
   {
    "tipo": "cifra",
@@ -36,17 +37,17 @@
   },
   {
    "tipo": "tese",
-   "foto": "../img/gestante-campo.jpg",
-   "veu": "verde",
-   "foco": "center 40%",
    "tese": "O pai do campo\ntem licença paga.",
-   "texto": "A partir de 1º de janeiro,\no salário-paternidade é de 10 dias,\npago pelo INSS.\nPara o segurado especial, o valor é\num salário mínimo, proporcional aos dias."
+   "texto": "A partir de 1º de janeiro,\no salário-paternidade é de 10 dias,\npago pelo INSS.\nPara o segurado especial, o valor é\num salário mínimo, proporcional aos dias.",
+   "fundo": "bordo"
   },
   {
    "tipo": "tese",
-   "fundo": "marrom",
    "tese": "Herança: Minas\nainda cobra 5%.",
-   "texto": "A lei federal de 2026 manda os estados\ncobrarem esse imposto com alíquotas\nprogressivas e avaliar quotas de empresa\npelo valor de mercado.\nO projeto mineiro ainda não foi votado."
+   "texto": "A lei federal de 2026 manda os estados\ncobrarem esse imposto com alíquotas\nprogressivas e avaliar quotas de empresa\npelo valor de mercado.\nO projeto mineiro ainda não foi votado.",
+   "foto": "../img/equipe/sala-reunioes.jpg",
+   "veu": "verde",
+   "foco": "center 50%"
   },
   {
    "tipo": "itens",
@@ -80,7 +81,7 @@
    "salvar": "*Salve este post* e mande para quem produz."
   }
  ],
- "legenda_instagram": "O QUE MUDA PARA O PRODUTOR RURAL EM 2027.\n\nA reforma tributária começa a valer em 1º de janeiro. A CBS substitui o PIS e a Cofins, o IBS entra em fase de teste, com alíquota simbólica, e o ICMS e o ISS só começam a cair em 2029. O produtor rural com receita anual abaixo de R$ 3,6 milhões, valor corrigido todo ano, não é contribuinte do IBS e da CBS, mas pode optar pelo regime regular quando isso for melhor para quem compra dele.\n\nTambém em 1º de janeiro começa o salário-paternidade, de 10 dias em 2027, pago pelo INSS. Para o segurado especial, o valor é de um salário mínimo, proporcional aos dias.\n\nNo imposto sobre herança e doação, a lei federal de 2026 manda os estados adotarem alíquotas progressivas e avaliarem quotas de empresas pelo valor de mercado. Em Minas, o projeto ainda não foi votado, e a alíquota segue em 5%.\n\nEm janeiro, fique de olho em três pontos. A escolha do Funrural entre a folha de salários e a venda da produção se faz no pagamento de janeiro e vale o ano todo. A renegociação de dívidas rurais da Lei 15.577/2026 depende de regulamentação do Conselho Monetário Nacional para começar. E as regras europeias contra o desmatamento chegam aos pequenos operadores em 30 de junho de 2027.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para quem produz.\n\n#agronegocio #produtorrural #reformatributaria #direitodoagronegocio #2027",
+ "legenda_instagram": "O QUE MUDA PARA O PRODUTOR RURAL EM 2027.\n\nA reforma tributária começa a valer em 1º de janeiro. A CBS, a nova contribuição federal, substitui o PIS e a Cofins, o IBS, o imposto novo de estados e municípios, segue em teste, com alíquota simbólica, e o ICMS e o ISS só começam a cair em 2029. O produtor rural com receita anual abaixo de R$ 3,6 milhões, valor corrigido todo ano, não é contribuinte do IBS e da CBS, mas pode optar pelo regime regular quando isso for melhor para quem compra dele.\n\nTambém em 1º de janeiro começa o salário-paternidade, de 10 dias em 2027, pago pelo INSS. Para o segurado especial, o valor é de um salário mínimo, proporcional aos dias.\n\nNo imposto sobre herança e doação, a lei federal de 2026 manda os estados adotarem alíquotas progressivas e avaliarem quotas de empresas pelo valor de mercado. Em Minas, o projeto ainda não foi votado, e a alíquota segue em 5%.\n\nEm janeiro, fique de olho em três pontos. A escolha do Funrural entre a folha de salários e a venda da produção se faz no pagamento de janeiro e vale o ano todo. A renegociação de dívidas rurais da Lei 15.577/2026 depende de regulamentação do Conselho Monetário Nacional para começar. E as regras europeias contra o desmatamento chegam aos pequenos operadores em 30 de junho de 2027.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para quem produz.\n\n#agronegocio #produtorrural #reformatributaria #direitodoagronegocio #2027",
  "notas": [
   "CBS a partir de 2027, extinção de PIS e Cofins, IBS em teste: EC 132/2023 e LC 214/2025; resumo oficial em gov.br/secom (nov/2026).",
   "Produtor rural não contribuinte com receita abaixo de R$ 3.600.000,00, corrigida pelo IPCA, com opção pelo regime regular: LC 214/2025, arts. 164, 165 e 167.",

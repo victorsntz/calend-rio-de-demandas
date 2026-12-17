@@ -12,9 +12,9 @@ Base: Código Civil (sociedades, doação e usufruto, arts. 1.390 e 1.911); CF a
 | --- | --- | --- | --- |
 | 0 a 5s | Sede de fazenda ao amanhecer. | **Holding rural** | Holding rural. Todo mundo fala. Mas o que é, na prática? |
 | 5 a 15s | Desenho: casa, terra e trator entrando numa caixa com o nome 'empresa da família'. | Os bens viram capital de uma empresa da família | É uma empresa da família. A terra, as máquinas e os outros bens entram nela como capital. |
-| 15 a 25s | Mãos passando uma chave para outras mãos. | Os pais doam as quotas aos filhos, com usufruto | Depois, os pais doam as quotas aos filhos, em geral com reserva de usufruto. Assim continuam decidindo enquanto vivos. |
+| 15 a 25s | Mãos passando uma chave para outras mãos. | Os pais doam as quotas aos filhos, com usufruto | Depois, os pais doam as quotas aos filhos, em geral com reserva de usufruto. Com as regras certas no contrato, continuam decidindo enquanto vivos. |
 | 25 a 35s | Mesa com várias cadeiras. | As regras ficam no contrato e no acordo de sócios | As regras ficam no contrato social e no acordo de sócios: quem administra, quem pode vender, o que acontece num divórcio. |
-| 35 a 48s | Fundo chapado; números entrando. | Doação paga ITCD · Imóvel acima do capital paga ITBI · Contador todo ano | Não é de graça. A doação das quotas paga o imposto sobre doação, o valor dos imóveis acima do capital paga ITBI, e a empresa precisa de contador todo ano. |
+| 35 a 48s | Fundo chapado; números entrando. | Doação paga imposto · Imóvel acima do capital paga ITBI · Contador todo ano | Não é de graça. A doação das quotas paga o imposto sobre doação, o valor dos imóveis acima do capital paga ITBI, e a empresa precisa de contador todo ano. |
 | 48 a 58s | Família de costas olhando o pasto. | Não serve para toda família | E não serve para toda família. Depende do patrimônio, das dívidas e de quem vai tocar a fazenda. O primeiro passo é o diagnóstico. |
 | 58 a 65s | Fundo verde da marca. | Logo da FTG Advogados | FTG Advogados. Conteúdo informativo. |
 
@@ -29,7 +29,7 @@ Base: Código Civil (sociedades, doação e usufruto, arts. 1.390 e 1.911); CF a
 
 [pause]
 
-[warm][steady] Depois, os pais doam as quotas aos filhos, [pause] em geral com reserva de usufruto. [pause] Assim continuam decidindo enquanto vivos.
+[warm][steady] Depois, os pais doam as quotas aos filhos, [pause] em geral com reserva de usufruto. [pause] Com as regras certas no contrato, continuam decidindo enquanto vivos.
 
 [pause]
 
@@ -52,7 +52,7 @@ Base: Código Civil (sociedades, doação e usufruto, arts. 1.390 e 1.911); CF a
 
 HOLDING RURAL: O QUE É, NA PRÁTICA?
 
-É uma empresa da família. A terra, as máquinas e os outros bens entram nela como capital. Depois, os pais doam as quotas aos filhos, em geral com reserva de usufruto, e continuam decidindo enquanto vivos. As regras ficam no contrato social e no acordo de sócios: quem administra, quem pode vender, o que acontece num divórcio.
+É uma empresa da família. A terra, as máquinas e os outros bens entram nela como capital. Depois, os pais doam as quotas aos filhos, em geral com reserva de usufruto. Com as regras certas no contrato, continuam decidindo enquanto vivos. As regras ficam no contrato social e no acordo de sócios: quem administra, quem pode vender, o que acontece num divórcio.
 
 Não é de graça. A doação das quotas paga o imposto sobre doação, o valor dos imóveis que passar do capital social paga ITBI, e a empresa precisa de contador todo ano.
 

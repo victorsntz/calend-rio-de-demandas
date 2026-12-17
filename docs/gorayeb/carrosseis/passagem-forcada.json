@@ -13,7 +13,8 @@
    "kicker": "Direito de vizinhança",
    "titulo": "O vizinho pode\nfechar a *estrada*?",
    "escala": "menor",
-   "sub": "Depende de quem precisa dela\npara chegar à fazenda."
+   "sub": "Depende de quem precisa dela\npara chegar à fazenda.",
+   "arroba": "escuro"
   },
   {
    "tipo": "tese",
