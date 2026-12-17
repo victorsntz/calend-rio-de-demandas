@@ -1671,3 +1671,4 @@ Pedido do Victor. 28 datas, 18 pra usar, em PDF: `calendario/saida/Datas_Comemor
 **16/12/2026, conferência** · Não apareceram a holding x inventário (14/12) nem o salário-maternidade (16/12). Entrou fora da agenda: "A exceção da lei", sobre empresa estrangeira comprando terra.
 - 17/12 holding x inventário: legenda trocada pela versão da Dra. Elisa (4 acertos de digitação). No Drive subiu como legenda-revisada-dra-elisa.txt; a legenda.txt antiga o conector não pode apagar, fica com o Victor.
 - 17/12 18/12 fazenda no inventário refeito com o roteiro do ajuste da Dra. Elisa (9 telas, foto em 5, OAB do Dr. Fernando no fecho, legenda dela). Na página de aprovação.
+- 17/12 no Drive: fazenda (telas 3 e 6 corrigidas pelo roteiro dela), INSS no lugar do salário-maternidade (16/12), estáticos de 21, 23 e 24/12. Pendente com o Victor: apagar a legenda.txt antiga do holding e a pasta 'fazenda... 2'. Próximo: cronograma de janeiro, com um vídeo em motion por semana.

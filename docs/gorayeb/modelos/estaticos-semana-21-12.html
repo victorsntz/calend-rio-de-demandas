@@ -1,0 +1,132 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Arvo;src:url(../fontes/arvo/Arvo-Regular.ttf);font-weight:400}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueLight.otf);font-weight:300}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueRoman.otf);font-weight:400}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueMedium.otf);font-weight:500}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueBold.otf);font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0} body{background:#777;font-family:HN}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;margin:20px;background:#12160f;color:#ebe3c8}
+.s::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;mix-blend-mode:overlay;z-index:9;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.claro{background:#e9e1c6;color:#1b2316}.claro::after{mix-blend-mode:multiply;opacity:.14}
+.arroba{position:absolute;top:70px;left:86px;font:400 26px Arvo;z-index:3}
+.selo{position:absolute;top:62px;right:86px;z-index:3;font:700 19px HN;letter-spacing:.14em;text-transform:uppercase;padding:11px 18px;border-radius:8px;background:#b8943d;color:#1b2316}
+.bloco{position:absolute;left:86px;right:86px;z-index:3}
+.pe{position:absolute;left:86px;right:86px;bottom:70px;display:flex;justify-content:space-between;align-items:flex-end;z-index:3}
+.pe img{height:56px} .pe span{font:400 19px/1.35 HN;opacity:.62;text-align:right;max-width:560px}
+.apoio{font:300 30px/1.45 HN;margin-top:28px;opacity:.94}
+
+/* 21/12 · o caminho da holding */
+#holding h1{font:300 66px/1.06 HN;letter-spacing:-.035em}
+#holding h1 b{display:block;font-weight:700;color:#b8943d;margin-top:6px}
+#holding svg.fig{position:absolute;left:0;top:430px;width:1080px;height:640px;z-index:2}
+#holding .rot{font:700 27px HN;fill:#ebe3c8}
+#holding .rot2{font:300 23px HN;fill:#ebe3c8;opacity:.8}
+#holding .num{font:700 34px HN;fill:#12160f}
+
+/* 23/12 · idade, campo e cidade */
+#idade h1{font:700 70px/1.04 HN;letter-spacing:-.04em}
+#idade h1 span{font-weight:300}
+#idade .cols{position:absolute;left:86px;right:86px;top:450px;display:grid;grid-template-columns:1fr 1fr;gap:0;z-index:3}
+#idade .col{padding:40px 0 36px;border-top:3px solid #1b2316}
+#idade .col+.col{padding-left:48px;border-left:1.5px solid rgba(27,35,22,.2)}
+#idade .lugar{font:700 22px HN;letter-spacing:.16em;text-transform:uppercase;color:#63260f}
+#idade .col+.col .lugar{color:#6c4d2e}
+#idade .par{display:flex;gap:40px;margin-top:26px}
+#idade .n{font:700 150px/.9 HN;letter-spacing:-.06em}
+#idade .col:first-child .n{color:#63260f}
+#idade .q{font:400 24px HN;margin-top:12px;opacity:.75}
+#idade .det{font:300 27px/1.4 HN;margin-top:30px}
+#idade .det b{font-weight:700}
+#idade .nota{position:absolute;left:86px;right:86px;top:1010px;font:300 29px/1.42 HN;padding-top:26px;border-top:1.5px solid rgba(27,35,22,.2);z-index:3}
+#idade .nota b{font-weight:700}
+
+/* 24/12 · Natal */
+#natal{background:#12160f}
+#natal svg.fig{position:absolute;left:140px;top:150px;width:800px;height:800px;z-index:2}
+#natal .bloco{top:960px;text-align:center}
+#natal h1{font:700 120px/1 HN;letter-spacing:-.045em}
+#natal .apoio{margin-top:26px}
+#natal .pe{justify-content:center}
+</style></head><body>
+
+<div class="s" id="holding"><div class="arroba">@ftgadvogados_</div><span class="selo" style="background:#63260f;color:#ebe3c8">Área Empresarial</span>
+ <div class="bloco" style="top:170px"><h1>Holding rural não nasce<br>no contrato social.<b>Nasce no diagnóstico.</b></h1></div>
+ <svg class="fig" viewBox="0 0 1080 640">
+  <!-- a estrada que sobe até a sede -->
+  <path d="M120 640 C160 520 380 520 420 440 C460 360 260 330 320 250 C380 170 640 210 700 140 C740 90 760 60 800 40" fill="none" stroke="#2a3322" stroke-width="64" stroke-linecap="round"/>
+  <path d="M120 640 C160 520 380 520 420 440 C460 360 260 330 320 250 C380 170 640 210 700 140 C740 90 760 60 800 40" fill="none" stroke="#b8943d" stroke-width="3" stroke-dasharray="14 16" opacity=".7"/>
+  <!-- sede no alto -->
+  <g transform="translate(860 40)"><path d="M-70 30 L0 -26 L70 30Z" fill="#63260f"/><rect x="-58" y="30" width="116" height="66" fill="#ebe3c8"/><rect x="-12" y="56" width="24" height="40" fill="#6c4d2e"/><rect x="-44" y="44" width="20" height="20" fill="#2a3322"/><rect x="24" y="44" width="20" height="20" fill="#2a3322"/></g>
+  <!-- os quatro marcos -->
+  <g>
+   <circle cx="190" cy="548" r="32" fill="#b8943d"/><text class="num" x="190" y="560" text-anchor="middle">1</text>
+   <text class="rot" x="244" y="548">O retrato</text><text class="rot2" x="244" y="580">bens, dívidas, casamentos e quem toca a fazenda</text>
+   <circle cx="400" cy="420" r="32" fill="#b8943d"/><text class="num" x="400" y="432" text-anchor="middle">2</text>
+   <text class="rot" x="454" y="420">A forma e as regras</text><text class="rot2" x="454" y="452">tipo de sociedade, contrato social e acordo de sócios</text>
+   <circle cx="330" cy="246" r="32" fill="#b8943d"/><text class="num" x="330" y="258" text-anchor="middle">3</text>
+   <text class="rot" x="384" y="246">Os bens entram na empresa</text><text class="rot2" x="384" y="278">registro na Junta e em cada matrícula</text>
+   <circle cx="640" cy="170" r="32" fill="#b8943d"/><text class="num" x="640" y="182" text-anchor="middle">4</text>
+   <text class="rot" x="560" y="110" text-anchor="end">A doação das quotas</text><text class="rot2" x="560" y="142" text-anchor="end">aos filhos, com usufruto e cláusulas</text>
+  </g>
+ </svg>
+ <div class="bloco" style="top:1110px"><p class="apoio" style="margin-top:0">Nessa ordem. Cada etapa tem documento e custo próprios.</p></div>
+ <div class="pe"><img src="../assets/logo-horizontal-claro.png"><span>CF, art. 156, §2º, I; STF, Tema 796;<br>Lei 9.249/1995, art. 23; Código Civil</span></div>
+</div>
+
+<div class="s claro" id="idade"><div class="arroba">@ftgadvogados_</div><span class="selo" style="background:#d8cba3;color:#1b2316;box-shadow:0 0 0 2px rgba(27,35,22,.15)">Área Previdenciária</span>
+ <div class="bloco" style="top:190px"><h1>Aposentadoria por idade<br><span>no campo e na cidade</span></h1></div>
+ <div class="cols">
+  <div class="col"><div class="lugar">No campo</div>
+   <div class="par"><div><div class="n">60</div><div class="q">anos, homem</div></div><div><div class="n">55</div><div class="q">anos, mulher</div></div></div>
+   <p class="det">Com <b>15 anos de trabalho rural</b> comprovado.</p></div>
+  <div class="col"><div class="lugar">Na cidade</div>
+   <div class="par"><div><div class="n">65</div><div class="q">anos, homem</div></div><div><div class="n">62</div><div class="q">anos, mulher</div></div></div>
+   <p class="det">Com <b>15 anos de contribuição</b>, ou 20 para o homem que começou a contribuir depois de 13/11/2019.</p></div>
+ </div>
+ <p class="nota">No campo, quem trabalha em regime de economia familiar comprova a atividade com documentos, <b>mesmo sem ter pago o INSS todo mês.</b></p>
+ <div class="pe"><img src="../assets/logo-horizontal-escuro.png"><span>Constituição Federal, art. 201, §7º, II;<br>Emenda Constitucional 103/2019, arts. 18 e 19;<br>Lei 8.213/1991, arts. 39 e 48</span></div>
+</div>
+
+<div class="s" id="natal">
+ <svg class="fig" viewBox="0 0 800 800">
+  <g transform="translate(400 400)">
+   <circle r="270" fill="none" stroke="#b8943d" stroke-width="2" opacity=".35"/>
+   <g id="ramos"></g>
+  </g>
+ </svg>
+ <div class="bloco"><h1>Feliz Natal</h1><p class="apoio">Que a família em volta da mesa renove<br>a esperança para a próxima safra.</p></div>
+ <div class="pe"><img src="../assets/logo-horizontal-claro.png"></div>
+</div>
+<script>
+// guirlanda: folhas de café, espigas de trigo e grãos vermelhos, com laço dourado
+(function(){
+ const g=document.getElementById('ramos'), ns='http://www.w3.org/2000/svg';
+ const add=(tag,at)=>{const e=document.createElementNS(ns,tag);for(const k in at)e.setAttribute(k,at[k]);g.appendChild(e);return e};
+ for(let i=0;i<36;i++){
+  const a=i*10*Math.PI/180, r=220+(i%2?14:-6), x=r*Math.cos(a), y=r*Math.sin(a), rot=i*10+(i%2?60:-30);
+  add('ellipse',{cx:x.toFixed(1),cy:y.toFixed(1),rx:48,ry:19,fill:['#2f5a2c','#3b6a36','#24461f','#4f8a3a'][i%4],transform:`rotate(${rot} ${x.toFixed(1)} ${y.toFixed(1)})`});
+ }
+ for(let i=0;i<12;i++){
+  const a=(i*30+15)*Math.PI/180, x=250*Math.cos(a), y=250*Math.sin(a), rot=i*30+15+90;
+  const t=add('g',{transform:`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot})`});
+  for(let k=0;k<5;k++){const e=document.createElementNS(ns,'ellipse');e.setAttribute('cx',(k%2?7:-7));e.setAttribute('cy',-k*14);e.setAttribute('rx',7);e.setAttribute('ry',13);e.setAttribute('fill','#b8943d');t.appendChild(e)}
+ }
+ for(let i=0;i<18;i++){
+  const a=(i*20+7)*Math.PI/180, r=196, x=r*Math.cos(a), y=r*Math.sin(a);
+  add('circle',{cx:x.toFixed(1),cy:y.toFixed(1),r:11,fill:'#8a2a14'});
+  add('circle',{cx:(x+14).toFixed(1),cy:(y+6).toFixed(1),r:9,fill:'#a2452a'});
+ }
+ // laço
+ const l=add('g',{transform:'translate(0 250)'});
+ const p=(d,f)=>{const e=document.createElementNS(ns,'path');e.setAttribute('d',d);e.setAttribute('fill',f);l.appendChild(e)};
+ p('M0 0 C-70 -60 -130 -20 -110 20 C-90 60 -30 30 0 0Z','#b8943d');
+ p('M0 0 C70 -60 130 -20 110 20 C90 60 30 30 0 0Z','#b8943d');
+ p('M-6 6 L-60 120 L-34 110 L-20 136 L4 14Z','#8a6c22');
+ p('M6 6 L60 120 L34 110 L20 136 L-4 14Z','#8a6c22');
+ const c=document.createElementNS(ns,'circle');c.setAttribute('r',22);c.setAttribute('fill','#8a6c22');l.appendChild(c);
+ // estrela no centro
+ const st=document.createElementNS(ns,'path');st.setAttribute('d','M0,-70 L14,-14 L70,0 L14,14 L0,70 L-14,14 L-70,0 L-14,-14Z');st.setAttribute('fill','#b8943d');st.setAttribute('transform','translate(0 -20)');g.appendChild(st);
+})();
+</script>
+</body></html>

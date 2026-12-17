@@ -55,20 +55,19 @@
   {
    "tipo": "itens",
    "fundo": "bordo",
-   "etiqueta": "Quando não dá para dividir",
-   "titulo": "A lei manda vender\ne repartir o dinheiro.",
+   "titulo": "Quando não dá\npara dividir",
    "itens": [
     {
      "icone": "documento",
-     "texto": "Vale quando a terra não comporta divisão\ne não cabe na meação do cônjuge\nnem na parte de um só herdeiro"
+     "texto": "Se a terra não comporta divisão\ne não cabe na meação do cônjuge\nnem na parte de um só herdeiro,\na lei manda vender e repartir o dinheiro."
     },
     {
      "icone": "check",
-     "texto": "Não acontece se todos aceitarem\ncontinuar juntos"
+     "texto": "Isso não acontece se todos aceitarem\ncontinuar juntos, ou"
     },
     {
      "icone": "check",
-     "texto": "Nem se o cônjuge ou um herdeiro\nficar com a terra pagando a parte dos outros"
+     "texto": "se o cônjuge ou um herdeiro ficar com a terra\npagando a parte dos outros."
     }
    ]
   },
