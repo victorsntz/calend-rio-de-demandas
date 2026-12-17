@@ -5,15 +5,14 @@
  "nota": "Post de 29/01/2027 (cronograma de janeiro, 17/12). Foto em 3 de 6 telas.",
  "slides": [
   {
-   "tipo": "capa-faixa",
+   "tipo": "capa-foto",
    "selo": "Agronegócio",
    "foto": "../img/nelore-pasto-serra.jpg",
    "foco": "center 55%",
-   "alturaFoto": 760,
-   "kicker": "Direito de vizinhança",
    "titulo": "O vizinho pode\nfechar a *estrada*?",
    "escala": "menor",
    "sub": "Depende de quem precisa dela\npara chegar à fazenda.",
+   "etiqueta": "Direito de vizinhança",
    "arroba": "escuro"
   },
   {

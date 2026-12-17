@@ -5,11 +5,10 @@
  "nota": "Post de 25/01/2027 (cronograma de janeiro feito em 17/12). Capa-faixa nativa do render. Foto em 4 de 7 telas.",
  "slides": [
   {
-   "tipo": "capa-faixa",
+   "tipo": "capa-clara",
    "selo": "Agronegócio",
    "foto": "../img/datas/aposentado-campo.jpg",
    "foco": "center 40%",
-   "alturaFoto": 520,
    "kicker": "Usucapião especial rural",
    "titulo": "Cinco anos na terra\npodem virar *terra no seu nome*.",
    "escala": "menor",

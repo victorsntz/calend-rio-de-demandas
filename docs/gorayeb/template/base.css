@@ -821,7 +821,8 @@
 }
 /* foto de canto claro come o arroba creme. `arroba: "escuro"` põe ele em
    marrom, sem brilho por trás, que é o que lê em cima de madeira e parede. */
-.capa-faixa .meia-img.arroba-escuro .arroba {
+.capa-faixa .meia-img.arroba-escuro .arroba,
+.capa-foto .faixa-vazia.arroba-escuro .arroba {
   color: var(--bordo-escuro); opacity: 1; text-shadow: none;
 }
 /* fio dourado marcando a emenda entre a foto e a chapa */

@@ -5,15 +5,15 @@
  "nota": "Post de 08/01/2027. Checagem de 17/12: Estatuto da Terra arts. 92, 95 e 96; Decreto 59.566/1966 arts. 13, 18, 45 e 47. Foto em 4 de 7 telas. Revisão de 17/12: valor cadastral na tela, tetos da parceria, prazo de 6 meses do registro, fim da foto do café (cara de IA); tela do prazo presumido juntou com a do prazo mínimo (6 telas, foto em 3).",
  "slides": [
   {
-   "tipo": "capa-faixa",
+   "tipo": "capa-foto",
    "selo": "Agronegócio",
    "foto": "../img/datas/agua.jpg",
    "foco": "center 60%",
-   "alturaFoto": 760,
-   "kicker": "Contratos agrários",
    "titulo": "Arrendamento\nou *parceria*?",
    "escala": "menor",
-   "sub": "Quem paga aluguel e quem divide a colheita.\nA lei trata cada um de um jeito."
+   "sub": "Quem paga aluguel e quem divide a colheita.\nA lei trata cada um de um jeito.",
+   "etiqueta": "Contratos agrários",
+   "arroba": "escuro"
   },
   {
    "tipo": "figura",

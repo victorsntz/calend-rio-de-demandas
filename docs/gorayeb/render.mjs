@@ -292,7 +292,7 @@ function monta(s, i = 0, total = 0) {
     case "capa-foto":
       corpo += `
         <div class="veu-capa"></div>
-        <div class="faixa-vazia">${ARROBA}</div>
+        <div class="faixa-vazia${s.arroba === "escuro" ? " arroba-escuro" : ""}">${ARROBA}</div>
         <div class="faixa-titulo">
           ${s.etiqueta ? `<span class="etiqueta"><span class="bolota"></span>${esc(s.etiqueta)}</span>` : ""}
           <h1 class="titulo-capa ${s.escala || ""}">${titulo(s.titulo)}</h1>

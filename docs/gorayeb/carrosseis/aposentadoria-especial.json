@@ -5,15 +5,14 @@
  "nota": "Post de 20/01/2027. Checagem de 17/12: EC 103/2019 arts. 19 §1º I, 21 e 26; STF ADI 6309 (03/06/2026, acórdão em 02/10/2026, embargos pendentes); Lei 8.213 art. 58; STF Tema 555 (ruído e EPI). Foto em 4 de 7 telas.",
  "slides": [
   {
-   "tipo": "capa-faixa",
+   "tipo": "capa-tipo",
    "selo": "Área Previdenciária",
-   "foto": "../img/datas/agricultor.jpg",
    "foco": "center 60%",
-   "alturaFoto": 760,
    "kicker": "Aposentadoria especial",
-   "titulo": "Ruído e agrotóxico\ncontam na *aposentadoria*.",
+   "titulo": "Ruído e agrotóxico\ncontam na\n*aposentadoria*.",
    "escala": "menor",
-   "sub": "Para quem trabalha exposto\na agentes nocivos."
+   "sub": "Para quem trabalha exposto\na agentes nocivos.",
+   "quadro": "../img/datas/agricultor.jpg"
   },
   {
    "tipo": "tese",

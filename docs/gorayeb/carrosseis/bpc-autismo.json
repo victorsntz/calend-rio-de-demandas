@@ -5,11 +5,10 @@
  "nota": "Post de 06/01/2027. Checagem de 17/12: Lei 12.764/2012 art. 1º §2º; LOAS art. 20 (§§2º-A, 3º, 3º-A, 4º, 6º, 10, 11, 12), art. 21-B; Decreto 6.214/2007 arts. 4º §1º, 22 e 23. Sem valor do salário mínimo de 2027 (decreto não saiu). Biometria fora, porque as datas da transição não foram confirmadas no DOU. Foto em 4 de 7 telas.",
  "slides": [
   {
-   "tipo": "capa-faixa",
+   "tipo": "capa-clara",
    "selo": "Área Previdenciária",
    "foto": "../img/mae-bebe-costas-pasto.jpg",
    "foco": "center 40%",
-   "alturaFoto": 760,
    "kicker": "BPC/LOAS",
    "titulo": "Criança com autismo\npode ter *BPC*.",
    "escala": "menor",

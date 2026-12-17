@@ -5,16 +5,14 @@
  "nota": "Post de 29/12/2026. Checagem de 17/12: LC 214/2025 arts. 164-168; EC 132/2023; Lei 15.371/2026; LC 227/2026 arts. 152-156; PL 2.881/2024 (ALMG, sem relator); Lei 8.212 art. 25 §13; Lei 15.577/2026 (sem resolução do CMN em 16/12); Reg. UE 2023/1115 alterado pelo 2025/2650. Fora: CNPJ do produtor PF (fontes contraditórias) e percentuais do crédito presumido (não publicados). Foto em 4 de 7 telas.",
  "slides": [
   {
-   "tipo": "capa-faixa",
+   "tipo": "capa-tipo",
    "selo": "Agronegócio",
-   "foto": "../img/datas/agua-aspersao.jpg",
    "foco": "center 60%",
-   "alturaFoto": 760,
    "kicker": "2027 no campo",
    "titulo": "O que muda para\no produtor em *2027*.",
    "escala": "menor",
    "sub": "Imposto novo, licença do pai\ne imposto sobre herança.",
-   "arroba": "escuro"
+   "quadro": "../img/datas/agua-aspersao.jpg"
   },
   {
    "tipo": "tese",
