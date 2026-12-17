@@ -1,0 +1,52 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Arvo;src:url(../fontes/arvo/Arvo-Regular.ttf);font-weight:400}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueLight.otf);font-weight:300}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueRoman.otf);font-weight:400}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueMedium.otf);font-weight:500}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueBold.otf);font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0} body{background:#777;font-family:HN}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;margin:20px;background:#12160f;color:#ebe3c8}
+.s::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;mix-blend-mode:overlay;z-index:9;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.claro{background:#e9e1c6;color:#1b2316}.claro::after{mix-blend-mode:multiply;opacity:.14}
+.arroba{position:absolute;top:70px;left:86px;font:400 26px Arvo;z-index:3}
+.selo{position:absolute;top:62px;right:86px;z-index:3;font:700 19px HN;letter-spacing:.14em;text-transform:uppercase;padding:11px 18px;border-radius:8px;background:#b8943d;color:#1b2316}
+.bloco{position:absolute;left:86px;right:86px;z-index:3}
+.pe{position:absolute;left:86px;right:86px;bottom:70px;display:flex;justify-content:space-between;align-items:flex-end;z-index:3}
+.pe img{height:56px} .pe span{font:400 19px/1.35 HN;opacity:.62;text-align:right;max-width:560px}
+.apoio{font:300 30px/1.45 HN;margin-top:28px;opacity:.94}
+
+
+/* 31/12 · Feliz 2027 */
+#ano svg.fig{position:absolute;left:0;top:120px;width:1080px;height:820px;z-index:2}
+#ano .bloco{top:960px}
+#ano h1{font:700 112px/1 HN;letter-spacing:-.045em}
+#ano h1 span{color:#b8943d}
+</style></head><body>
+<div class="s" id="ano">
+ <svg class="fig" viewBox="0 0 1080 820">
+  <!-- campo ao fundo -->
+  <path d="M0 640 C260 600 520 620 760 590 C900 575 1000 585 1080 580 V820 H0Z" fill="#24361f"/>
+  <path d="M0 720 C300 690 700 710 1080 680 V820 H0Z" fill="#1b2a17"/>
+  <g stroke="#b8943d" stroke-width="2" opacity=".35"><path d="M540 600 L-800 820"/><path d="M540 600 L-670 820"/><path d="M540 600 L-540 820"/><path d="M540 600 L-410 820"/><path d="M540 600 L-280 820"/><path d="M540 600 L-150 820"/><path d="M540 600 L-20 820"/><path d="M540 600 L110 820"/><path d="M540 600 L240 820"/><path d="M540 600 L370 820"/><path d="M540 600 L500 820"/><path d="M540 600 L630 820"/><path d="M540 600 L760 820"/><path d="M540 600 L890 820"/><path d="M540 600 L1020 820"/><path d="M540 600 L1150 820"/><path d="M540 600 L1280 820"/><path d="M540 600 L1410 820"/><path d="M540 600 L1540 820"/><path d="M540 600 L1670 820"/><path d="M540 600 L1800 820"/></g>
+  <!-- folha que cai: 31 de dezembro -->
+  <g transform="translate(150 250) rotate(-16)"><rect width="300" height="340" rx="10" fill="#d8ccab"/><rect width="300" height="76" rx="10" fill="#63260f"/><rect y="56" width="300" height="20" fill="#63260f"/>
+   <text x="150" y="52" text-anchor="middle" font-family="HN" font-weight="700" font-size="34" fill="#ebe3c8" letter-spacing="4">DEZEMBRO</text>
+   <text x="150" y="270" text-anchor="middle" font-family="HN" font-weight="700" font-size="190" fill="#1b2316" opacity=".5">31</text></g>
+  <!-- o calendário de pé: 1º de janeiro -->
+  <g transform="translate(420 90)"><rect x="-10" y="-10" width="460" height="540" rx="14" fill="#000" opacity=".25"/>
+   <rect width="440" height="520" rx="14" fill="#ebe3c8"/><rect width="440" height="110" rx="14" fill="#b8943d"/><rect y="90" width="440" height="20" fill="#b8943d"/>
+   <circle cx="110" cy="0" r="16" fill="#12160f"/><circle cx="330" cy="0" r="16" fill="#12160f"/>
+   <rect x="102" y="-40" width="16" height="50" rx="8" fill="#9aa1a5"/><rect x="322" y="-40" width="16" height="50" rx="8" fill="#9aa1a5"/>
+   <text x="220" y="76" text-anchor="middle" font-family="HN" font-weight="700" font-size="46" fill="#12160f" letter-spacing="6">JANEIRO</text>
+   <text x="220" y="400" text-anchor="middle" font-family="HN" font-weight="700" font-size="300" fill="#12160f" letter-spacing="-12">1</text>
+   <text x="220" y="480" text-anchor="middle" font-family="HN" font-weight="400" font-size="40" fill="#12160f" opacity=".6">2027</text></g>
+  <!-- broto nascendo -->
+  <g transform="translate(900 640)"><path d="M0 0 V-120" stroke="#4f8a3a" stroke-width="10" stroke-linecap="round"/>
+   <path d="M0 -70 C-70 -110 -100 -60 -10 -40Z" fill="#5fa046"/><path d="M0 -100 C80 -160 110 -90 10 -76Z" fill="#6fb552"/></g>
+  <circle cx="980" cy="120" r="46" fill="#b8943d" opacity=".9"/>
+ </svg>
+ <div class="bloco"><h1>Feliz <span>2027</span></h1><p class="apoio">Que o ano novo traga boa safra,<br>saúde e a família reunida.<br>Obrigado pela confiança em 2026.</p></div>
+ <div class="pe"><img src="../assets/logo-horizontal-claro.png"></div>
+</div>
+</body></html>

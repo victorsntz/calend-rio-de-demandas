@@ -1,0 +1,105 @@
+{
+ "id": "passagem-forcada",
+ "idv": 2,
+ "titulo": "O vizinho pode fechar a estrada da fazenda?",
+ "nota": "Post de 29/01/2027 (cronograma de janeiro, 17/12). Foto em 3 de 6 telas.",
+ "slides": [
+  {
+   "tipo": "capa-faixa",
+   "selo": "Agronegócio",
+   "foto": "../img/nelore-pasto-serra.jpg",
+   "foco": "center 55%",
+   "alturaFoto": 760,
+   "kicker": "Direito de vizinhança",
+   "titulo": "O vizinho pode\nfechar a *estrada*?",
+   "escala": "menor",
+   "sub": "Depende de quem precisa dela\npara chegar à fazenda."
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/casarao-fazenda-trator.jpg",
+   "veu": "verde",
+   "foco": "center 55%",
+   "tese": "Fazenda sem saída\ntem direito de passagem.",
+   "texto": "Se o imóvel não tem acesso à via pública,\no dono pode exigir passagem pelo vizinho.\nO vizinho recebe indenização.\nSem acordo, o juiz define o caminho."
+  },
+  {
+   "tipo": "figura",
+   "figura": "tabela",
+   "fundo": "offwhite",
+   "titulo": "Passagem forçada\nou servidão",
+   "colunas": [
+    "Passagem forçada",
+    "Servidão de passagem"
+   ],
+   "linhas": [
+    {
+     "criterio": "Quando",
+     "a": "imóvel sem saída",
+     "b": "por acordo, mesmo com outra saída"
+    },
+    {
+     "criterio": "De onde vem",
+     "a": "da lei",
+     "b": "de contrato, testamento ou uso"
+    },
+    {
+     "criterio": "Pagamento",
+     "a": "indenização ao vizinho",
+     "b": "o que for combinado"
+    },
+    {
+     "criterio": "Onde fica",
+     "a": "no acordo ou na sentença",
+     "b": "registrada na matrícula"
+    }
+   ],
+   "legenda": "As duas garantem o caminho. A origem e as regras mudam.",
+   "fonte": "Código Civil, arts. 1.285 e 1.378"
+  },
+  {
+   "tipo": "tese",
+   "fundo": "bordo",
+   "tese": "Caminho usado há anos\ntambém tem proteção.",
+   "texto": "Estrada visível e permanente,\ncom trilha batida, mata-burro\nou ponte, é servidão aparente.\nQuem usa pode defender\na posse na Justiça.\nCom o tempo previsto em lei,\ndá para registrar a servidão\npor usucapião."
+  },
+  {
+   "tipo": "itens",
+   "foto": "../img/mesa-varanda-fazenda.jpg",
+   "foco": "center 60%",
+   "etiqueta": "Antes de brigar",
+   "titulo": "Três cuidados",
+   "itens": [
+    {
+     "icone": "documento",
+     "texto": "Veja se a passagem está\nna matrícula ou em contrato"
+    },
+    {
+     "icone": "mapa",
+     "texto": "Registre o caminho com fotos,\ndatas e testemunhas"
+    },
+    {
+     "icone": "balanca",
+     "texto": "Tente o acordo por escrito,\ncom o traçado da estrada"
+    }
+   ]
+  },
+  {
+   "tipo": "fecho",
+   "textura": "listras",
+   "sintese": "Estrada combinada\nno papel\nnão vira briga.",
+   "paragrafos": [
+    "Conteúdo informativo.\nCada caso exige análise individual.",
+    "Dr. Fernando Torbay Gorayeb\nOAB/MG 144.479"
+   ],
+   "salvar": "*Salve este post* e mande para quem divide estrada com o vizinho."
+  }
+ ],
+ "legenda_instagram": "O VIZINHO PODE FECHAR A ESTRADA DA FAZENDA? DEPENDE DE QUEM PRECISA DELA PARA CHEGAR.\n\nSe o imóvel não tem acesso à via pública, o dono pode exigir que o vizinho dê passagem. É a passagem forçada, prevista no Código Civil. O vizinho tem direito a ser indenizado e, se não houver acordo, o juiz define por onde passa o caminho.\n\nA servidão de passagem é outra coisa. Ela nasce de contrato, testamento ou uso, vale mesmo quando o imóvel tem outra saída e fica registrada na matrícula.\n\nE o caminho usado há anos também tem proteção. Estrada visível e permanente, com trilha batida, mata-burro ou ponte, é servidão aparente: quem usa pode defender a posse na Justiça e, com o tempo previsto em lei, registrar a servidão por usucapião.\n\nAntes de qualquer briga, vale conferir se a passagem está na matrícula ou em contrato, registrar o caminho com fotos, datas e testemunhas, e tentar o acordo por escrito, com o traçado da estrada.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para quem divide estrada com o vizinho.\n\n#direitodoagronegocio #imovelrural #produtorrural #vizinhanca #servidao",
+ "notas": [
+  "Passagem forçada, com indenização cabal e rumo fixado judicialmente se necessário: Código Civil, art. 1.285.",
+  "Servidão constituída por declaração expressa ou testamento e registro: CC, art. 1.378.",
+  "Usucapião de servidão aparente: CC, art. 1.379 (10 anos com justo título; 20 sem título).",
+  "Servidão de trânsito tornada permanente pela natureza das obras é aparente e tem proteção possessória: STF, Súmula 415."
+ ]
+}
