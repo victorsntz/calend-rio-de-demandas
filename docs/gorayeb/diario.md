@@ -1684,3 +1684,5 @@ A produção montou a semana do Natal e o cronograma de janeiro direto, sem pass
 - Janeiro: 13 posts de 04 a 29/01, segunda, quarta e sexta. Quatro são vídeo em motion, com roteiro e sem vídeo ainda (04, 13, 18 e 27/01). O resto tem arte.
 - Os cinco temas previdenciários que esperavam janeiro foram todos agendados; o banco ficou vazio.
 Tudo que é novo está como "aprovar com a Dra. Elisa".
+
+17/12 · A produção confirmou o cronograma. Única mudança: o post do INSS foi pra 17/12, a pedido do Victor.
