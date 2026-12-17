@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12",
+  "atualizado_em": "2026-12-17",
   "origem": "Calendario_Editorial_Instagram_Agro.xlsx, remanejado em 16/10/2026",
   "cadencia": "De 26/10 a 18/12: segunda, quarta e sexta. Quarta é do previdenciário, uma vez por semana. Segunda e sexta são do agronegócio e do empresarial. Quem aprova as peças é a Dra. Elisa.",
   "deslocamento": "O pilar trabalhista (itens 25 em diante) correu 28 dias para frente: a NR-31 abre em 24/11 em vez de 27/10. O que ocupou o lugar foi o estoque de vídeo gravado mais o bloco ambiental que o acompanha.",
@@ -321,9 +321,9 @@
       "slot": "quarta",
       "pilar": "Previdenciário",
       "tipo": "Relevante",
-      "tema": "Salário-maternidade para trabalhadora rural",
-      "origem": "cronograma previdenciário da Dra. Elisa",
-      "status": "arte pronta · com a legenda",
+      "tema": "INSS: os benefícios que mudam em 2027 (no lugar do salário-maternidade)",
+      "origem": "pedido da Dra. Elisa em 17/12",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
       "formato": "carrossel"
     },
     {
@@ -343,7 +343,17 @@
       "tipo": "Relevante",
       "tema": "Passo a passo para constituir uma holding rural com segurança jurídica",
       "origem": "item 43",
-      "status": "roteiro aprovado · produzir a arte",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
+      "formato": "estático"
+    },
+    {
+      "data": "2026-12-23",
+      "slot": "quarta",
+      "pilar": "Previdenciário",
+      "tipo": "Relevante",
+      "tema": "Aposentadoria por idade no campo e na cidade",
+      "origem": "semana do Natal, feita em 17/12",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
       "formato": "estático"
     },
     {
@@ -353,7 +363,7 @@
       "tipo": "Relevante",
       "tema": "Mensagem de Natal",
       "origem": "pauta nova — semana morta, uma peça só",
-      "status": "a produzir",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
       "formato": "estático"
     },
     {
@@ -363,7 +373,7 @@
       "tipo": "Relevante",
       "tema": "O que muda para o produtor rural em 2027",
       "origem": "pauta nova — virada de ano, puxa a escala 6x1 e a reforma tributária",
-      "status": "a produzir",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
       "formato": "carrossel"
     },
     {
@@ -371,9 +381,99 @@
       "slot": "institucional",
       "pilar": "Institucional",
       "tipo": "Relevante",
-      "tema": "Mensagem de virada de ano",
+      "tema": "Feliz 2027",
       "origem": "pauta nova",
-      "status": "a produzir",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
+      "formato": "estático"
+    },
+    {
+      "data": "2027-01-04",
+      "slot": "segunda",
+      "pilar": "Agronegócio · Crédito rural",
+      "tipo": "Relevante",
+      "tema": "Prorrogação de dívida rural: como pedir do jeito certo",
+      "origem": "cronograma de janeiro, feito pela produção em 17/12",
+      "status": "roteiro pronto · produzir o vídeo",
+      "formato": "vídeo"
+    },
+    {
+      "data": "2027-01-06",
+      "slot": "quarta",
+      "pilar": "Previdenciário",
+      "tipo": "Relevante",
+      "tema": "BPC para crianças com autismo",
+      "origem": "cronograma de janeiro, feito pela produção em 17/12",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
+      "formato": "carrossel"
+    },
+    {
+      "data": "2027-01-08",
+      "slot": "sexta",
+      "pilar": "Agronegócio · Contratos",
+      "tipo": "Relevante",
+      "tema": "Arrendamento x parceria rural",
+      "origem": "cronograma de janeiro, feito pela produção em 17/12",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
+      "formato": "carrossel"
+    },
+    {
+      "data": "2027-01-11",
+      "slot": "segunda",
+      "pilar": "Agronegócio · Ambiental",
+      "tipo": "Relevante",
+      "tema": "Sem CAR, sem crédito",
+      "origem": "cronograma de janeiro, feito pela produção em 17/12",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
+      "formato": "estático"
+    },
+    {
+      "data": "2027-01-13",
+      "slot": "quarta",
+      "pilar": "Previdenciário",
+      "tipo": "Relevante",
+      "tema": "Dúvidas frequentes sobre aposentadoria rural",
+      "origem": "cronograma de janeiro, feito pela produção em 17/12",
+      "status": "roteiro pronto · produzir o vídeo",
+      "formato": "vídeo"
+    },
+    {
+      "data": "2027-01-15",
+      "slot": "sexta",
+      "pilar": "Agronegócio · Crédito rural",
+      "tipo": "Relevante",
+      "tema": "Penhora da pequena propriedade rural",
+      "origem": "cronograma de janeiro, feito pela produção em 17/12",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
+      "formato": "carrossel"
+    },
+    {
+      "data": "2027-01-18",
+      "slot": "segunda",
+      "pilar": "Empresarial · Sucessão e holding rural",
+      "tipo": "Relevante",
+      "tema": "Holding rural: o que é e para que serve",
+      "origem": "cronograma de janeiro, feito pela produção em 17/12",
+      "status": "roteiro pronto · produzir o vídeo",
+      "formato": "vídeo"
+    },
+    {
+      "data": "2027-01-20",
+      "slot": "quarta",
+      "pilar": "Previdenciário",
+      "tipo": "Relevante",
+      "tema": "Aposentadoria especial",
+      "origem": "cronograma de janeiro, feito pela produção em 17/12",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
+      "formato": "carrossel"
+    },
+    {
+      "data": "2027-01-22",
+      "slot": "sexta",
+      "pilar": "Agronegócio · Crédito rural",
+      "tipo": "Relevante",
+      "tema": "CPR: a safra vendida antes de colher",
+      "origem": "cronograma de janeiro, feito pela produção em 17/12",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
       "formato": "estático"
     },
     {
@@ -383,8 +483,38 @@
       "tipo": "Extra",
       "tema": "Dia do Aposentado",
       "origem": "data comemorativa, pedido do Victor em 09/11, fora da cadência",
-      "status": "a produzir · aprovar com a Dra. Elisa",
-      "formato": "estático"
+      "status": "story pronto no Drive · aprovar com a Dra. Elisa",
+      "formato": "story"
+    },
+    {
+      "data": "2027-01-25",
+      "slot": "segunda",
+      "pilar": "Agronegócio · Fundiário",
+      "tipo": "Relevante",
+      "tema": "Usucapião rural",
+      "origem": "cronograma de janeiro, feito pela produção em 17/12",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
+      "formato": "carrossel"
+    },
+    {
+      "data": "2027-01-27",
+      "slot": "quarta",
+      "pilar": "Previdenciário",
+      "tipo": "Relevante",
+      "tema": "Planejamento previdenciário",
+      "origem": "cronograma de janeiro, feito pela produção em 17/12",
+      "status": "roteiro pronto · produzir o vídeo",
+      "formato": "vídeo"
+    },
+    {
+      "data": "2027-01-29",
+      "slot": "sexta",
+      "pilar": "Agronegócio · Fundiário",
+      "tipo": "Relevante",
+      "tema": "Passagem forçada",
+      "origem": "cronograma de janeiro, feito pela produção em 17/12",
+      "status": "arte pronta · aprovar com a Dra. Elisa",
+      "formato": "carrossel"
     }
   ],
   "banco_de_pauta": {
@@ -443,11 +573,6 @@
           "tema": "Bastidores: como ajudamos o produtor a sair da irregularidade fundiária"
         },
         {
-          "pilar": "Crédito Rural",
-          "formato": "vídeo",
-          "tema": "Alongamento de dívida rural: como pedir do jeito certo"
-        },
-        {
           "pilar": "Regularização Ambiental",
           "formato": "estático",
           "tema": "Caso real: produtor perde acesso a financiamento por CAR desatualizado"
@@ -490,39 +615,8 @@
       ]
     },
     "previdenciario_janeiro_2027": {
-      "motivo": "Temas do cronograma previdenciário que seguem em janeiro, um por semana, às quartas. Os dois vídeos viram narração, sem gravação.",
-      "pecas": [
-        {
-          "pilar": "Previdenciário",
-          "formato": "carrossel",
-          "tema": "BPC para crianças com TEA: como funciona",
-          "status": "roteiro pronto"
-        },
-        {
-          "pilar": "Previdenciário",
-          "formato": "carrossel",
-          "tema": "Aposentadoria especial: quem trabalha com insalubridade",
-          "status": "roteiro pronto"
-        },
-        {
-          "pilar": "Previdenciário",
-          "formato": "vídeo",
-          "tema": "O que é planejamento previdenciário",
-          "status": "roteiro pronto"
-        },
-        {
-          "pilar": "Previdenciário",
-          "formato": "vídeo",
-          "tema": "Dúvidas frequentes sobre aposentadoria rural",
-          "status": "roteiro pronto"
-        },
-        {
-          "pilar": "Previdenciário",
-          "formato": "carrossel",
-          "tema": "Aposentadoria por idade urbana x rural",
-          "status": "roteiro pronto"
-        }
-      ]
+      "motivo": "Temas do cronograma previdenciário que seguem em janeiro, um por semana, às quartas. Os dois vídeos viram narração, sem gravação. Todos agendados em 17/12: TEA 06/01, dúvidas 13/01, especial 20/01, planejamento 27/01, urbana x rural 23/12.",
+      "pecas": []
     },
     "lancamento_suspenso": {
       "motivo": "E-mail da Dra. Elisa de 23/10: os demais itens do lançamento ficam suspensos até que seja o momento oportuno.",

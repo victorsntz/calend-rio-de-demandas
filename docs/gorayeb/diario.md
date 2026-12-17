@@ -1674,3 +1674,13 @@ Pedido do Victor. 28 datas, 18 pra usar, em PDF: `calendario/saida/Datas_Comemor
 - 17/12 no Drive: fazenda (telas 3 e 6 corrigidas pelo roteiro dela), INSS no lugar do salário-maternidade (16/12), estáticos de 21, 23 e 24/12. Pendente com o Victor: apagar a legenda.txt antiga do holding e a pasta 'fazenda... 2'. Próximo: cronograma de janeiro, com um vídeo em motion por semana.
 - 17/12 lote do recesso no Drive: 29/12 (o que muda em 2027) e 31/12 (Feliz 2027) em DEZEMBRO; em 2027/JANEIRO: 7 carrosséis/estáticos (BPC autismo, arrendamento, CAR, penhora, aposentadoria especial, CPR, usucapião, passagem forçada) e 4 roteiros de vídeo com legenda (prorrogação de dívida, dúvidas aposentadoria rural, holding, planejamento previdenciário). Alongamento virou 'prorrogação' porque a Res. CMN 5.314/2026 tirou o 'é devida'. Portal não mostra 2027 ainda (sinceMonth 7, pasta de 2026).
 - 17/12 (tarde): ajustes da revisão aplicados em todo o lote de janeiro e reenviados ao Drive; capas variadas (tipográfica, clara, foto inteira, faixa) pra não repetir o mesmo molde; pasta do 17/12 INSS recriada pra entrar como arte nova no Pra aprovar do portal.
+
+**17/12/2026 · agenda alcança a produção**
+
+A produção montou a semana do Natal e o cronograma de janeiro direto, sem passar pela agenda. Trouxe tudo pro plano.json pelas notas dos JSONs e pelo diário:
+- 16/12 virou "INSS: os benefícios que mudam em 2027", no lugar do salário-maternidade, a pedido da Dra. Elisa.
+- Semana do Natal: 21/12 holding passo a passo, 23/12 aposentadoria por idade no campo e na cidade (novo), 24/12 Natal. Sem post em 26/12.
+- 29/12 o que muda em 2027 e 31/12 Feliz 2027, com arte.
+- Janeiro: 13 posts de 04 a 29/01, segunda, quarta e sexta. Quatro são vídeo em motion, com roteiro e sem vídeo ainda (04, 13, 18 e 27/01). O resto tem arte.
+- Os cinco temas previdenciários que esperavam janeiro foram todos agendados; o banco ficou vazio.
+Tudo que é novo está como "aprovar com a Dra. Elisa".
