@@ -1,0 +1,26 @@
+{
+ "id": "estaticos-janeiro-2027",
+ "nota": "Estáticos de janeiro de 2027 (cronograma de 17/12). Artes em modelos/estaticos-jan-2027.html.",
+ "pecas": [
+  {
+   "arq": "ftg-11-01-sem-car-sem-credito",
+   "arte": "car",
+   "legenda": "SEM CAR, SEM CRÉDITO RURAL.\n\nO Código Florestal proíbe as instituições financeiras de conceder crédito agrícola, em qualquer modalidade, a proprietários de imóveis rurais que não estejam inscritos no CAR, o Cadastro Ambiental Rural.\n\nA inscrição é obrigatória e não tem prazo para acabar. Mas precisa estar feita, com as informações da área, da reserva legal e das áreas de preservação em dia. CAR desatualizado é dor de cabeça na hora de financiar a safra.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e confira o CAR da sua propriedade.\n\n#car #cadastroambientalrural #creditorural #produtorrural #direitodoagronegocio",
+   "notas": [
+    "Crédito agrícola só para proprietários inscritos no CAR: Lei 12.651/2012, art. 78-A (redação da Lei 13.295/2016).",
+    "CAR obrigatório e por prazo indeterminado: Lei 12.651/2012, art. 29, §3º (redação da Lei 13.887/2019)."
+   ]
+  },
+  {
+   "arq": "ftg-22-01-cpr-safra-vendida-antes",
+   "arte": "cpr",
+   "legenda": "CPR: A SAFRA VENDIDA ANTES DA COLHEITA.\n\nA Cédula de Produto Rural é a promessa de entregar a produção no futuro, em troca de dinheiro ou insumos agora. Ela pode ser paga com o próprio produto ou, na CPR financeira, em dinheiro.\n\nDesde 2024, toda CPR precisa ser registrada em entidade autorizada pelo Banco Central, em até 30 dias úteis da emissão. E ela pode ter garantias, inclusive a alienação fiduciária de bens.\n\nSe não houver pagamento, o credor pode ir à Justiça cobrar a entrega do produto, na CPR física, ou o valor, na CPR financeira. Por isso vale ler com calma antes de assinar.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para quem vende a safra antes de colher.\n\n#cpr #cedulaprodutorural #creditorural #produtorrural #direitodoagronegocio",
+   "notas": [
+    "CPR como promessa de entrega de produtos rurais, com liquidação financeira permitida: Lei 8.929/1994, art. 1º e §1º; CPR financeira: art. 4º-A.",
+    "Registro obrigatório em registradora ou depositária autorizada pelo Banco Central, em até 30 dias úteis (prazo da Lei 14.421/2022; antes eram 10): Lei 8.929/1994, art. 12; fim das dispensas por valor desde 01/01/2024: Resolução CMN 4.870/2020, alterada pela 4.927/2021.",
+    "Garantias, inclusive alienação fiduciária: Lei 8.929/1994, art. 5º (Lei 13.986/2020).",
+    "Execução para entrega de coisa incerta (CPR física) e por quantia certa (CPR financeira): Lei 8.929/1994, arts. 15 e 4º-A, §2º."
+   ]
+  }
+ ]
+}

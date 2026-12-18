@@ -1,0 +1,20 @@
+{
+  "id": "estatuto-da-terra",
+  "idv": 2,
+  "titulo": "62 anos do Estatuto da Terra (30/11/2026)",
+  "nota": "Ideia do Victor em 30/11/2026, fora do calendário, para sair no mesmo dia. Estático no modelo C2 (foto escurecendo), em HTML (modelos/estatuto-da-terra.html). Texto meu, sem roteiro aprovado: precisa do ok da Dra. Elisa. Revisão de 30/11: aprovado; nota do arrendamento com a redação da Lei 11.443/2007.",
+  "legenda_instagram": "30 de novembro de 1964. Há 62 anos, a Lei 4.504 criava o Estatuto da Terra.\n\nÉ a lei que define o que é imóvel rural, cria o módulo rural e traz as regras do arrendamento e da parceria. Seis décadas depois, segue sendo a base do direito agrário no Brasil, e do nosso trabalho no dia a dia de quem produz.\n\n#estatutodaterra #direitodoagronegocio #produtorrural #arrendamentorural #agronegocio",
+  "notas": [
+    "Estatuto da Terra: Lei 4.504, de 30/11/1964, publicada no DOU em 30/11/1964 (retificada em 17/12/1964). https://www.planalto.gov.br/ccivil_03/leis/l4504.htm",
+    "Objeto da lei, direitos e obrigações sobre os imóveis rurais: Lei 4.504/1964, art. 1º.",
+    "Definição de imóvel rural e criação do módulo rural: Lei 4.504/1964, art. 4º, I e III.",
+    "Regras do arrendamento e da parceria rural: Lei 4.504/1964, arts. 92 a 96, com os arts. 95 e 96 na redação da Lei 11.443, de 05/01/2007, publicada no DOU em 08/01/2007; regulamento no Decreto 59.566, de 14/11/1966.",
+    "62 anos: de 30/11/1964 a 30/11/2026."
+  ],
+  "slides": [
+    {
+      "tipo": "estatico",
+      "frase": "arte em HTML (modelos/estatuto-da-terra.html)"
+    }
+  ]
+}

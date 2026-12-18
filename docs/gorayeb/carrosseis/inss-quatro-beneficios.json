@@ -1,0 +1,100 @@
+{
+ "id": "inss-quatro-beneficios",
+ "idv": 2,
+ "titulo": "Quatro benefícios do INSS e o que vale no campo",
+ "nota": "Substitui o salário-maternidade rural de 16/12, a pedido da Dra. Elisa em 17/12, a partir da matéria do Previdenciarista sobre 'quatro novos benefícios'. A matéria não abriu (bloqueio do site); a base é a notícia do INSS de 15/12/2026 e as leis. Correção de rumo: dos quatro, só o salário-paternidade é novo de fato (vale a partir de 01/01/2027). Capa em HTML (modelos/inss-quatro-beneficios.html, #inss1). Foto em 4 de 7 telas.",
+ "slides": [
+  {
+   "tipo": "capa-tipo",
+   "titulo": "capa em HTML (#inss1)"
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/caixa-documentos-antigos.jpg",
+   "veu": "verde",
+   "foco": "center 50%",
+   "tese": "Nem todos\nsão novos.",
+   "texto": "No balanço de 15/12, o INSS destacou quatro benefícios.\nDois existem desde 2023 e 2025.\nUm começou em outubro.\nE um passa a valer em 1º de janeiro."
+  },
+  {
+   "tipo": "figura",
+   "figura": "linha",
+   "fundo": "creme",
+   "titulo": "Quando cada um\ncomeçou",
+   "itens": [
+    {
+     "numero": "2023",
+     "rotulo": "Pensão especial aos órfãos do feminicídio,\nde um salário mínimo"
+    },
+    {
+     "numero": "2025",
+     "rotulo": "Indenização e pensão às vítimas\nda síndrome congênita do Zika"
+    },
+    {
+     "numero": "out/26",
+     "rotulo": "Afastamento protetivo,\npela Lei Maria da Penha"
+    },
+    {
+     "numero": "jan/27",
+     "rotulo": "Salário-paternidade,\npago pelo INSS"
+    }
+   ],
+   "fonte": "Leis 14.717/2023, 15.156/2025 e 15.371/2026; Portaria Conjunta MPS/INSS 48/2026"
+  },
+  {
+   "tipo": "corpo-foto",
+   "foto": "../img/mao-bebe-mao-mae.jpg",
+   "foco": "center 50%",
+   "titulo": "Em janeiro, o pai\ntem salário-paternidade.",
+   "paragrafos": [
+    "São 10 dias em 2027 e 15 em 2028.\nEm 2029, 20 dias, se a meta fiscal for cumprida.",
+    "Com filho com deficiência,\no prazo aumenta em um terço.\nO pedido usa a certidão de nascimento,\no termo de adoção ou o de guarda."
+   ]
+  },
+  {
+   "tipo": "itens",
+   "foto": "../img/datas/solo-maos.jpg",
+   "foco": "center 50%",
+   "etiqueta": "Segurado especial",
+   "titulo": "E o pai\ndo campo?",
+   "itens": [
+    {
+     "icone": "dinheiro",
+     "texto": "Valor de um salário mínimo,\nproporcional aos dias de licença"
+    },
+    {
+     "icone": "documento",
+     "texto": "Pago direto pelo INSS"
+    },
+    {
+     "icone": "relogio",
+     "texto": "O INSS ainda vai regulamentar\ncomo comprovar a atividade rural"
+    }
+   ]
+  },
+  {
+   "tipo": "tese",
+   "fundo": "bordo",
+   "tese": "A trabalhadora rural\ntambém tem direito.",
+   "texto": "Pela Lei Maria da Penha, a segurada\nafastada do trabalho por decisão\njudicial recebe o afastamento protetivo.\nVale para a segurada especial.\nSão até seis meses,\nsem carência e sem perícia.\nO pedido é pelo Meu INSS ou pelo 135."
+  },
+  {
+   "tipo": "fecho",
+   "textura": "listras",
+   "sintese": "Benefício existe.\nO pedido certo\nfaz ele chegar.",
+   "paragrafos": [
+    "Conteúdo informativo.\nCada caso exige análise individual."
+   ],
+   "salvar": "*Salve este post* e mande para quem vai ser pai ou mãe em 2027."
+  }
+ ],
+ "legenda_instagram": "QUATRO BENEFÍCIOS DO INSS E O QUE VALE PARA QUEM É DO CAMPO.\n\nNo balanço de 15 de dezembro, o INSS destacou quatro benefícios. Nem todos são novos: a pensão especial aos órfãos do feminicídio existe desde 2023, e a reparação às vítimas da síndrome congênita do Zika, desde 2025. O afastamento protetivo começou em outubro. E o salário-paternidade passa a valer em 1º de janeiro de 2027.\n\nO salário-paternidade é pago pelo INSS ao pai segurado: 10 dias em 2027, 15 em 2028 e 20 em 2029, se a meta fiscal for cumprida. Com filho com deficiência, o prazo aumenta em um terço. Para o segurado especial, o valor é de um salário mínimo, proporcional aos dias de licença. Como ele vai comprovar a atividade rural ainda depende de regulamentação do INSS.\n\nO afastamento protetivo paga a segurada afastada do trabalho por decisão judicial, pela Lei Maria da Penha, inclusive a segurada especial. São até seis meses, sem carência e sem perícia, e o pedido é feito pelo Meu INSS ou pelo 135.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para quem vai ser pai ou mãe em 2027.\n\n#inss #previdencia #salariopaternidade #seguradoespecial #produtorrural",
+ "notas": [
+  "Balanço do INSS na reunião do CNPS, 15/12/2026: 'incorporação de quatro novos benefícios' (afastamento protetivo, licença-paternidade, pensão a órfãos do feminicídio e reparação às vítimas do Zika). https://www.gov.br/inss/pt-br/assuntos/previdencia-social-amplia-concessao-de-beneficios-em-48-e-reduz-tempo-medio-de-espera-para-21-dias",
+  "Salário-paternidade: Lei 15.371/2026 (DOU 01/04/2026), em vigor em 01/01/2027 (art. 14); 10, 15 e 20 dias (art. 11, com o §1º da meta fiscal); mais um terço com filho com deficiência (art. 12); mesmas regras do salário-maternidade (art. 73-A, §1º, na Lei 8.213); um salário mínimo proporcional para o segurado especial que não contribui facultativamente (art. 73-E). Regulamentação do INSS ainda não publicada em 17/12/2026.",
+  "Afastamento protetivo: Portaria Conjunta MPS/INSS nº 48, de 08/10/2026 (DOU 09/10/2026); notícia do INSS de 09/10/2026: segurada de qualquer categoria, até seis meses, sem carência e sem perícia, pedido pelo Meu INSS ou 135.",
+  "Pensão especial aos órfãos do feminicídio: Lei 14.717/2023, um salário mínimo, renda per capita até 1/4 do salário mínimo.",
+  "Síndrome congênita do Zika: Lei 15.156/2025, indenização de R$ 50 mil e pensão especial vitalícia.",
+  "A matéria do Previdenciarista não abriu na checagem (bloqueio do site). Pai e mãe receberem ao mesmo tempo, como diz a imprensa, não foi confirmado no texto da lei e ficou de fora."
+ ]
+}

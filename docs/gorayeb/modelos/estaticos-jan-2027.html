@@ -1,0 +1,98 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Arvo;src:url(../fontes/arvo/Arvo-Regular.ttf);font-weight:400}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueLight.otf);font-weight:300}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueRoman.otf);font-weight:400}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueMedium.otf);font-weight:500}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueBold.otf);font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0} body{background:#777;font-family:HN}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;margin:20px;background:#12160f;color:#ebe3c8}
+.s::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;mix-blend-mode:overlay;z-index:9;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.claro{background:#e9e1c6;color:#1b2316}.claro::after{mix-blend-mode:multiply;opacity:.14}
+.arroba{position:absolute;top:70px;left:86px;font:400 26px Arvo;z-index:3}
+.selo{position:absolute;top:62px;right:86px;z-index:3;font:700 19px HN;letter-spacing:.14em;text-transform:uppercase;padding:11px 18px;border-radius:8px;background:#b8943d;color:#1b2316}
+.bloco{position:absolute;left:86px;right:86px;z-index:3}
+.pe{position:absolute;left:86px;right:86px;bottom:70px;display:flex;justify-content:space-between;align-items:flex-end;z-index:3}
+.pe img{height:56px} .pe span{font:400 19px/1.35 HN;opacity:.62;text-align:right;max-width:560px}
+.apoio{font:300 30px/1.45 HN;margin-top:28px;opacity:.94}
+
+
+/* 31/12 · Feliz 2027 */
+#ano svg.fig{position:absolute;left:0;top:120px;width:1080px;height:820px;z-index:2}
+#ano .bloco{top:930px}
+#ano h1{font:700 112px/1 HN;letter-spacing:-.045em}
+#ano h1 span{color:#b8943d}
+
+/* 11/01 · CAR */
+#car svg.fig{position:absolute;left:0;top:150px;width:1080px;height:600px;z-index:2}
+#car h1{font:700 92px/1 HN;letter-spacing:-.045em}
+#car h1 span{color:#63260f}
+#car .apoio{font-size:31px}
+/* 22/01 · CPR */
+#cpr svg.fig{position:absolute;left:0;top:150px;width:1080px;height:560px;z-index:2}
+#cpr h1{font:300 74px/1.04 HN;letter-spacing:-.035em}
+#cpr h1 b{display:block;font-weight:700;color:#b8943d}
+#cpr ul{list-style:none;margin-top:30px}
+#cpr li{display:flex;gap:18px;align-items:flex-start;font:300 29px/1.36 HN;padding:12px 0;border-top:1.5px solid rgba(235,227,200,.16)}
+#cpr li b{font-weight:700}
+#cpr li i{flex:none;width:14px;height:14px;margin-top:12px;background:#b8943d}
+</style></head><body>
+<div class="s" id="ano"><div class="arroba">@ftgadvogados_</div>
+ <svg class="fig" viewBox="0 0 1080 820">
+  <!-- campo ao fundo -->
+  <path d="M0 640 C260 600 520 620 760 590 C900 575 1000 585 1080 580 V820 H0Z" fill="#24361f"/>
+  <path d="M0 720 C300 690 700 710 1080 680 V820 H0Z" fill="#1b2a17"/>
+  <g stroke="#b8943d" stroke-width="2" opacity=".35"><path d="M540 600 L-800 820"/><path d="M540 600 L-670 820"/><path d="M540 600 L-540 820"/><path d="M540 600 L-410 820"/><path d="M540 600 L-280 820"/><path d="M540 600 L-150 820"/><path d="M540 600 L-20 820"/><path d="M540 600 L110 820"/><path d="M540 600 L240 820"/><path d="M540 600 L370 820"/><path d="M540 600 L500 820"/><path d="M540 600 L630 820"/><path d="M540 600 L760 820"/><path d="M540 600 L890 820"/><path d="M540 600 L1020 820"/><path d="M540 600 L1150 820"/><path d="M540 600 L1280 820"/><path d="M540 600 L1410 820"/><path d="M540 600 L1540 820"/><path d="M540 600 L1670 820"/><path d="M540 600 L1800 820"/></g>
+  <!-- folha que cai: 31 de dezembro -->
+  <g transform="translate(150 250) rotate(-16)"><rect width="300" height="340" rx="10" fill="#d8ccab"/><rect width="300" height="76" rx="10" fill="#63260f"/><rect y="56" width="300" height="20" fill="#63260f"/>
+   <text x="150" y="52" text-anchor="middle" font-family="HN" font-weight="700" font-size="34" fill="#ebe3c8" letter-spacing="4">DEZEMBRO</text>
+   <text x="150" y="270" text-anchor="middle" font-family="HN" font-weight="700" font-size="190" fill="#1b2316" opacity=".5">31</text></g>
+  <!-- o calendário de pé: 1º de janeiro -->
+  <g transform="translate(420 90)"><rect x="-10" y="-10" width="460" height="540" rx="14" fill="#000" opacity=".25"/>
+   <rect width="440" height="520" rx="14" fill="#ebe3c8"/><rect width="440" height="110" rx="14" fill="#b8943d"/><rect y="90" width="440" height="20" fill="#b8943d"/>
+   <circle cx="110" cy="0" r="16" fill="#12160f"/><circle cx="330" cy="0" r="16" fill="#12160f"/>
+   <rect x="102" y="-40" width="16" height="50" rx="8" fill="#9aa1a5"/><rect x="322" y="-40" width="16" height="50" rx="8" fill="#9aa1a5"/>
+   <text x="220" y="76" text-anchor="middle" font-family="HN" font-weight="700" font-size="46" fill="#12160f" letter-spacing="6">JANEIRO</text>
+   <text x="220" y="400" text-anchor="middle" font-family="HN" font-weight="700" font-size="300" fill="#12160f" letter-spacing="-12">1</text>
+   <text x="220" y="480" text-anchor="middle" font-family="HN" font-weight="400" font-size="40" fill="#12160f" opacity=".6">2027</text></g>
+  <!-- broto nascendo -->
+  <g transform="translate(900 640)"><path d="M0 0 V-120" stroke="#4f8a3a" stroke-width="10" stroke-linecap="round"/>
+   <path d="M0 -70 C-70 -110 -100 -60 -10 -40Z" fill="#5fa046"/><path d="M0 -100 C80 -160 110 -90 10 -76Z" fill="#6fb552"/></g>
+  <circle cx="980" cy="120" r="46" fill="#b8943d" opacity=".9"/>
+ </svg>
+ <div class="bloco"><h1>Feliz <span>2027</span></h1><p class="apoio">Que o ano novo traga boa safra,<br>saúde e a família reunida.<br>Obrigado pela confiança em 2026.</p></div>
+ <div class="pe"><img src="../assets/logo-horizontal-claro.png"></div>
+</div>
+
+<div class="s claro" id="car"><div class="arroba">@ftgadvogados_</div><span class="selo">Agronegócio</span>
+ <svg class="fig" viewBox="0 0 1080 600">
+  <g transform="translate(170 40)">
+   <path d="M20 60 L300 10 L520 90 L560 330 L360 460 L80 420 L0 250Z" fill="#cfc29a" stroke="#1b2316" stroke-width="4" stroke-dasharray="14 10"/>
+   <path d="M80 300 C160 260 220 330 300 290 C380 250 430 300 520 260" fill="none" stroke="#2d6a8a" stroke-width="12" stroke-linecap="round"/>
+   <circle cx="90" cy="330" r="26" fill="#3b6a36"/><circle cx="130" cy="350" r="22" fill="#3b6a36"/><circle cx="180" cy="320" r="24" fill="#3b6a36"/><circle cx="240" cy="340" r="22" fill="#3b6a36"/><circle cx="300" cy="320" r="26" fill="#3b6a36"/><circle cx="360" cy="300" r="22" fill="#3b6a36"/><circle cx="420" cy="320" r="24" fill="#3b6a36"/><circle cx="480" cy="290" r="22" fill="#3b6a36"/><circle cx="60" cy="180" r="30" fill="#3b6a36"/><circle cx="110" cy="150" r="26" fill="#3b6a36"/><circle cx="150" cy="190" r="24" fill="#3b6a36"/>
+   <text x="70" y="120" font-family="HN" font-weight="700" font-size="22" fill="#1b2316" letter-spacing="2">RESERVA LEGAL</text>
+   <text x="70" y="250" font-family="HN" font-weight="700" font-size="22" fill="#1b2316" letter-spacing="2">APP, ÁREA DE PRESERVAÇÃO</text>
+  </g>
+  <g transform="translate(860 360) rotate(-10)"><circle r="120" fill="none" stroke="#63260f" stroke-width="10"/><circle r="96" fill="none" stroke="#63260f" stroke-width="3"/>
+   <text y="-10" text-anchor="middle" font-family="HN" font-weight="700" font-size="44" fill="#63260f" letter-spacing="4">CAR</text>
+   <text y="34" text-anchor="middle" font-family="HN" font-weight="700" font-size="24" fill="#63260f" letter-spacing="3">INSCRITO</text></g>
+ </svg>
+ <div class="bloco" style="top:790px"><h1>Sem CAR,<br><span>sem crédito rural.</span></h1>
+  <p class="apoio">A lei proíbe os bancos de liberar crédito agrícola<br>para quem não está inscrito no Cadastro Ambiental Rural.<br>A inscrição não tem prazo para acabar.<br>Mas precisa estar feita, e em dia.</p></div>
+ <div class="pe"><img src="../assets/logo-horizontal-escuro.png"><span>Lei 12.651/2012 (Código Florestal),<br>art. 78-A e art. 29, §3º</span></div>
+</div>
+<div class="s" id="cpr"><div class="arroba">@ftgadvogados_</div><span class="selo">Agronegócio</span>
+ <svg class="fig" viewBox="0 0 1080 560">
+  <g transform="translate(150 60) rotate(-4)"><rect width="460" height="420" fill="#ebe3c8"/><rect width="460" height="70" fill="#b8943d"/>
+   <text x="230" y="46" text-anchor="middle" font-family="HN" font-weight="700" font-size="26" fill="#12160f" letter-spacing="3">CÉDULA DE PRODUTO RURAL</text>
+   <rect x="40" y="110" width="360" height="14" fill="#12160f" opacity=".35"/><rect x="40" y="156" width="300" height="14" fill="#12160f" opacity=".35"/><rect x="40" y="202" width="340" height="14" fill="#12160f" opacity=".35"/><rect x="40" y="248" width="260" height="14" fill="#12160f" opacity=".35"/><rect x="40" y="294" width="320" height="14" fill="#12160f" opacity=".35"/>
+   <path d="M60 380 C120 340 170 400 230 360 S330 350 380 370" fill="none" stroke="#12160f" stroke-width="4"/></g>
+  <g transform="translate(700 200)"><g transform="translate(0 300)"><path d="M-75 0 L-85 -150 C-85 -170 -60 -175 -40 -170 L40 -170 C60 -175 85 -170 85 -150 L75 0Z" fill="#c9a04a"/><path d="M-40 -170 C-30 -195 30 -195 40 -170" fill="#c9a04a"/><path d="M-36 -178 H36" stroke="#8a6c22" stroke-width="8"/><path d="M-60 -110 H60 M-60 -70 H60" stroke="#8a6c22" stroke-width="3" opacity=".6"/></g><g transform="translate(170 300)"><path d="M-75 0 L-85 -150 C-85 -170 -60 -175 -40 -170 L40 -170 C60 -175 85 -170 85 -150 L75 0Z" fill="#c9a04a"/><path d="M-40 -170 C-30 -195 30 -195 40 -170" fill="#c9a04a"/><path d="M-36 -178 H36" stroke="#8a6c22" stroke-width="8"/><path d="M-60 -110 H60 M-60 -70 H60" stroke="#8a6c22" stroke-width="3" opacity=".6"/></g><g transform="translate(85 140)"><path d="M-75 0 L-85 -150 C-85 -170 -60 -175 -40 -170 L40 -170 C60 -175 85 -170 85 -150 L75 0Z" fill="#c9a04a"/><path d="M-40 -170 C-30 -195 30 -195 40 -170" fill="#c9a04a"/><path d="M-36 -178 H36" stroke="#8a6c22" stroke-width="8"/><path d="M-60 -110 H60 M-60 -70 H60" stroke="#8a6c22" stroke-width="3" opacity=".6"/></g></g>
+ </svg>
+ <div class="bloco" style="top:740px"><h1>CPR: a safra vendida<b>antes da colheita.</b></h1>
+  <ul><li><i></i><span>Pode ser paga <b>com produto ou em dinheiro.</b></span></li>
+   <li><i></i><span>Desde 2024, <b>toda CPR precisa ser registrada.</b></span></li>
+   <li><i></i><span>Sem pagamento, o credor pode cobrar<br><b>a entrega ou o valor</b> na Justiça.</span></li></ul></div>
+ <div class="pe"><img src="../assets/logo-horizontal-claro.png"><span>Lei 8.929/1994, arts. 1º, 4º-A, 12 e 15;<br>Resolução CMN 4.870/2020</span></div>
+</div>
+</body></html>

@@ -1,0 +1,36 @@
+{
+ "id": "semana-21-12",
+ "nota": "Semana de 21 a 27/12, feita em 17/12 a pedido do Victor para a Dra. Elisa aprovar antes do recesso. 21/12 passo a passo da holding (roteiro de agro_sucessao.py, que ficou fora da linha aprovada), 23/12 aposentadoria por idade no campo e na cidade (tema do cronograma previdenciário que ia para janeiro), 24/12 Natal. Sem post em 26/12. Artes em modelos/estaticos-semana-21-12.html.",
+ "pecas": [
+  {
+   "data": "21/12",
+   "arq": "ftg-21-12-holding-passo-a-passo",
+   "arte": "holding",
+   "legenda": "HOLDING RURAL NÃO NASCE NO CONTRATO SOCIAL. NASCE NO DIAGNÓSTICO.\n\nPrimeiro, o retrato. Levantar os bens, com matrícula, CAR, CCIR e ITR; as dívidas e as garantias dadas; o regime de casamento dos pais e dos filhos; e quem, de fato, toca a fazenda. Sem esse retrato não dá para saber se a holding serve para a família, nem qual formato serve.\n\nDepois, a forma e as regras. Escolhe-se o tipo de sociedade, como a limitada, e escreve-se o contrato social. O acordo de sócios completa: quem administra, como um sócio entra e sai, o que acontece com as quotas num divórcio ou num falecimento, e se elas podem ser vendidas para alguém de fora.\n\nEntão, os bens entram na empresa. A sociedade é registrada na Junta Comercial e cada imóvel é transferido na matrícula, no cartório de registro de imóveis. A Constituição afasta o ITBI nessa entrada, com limites: o STF decidiu que o valor que passar do capital social paga o imposto. No Imposto de Renda, o bem pode entrar pelo valor da declaração ou pelo de mercado, e a diferença a maior é tributada como ganho de capital.\n\nPor fim, a doação das quotas. Os pais doam as quotas aos filhos, em geral com reserva de usufruto e cláusulas como inalienabilidade e incomunicabilidade, e a doação paga ITCD. Antes de assinar, o contador confere o regime tributário, porque a renda da fazenda passa a ser tributada na empresa, com outras regras.\n\nCada etapa tem documento e custo próprios, e o que serve para uma família não serve de modelo para outra. Marque aqui quem está pensando em organizar o patrimônio.\n\nConteúdo informativo. Cada caso exige análise individual.\n\n#holdingfamiliar #sucessaorural #planejamentosucessorio #produtorrural #agronegocio",
+   "notas": [
+    "ITBI na integralização de capital: Constituição Federal, art. 156, §2º, I; STF, RE 796.376 (Tema 796): o excedente ao capital social paga ITBI.",
+    "Integralização pelo valor da declaração ou de mercado, com ganho de capital sobre a diferença: Lei 9.249/1995, art. 23.",
+    "Usufruto e cláusulas restritivas: Código Civil, arts. 1.390 e 1.911.",
+    "ITCD sobre a doação das quotas: Lei estadual 14.941/2003 (MG)."
+   ]
+  },
+  {
+   "data": "23/12",
+   "arq": "ftg-23-12-aposentadoria-idade-campo-cidade",
+   "arte": "idade",
+   "legenda": "NO CAMPO, A APOSENTADORIA POR IDADE CHEGA CINCO ANOS ANTES.\n\nO trabalhador rural se aposenta por idade aos 60 anos, se homem, e aos 55, se mulher, com 15 anos de atividade rural comprovada. Na cidade, depois da reforma da Previdência, são 65 anos para o homem e 62 para a mulher, com 15 anos de contribuição, ou 20 para o homem que começou a contribuir depois de 13 de novembro de 2019.\n\nPara quem trabalha em regime de economia familiar, o segurado especial, o que conta é a prova da atividade rural, mesmo sem ter pago o INSS todo mês. Notas de venda da produção, contrato de parceria ou arrendamento, ITR e documentos com a profissão de lavrador ajudam a montar essa prova.\n\nQuem trabalhou parte da vida no campo e parte na cidade pode ter outros caminhos, e cada história precisa ser analisada com os documentos na mão.\n\nConteúdo informativo. Cada caso exige análise individual. Marque quem está perto de se aposentar.\n\n#aposentadoriarural #previdencia #inss #seguradoespecial #produtorrural",
+   "notas": [
+    "Idade reduzida em cinco anos para trabalhadores rurais e quem exerce atividade em regime de economia familiar: Constituição Federal, art. 201, §7º, II (redação da EC 103/2019).",
+    "Aposentadoria por idade rural, 60 e 55 anos: Lei 8.213/1991, art. 48, §1º; segurado especial e prova da atividade: arts. 39 e 106.",
+    "Regras urbanas depois da reforma: EC 103/2019, art. 18 (quem já era filiado: 15 anos de contribuição, mulher com 62 anos desde 2023) e art. 19 (novos filiados: homem 65 anos e 20 de contribuição, mulher 62 e 15)."
+   ]
+  },
+  {
+   "data": "24/12",
+   "arq": "ftg-24-12-natal",
+   "arte": "natal",
+   "legenda": "Feliz Natal.\n\nQue a família em volta da mesa renove a esperança para a próxima safra. Obrigado pela confiança neste ano.\n\nEquipe FTG Advogados.",
+   "notas": []
+  }
+ ]
+}

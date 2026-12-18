@@ -1,0 +1,85 @@
+{
+ "id": "salario-maternidade-rural",
+ "idv": 2,
+ "titulo": "Salário-maternidade para trabalhadora rural",
+ "nota": "Post de 16/12. Roteiro aprovado pela Dra. Elisa (lancamento-previdenciario/conteudo.py, peça 11), com uma correção de fonte em 11/12: a tela 'Sem contribuição' dizia que o INSS pede 10 meses. Desde a IN PRES/INSS 188/2025 e a Portaria DIRBEN 1.301/2025, que cumprem a ADI 2.110 do STF, a carência de 10 meses deixou de ser exigida da segurada especial nos pedidos feitos a partir de 05/04/2024. Aborto não criminoso entrou com as duas semanas (exceção inteira). Capa C4 (tipográfica escura) em HTML (#mat1), selo de Área Previdenciária. Foto em 4 telas. Fecho F3 em HTML (modelos/salario-maternidade.html, #mat7). Revisão de 11/12 aplicada: 'desde julho de 2025, para pedidos desde abril de 2024' e o pedido de novo, valor sem o número de 2026, botão do fecho sem viúva, foto da tela 6 trocada.",
+ "slides": [
+  {
+   "tipo": "capa-tipo",
+   "titulo": "capa C4 em HTML (modelos/salario-maternidade.html, #mat1)"
+  },
+  {
+   "tipo": "corpo-foto",
+   "foto": "../img/gestante-campo.jpg",
+   "foco": "center 40%",
+   "titulo": "Nascimento, adoção\nou guarda.",
+   "paragrafos": [
+    "A guarda precisa ser para fins de adoção. No aborto não criminoso, o benefício também é pago, por duas semanas.",
+    "Vale para a trabalhadora rural que vive da roça com a família, a segurada especial."
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "fundo": "creme",
+   "escala": "gigante",
+   "centro": true,
+   "etiqueta": "Valor e duração",
+   "numero": "120",
+   "leitura": "dias, com um salário\nmínimo por mês",
+   "texto": "Pode começar até 28 dias antes do parto, com atestado médico.\nO valor segue o salário mínimo do ano.",
+   "fonte": "Lei 8.213/1991, arts. 39 e 71"
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/botinhas-bebe-campo.jpg",
+   "veu": "verde",
+   "foco": "center 45%",
+   "tese": "Não precisa ter\npago o INSS.",
+   "texto": "Precisa provar que trabalha na roça com a família na data do parto.\nDesde julho de 2025, depois de uma decisão do STF, o Supremo Tribunal Federal, o INSS não exige mais o mínimo de 10 meses de trabalho antes do parto.\nVale para pedidos desde abril de 2024."
+  },
+  {
+   "tipo": "itens",
+   "fundo": "bordo",
+   "numerada": true,
+   "etiqueta": "Como pedir",
+   "titulo": "Pelo Meu INSS",
+   "itens": [
+    {
+     "texto": "Entre no Meu INSS, pelo\naplicativo ou pelo site"
+    },
+    {
+     "texto": "Busque “salário-maternidade rural”"
+    },
+    {
+     "texto": "Faça ali mesmo a autodeclaração rural\ne anexe os documentos"
+    }
+   ],
+   "remate": "Também dá para pedir pelo telefone 135."
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/mae-bebe-costas-pasto.jpg",
+   "veu": "marrom",
+   "foco": "center 55%",
+   "tese": "Dá para pedir\naté cinco anos depois.",
+   "texto": "O prazo conta do nascimento, da adoção ou da guarda.\nQuem não pediu na época ainda pode estar no prazo."
+  },
+  {
+   "tipo": "capa-tipo",
+   "titulo": "fecho F3 em HTML (modelos/salario-maternidade.html, #mat7)"
+  }
+ ],
+ "legenda_instagram": "SALÁRIO-MATERNIDADE PARA QUEM TRABALHA NA ROÇA COM A FAMÍLIA.\n\nA trabalhadora rural que vive da roça com a família, a segurada especial, tem direito ao salário-maternidade no nascimento do filho, na adoção ou na guarda para fins de adoção. No aborto não criminoso, o benefício também é pago, por duas semanas.\n\nSão 120 dias, no valor de um salário mínimo por mês. O valor acompanha o salário mínimo do ano. O benefício pode começar até 28 dias antes do parto, com atestado médico. E desde setembro de 2025, se a mãe ou o bebê ficarem internados por mais de duas semanas por complicações do parto, o salário-maternidade é pago durante a internação e por mais 120 dias depois da alta.\n\nNão é preciso ter pago o INSS. O que ela precisa provar é que trabalha na roça com a família na data do parto. Desde julho de 2025, depois de uma decisão do Supremo Tribunal Federal, o INSS não exige mais o mínimo de 10 meses de trabalho antes do parto. Vale para pedidos feitos desde abril de 2024. Quem teve o pedido negado por isso depois de abril de 2024 pode pedir de novo.\n\nO pedido é feito pelo Meu INSS, pelo aplicativo ou pelo site, buscando \"salário-maternidade rural\". A autodeclaração rural pode ser feita ali mesmo. Também dá para pedir pelo telefone 135. O prazo é de até cinco anos depois do nascimento, da adoção ou da guarda.\n\nÉ um direito que muita mãe da roça deixa de pedir. Salve e mande para quem está esperando filho.\n\nFontes: Lei 8.213/1991, arts. 39, 71 e 103; STF, ADI 2.110; Instrução Normativa PRES/INSS 188/2025; Portaria DIRBEN/INSS 1.301/2025; Lei 15.222/2025.",
+ "notas": [
+  "Salário-maternidade da segurada especial no valor de um salário mínimo: Lei 8.213/1991 (DOU 25/07/1991), art. 39, parágrafo único. https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+  "120 dias, com início entre 28 dias antes do parto e a data do parto: Lei 8.213/1991, art. 71, caput.",
+  "Adoção ou guarda judicial para fins de adoção: Lei 8.213/1991, art. 71-A.",
+  "Aborto não criminoso, duas semanas: Decreto 3.048/1999, art. 93, §5º.",
+  "Internação da mãe ou do recém-nascido por mais de duas semanas por complicações do parto, benefício durante a internação e por mais 120 dias após a alta: Lei 8.213/1991, art. 71, §3º, incluído pela Lei 15.222, de 29/09/2025, publicada no DOU em 30/09/2025. https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15222.htm",
+  "Inconstitucionalidade da carência do salário-maternidade (art. 25, III, da Lei 8.213/1991, que alcança contribuinte individual, segurada especial e facultativa): STF, ADI 2.110, julgada em 21/03/2024, decisão publicada no DOU em 05/04/2024.",
+  "Salário-maternidade isento de carência para pedidos feitos a partir de 05/04/2024 e pendentes nessa data: IN PRES/INSS 188, de 08/07/2025, publicada no DOU em 10/07/2025 (republicada em 17/07/2025), que alterou a IN 128/2022, arts. 195, VI, e 200, §4º.",
+  "Deixou de ser exigida a carência equivalente a 10 contribuições da segurada especial; os 10 meses de atividade rural ficam para os pedidos concluídos até 09/07/2025: Portaria DIRBEN/INSS 1.301, de 13/08/2025, publicada no DOU em 15/08/2025, arts. 144-A e 464-A.",
+  "Comprovação da qualidade de segurada na data do fato: INSS, página do salário-maternidade (atualizada em 31/07/2025): 'Carência Isenta para todas as categorias, devendo, entretanto, ser comprovada a qualidade de segurado'. https://www.gov.br/inss/pt-br/direitos-e-deveres/salario-maternidade/salario-maternidade",
+  "Pedido pelo Meu INSS ou pelo 135 e prazo de até cinco anos: gov.br, Solicitar salário-maternidade rural; Lei 8.213/1991, art. 103, parágrafo único. Atenção: essa página do gov.br (modificada em 19/08/2026) ainda fala em 10 meses, desatualizada em relação à IN 188/2025. https://www.gov.br/pt-br/servicos/solicitar-salario-maternidade-rural"
+ ]
+}
