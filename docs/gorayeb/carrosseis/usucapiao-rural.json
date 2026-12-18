@@ -53,11 +53,9 @@
   },
   {
    "tipo": "tese",
-   "foto": "../img/datas/ipe.jpg",
-   "veu": "marrom",
-   "foco": "center 60%",
    "tese": "Terra pública\nnão entra.",
-   "texto": "Imóvel público não pode ser\nadquirido por usucapião.\nA terra devoluta, que é do Estado,\ntambém fica de fora."
+   "texto": "Imóvel público não pode ser\nadquirido por usucapião.\nA terra devoluta, que é do Estado,\ntambém fica de fora.",
+   "fundo": "verde"
   },
   {
    "tipo": "figura",
@@ -96,9 +94,11 @@
   },
   {
    "tipo": "tese",
-   "fundo": "marrom",
    "tese": "Dá para pedir\nno cartório.",
-   "texto": "Se ninguém se opõe, a usucapião\npode ser feita no cartório de registro\nde imóveis, com advogado, ata notarial\ne planta da área.\nSe houver oposição, o caminho é a Justiça."
+   "texto": "Se ninguém se opõe, a usucapião\npode ser feita no cartório de registro\nde imóveis, com advogado, ata notarial\ne planta da área.\nSe houver oposição, o caminho é a Justiça.",
+   "foto": "../img/caixa-documentos-antigos.jpg",
+   "veu": "marrom",
+   "foco": "center 50%"
   },
   {
    "tipo": "fecho",

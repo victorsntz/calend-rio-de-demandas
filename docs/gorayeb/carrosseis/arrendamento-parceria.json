@@ -8,7 +8,7 @@
    "tipo": "capa-foto",
    "selo": "Agronegócio",
    "foto": "../img/datas/agua.jpg",
-   "foco": "center 60%",
+   "foco": "10% 50%",
    "titulo": "Arrendamento\nou *parceria*?",
    "escala": "menor",
    "sub": "Quem paga aluguel e quem divide a colheita.\nA lei trata cada um de um jeito.",
