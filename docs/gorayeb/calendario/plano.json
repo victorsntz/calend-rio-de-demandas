@@ -317,7 +317,17 @@
       "formato": "carrossel"
     },
     {
-      "data": "2026-12-17",
+      "data": "2026-12-16",
+      "slot": "extra",
+      "pilar": "Agronegócio · Fundiário",
+      "tipo": "Extra",
+      "tema": "A exceção da lei: empresa estrangeira e terra rural",
+      "origem": "carrossel avulso do Dr. Fernando",
+      "status": "publicado · visto no feed em 16/12",
+      "formato": "carrossel"
+    },
+    {
+      "data": "2026-12-18",
       "slot": "extra",
       "pilar": "Previdenciário",
       "tipo": "Relevante",
@@ -489,10 +499,10 @@
     {
       "data": "2027-01-25",
       "slot": "segunda",
-      "pilar": "Agronegócio · Fundiário",
+      "pilar": "Empresarial · Societário",
       "tipo": "Relevante",
-      "tema": "Usucapião rural",
-      "origem": "cronograma de janeiro, feito pela produção em 17/12",
+      "tema": "Sócio quer sair: quanto ele leva?",
+      "origem": "ajuste da Dra. Elisa em 19/12, no lugar da usucapião",
       "status": "arte pronta · aprovar com a Dra. Elisa",
       "formato": "carrossel"
     },
