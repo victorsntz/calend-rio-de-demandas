@@ -1,0 +1,98 @@
+{
+ "id": "saida-de-socio",
+ "idv": 2,
+ "titulo": "Sócio quer sair: quanto ele leva",
+ "nota": "Post de 25/01/2027, no lugar da Usucapião (pedido da Dra. Elisa em 17/12: trocar o tema e falar também com empresários). Base: Código Civil arts. 1.028, 1.031 (caput, §§1º e 2º), 1.077 e 1.085; CPC arts. 599 a 609 (dissolução parcial) e 606 (balanço de determinação). Sem foto de escritório nova no acervo: 2 telas com foto.",
+ "slides": [
+  {
+   "tipo": "capa-tipo",
+   "selo": "Área Empresarial",
+   "textura": "listras",
+   "kicker": "Direito empresarial",
+   "titulo": "Sócio quer sair.\nQuanto ele *leva*?",
+   "sub": "Quem combina antes\nnão briga depois."
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/equipe/sala-reunioes.jpg",
+   "veu": "verde",
+   "foco": "center 50%",
+   "tese": "Sair da sociedade\nnão é briga.",
+   "texto": "Sócio entra e sócio sai.\nO problema é quando ninguém\ncombinou como a saída acontece,\nnem quanto ela custa."
+  },
+  {
+   "tipo": "itens",
+   "fundo": "creme",
+   "etiqueta": "Os caminhos",
+   "titulo": "Três jeitos de sair",
+   "itens": [
+    {
+     "icone": "envelope",
+     "texto": "Retirada: o próprio sócio\npede para sair"
+    },
+    {
+     "icone": "balanca",
+     "texto": "Exclusão: os demais afastam o sócio\npor falta grave, se o contrato prevê"
+    },
+    {
+     "icone": "pessoas",
+     "texto": "Falecimento: os herdeiros recebem\no valor das quotas, salvo regra diferente"
+    }
+   ]
+  },
+  {
+   "tipo": "tese",
+   "fundo": "bordo",
+   "tese": "O valor sai\nde um balanço.",
+   "texto": "Sem regra no contrato, as quotas\nsão pagas pelo valor do patrimônio\nda empresa na data da saída,\napurado em balanço especial.\nO pagamento é em 90 dias,\nsalvo acordo diferente."
+  },
+  {
+   "tipo": "itens",
+   "foto": "../img/maos-idosas-assinando.jpg",
+   "foco": "center 40%",
+   "etiqueta": "No contrato social",
+   "titulo": "O que vale escrever",
+   "itens": [
+    {
+     "icone": "grafico",
+     "texto": "Como calcular o valor das quotas"
+    },
+    {
+     "icone": "relogio",
+     "texto": "Prazo e forma de pagamento"
+    },
+    {
+     "icone": "pessoas",
+     "texto": "Quem tem preferência para comprar"
+    },
+    {
+     "icone": "documento",
+     "texto": "Se o herdeiro entra ou recebe em dinheiro"
+    }
+   ],
+   "remate": "Regra escrita antes vale mais que discussão depois."
+  },
+  {
+   "tipo": "tese",
+   "fundo": "verde",
+   "tese": "Sem acordo,\nquem decide é o juiz.",
+   "texto": "A apuração vai para a Justiça,\nna ação de dissolução parcial\nda sociedade, em geral com perícia\ncontábil. Enquanto isso, a empresa\nconvive com a disputa."
+  },
+  {
+   "tipo": "fecho",
+   "textura": "listras",
+   "sintese": "Sociedade bem feita\nprevê a saída\nno dia da entrada.",
+   "paragrafos": [
+    "Conteúdo informativo.\nCada caso exige análise individual.",
+    "Dr. Fernando Torbay Gorayeb\nOAB/MG 144.479"
+   ],
+   "salvar": "*Salve este post* e mande para o seu sócio."
+  }
+ ],
+ "legenda_instagram": "SÓCIO QUER SAIR. QUANTO ELE LEVA?\n\nToda sociedade começa com planos. Poucas começam combinando como um sócio sai, e é aí que mora a maior parte das disputas entre sócios.\n\nA saída pode acontecer por retirada, quando o próprio sócio pede para sair; por exclusão, quando os demais afastam um sócio por falta grave, se o contrato social prevê essa possibilidade; ou por falecimento, quando os herdeiros recebem o valor das quotas, salvo regra diferente no contrato.\n\nSe o contrato não diz nada, a lei manda pagar as quotas pelo valor do patrimônio da empresa na data da saída, apurado em balanço especial, em 90 dias, salvo acordo diferente. Sem acordo, a apuração vai para a Justiça, em geral com perícia contábil.\n\nPor isso vale escrever no contrato social e no acordo de sócios como calcular o valor das quotas, o prazo e a forma de pagamento, quem tem preferência para comprar e o que acontece com os herdeiros.\n\nConteúdo informativo. Cada caso exige análise individual.\n\n#direitoempresarial #sociedade #contratosocial #acordodesocios #empresarios",
+ "notas": [
+  "Formas de saída: retirada (CC art. 1.029, aplicável à limitada conforme o contrato, e art. 1.077, retirada por discordância de alteração contratual); exclusão por justa causa na limitada (CC art. 1.085, exige previsão no contrato e deliberação da maioria do capital); falecimento (CC art. 1.028).",
+  "Valor e prazo: CC art. 1.031 (valor da quota pela situação patrimonial na data da resolução, verificada em balanço especialmente levantado; pagamento em 90 dias, salvo acordo ou estipulação contratual em contrário, §2º).",
+  "Na Justiça: CPC arts. 599 a 609 (ação de dissolução parcial de sociedade); art. 606 (sem critério no contrato, balanço de determinação, com bens e direitos a preço de saída) e art. 604 (perito)."
+ ]
+}
