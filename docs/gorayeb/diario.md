@@ -1686,3 +1686,5 @@ A produção montou a semana do Natal e o cronograma de janeiro direto, sem pass
 Tudo que é novo está como "aprovar com a Dra. Elisa".
 
 17/12 · A produção confirmou o cronograma. Única mudança: o post do INSS foi pra 17/12, a pedido do Victor.
+
+**19/12/2026, conferência** · Vi no feed a holding x inventário e a fazenda no inventário. Marcados como publicados; a data exata de cada um não aparece na grade. O INSS de 17/12 não apareceu. Fora da agenda: foto do Dr. Fernando com uma revista.
