@@ -1,0 +1,85 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Arvo;src:url(file:///home/user/calend-rio-de-demandas/docs/gorayeb/fontes/arvo/Arvo-Regular.ttf);font-weight:400}
+@font-face{font-family:HN;src:url(file:///home/user/calend-rio-de-demandas/docs/gorayeb/fontes/helvetica/HelveticaNeueLight.otf);font-weight:300}
+@font-face{font-family:HN;src:url(file:///home/user/calend-rio-de-demandas/docs/gorayeb/fontes/helvetica/HelveticaNeueRoman.otf);font-weight:400}
+@font-face{font-family:HN;src:url(file:///home/user/calend-rio-de-demandas/docs/gorayeb/fontes/helvetica/HelveticaNeueBold.otf);font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0} body{background:#777;font-family:HN}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;margin:20px;color:#1b2316}
+.s::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.12;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.arroba{position:absolute;top:70px;left:86px;font:400 26px Arvo}
+.selo{position:absolute;top:62px;right:86px;font:700 19px HN;letter-spacing:.14em;text-transform:uppercase;padding:11px 18px;border-radius:8px;background:#63260f;color:#ebe3c8}
+/* C1 · foto em cartão */
+#hold1{background:#ebe3c8}
+#hold1 .foto{position:absolute;top:140px;left:60px;width:960px;height:660px;object-fit:cover;border-radius:24px}
+#hold1 .bloco{position:absolute;left:86px;right:86px;top:850px}
+#hold1 .kicker{font:700 20px HN;letter-spacing:.2em;text-transform:uppercase;color:#8a6c22}
+#hold1 h1{font:300 96px/1.02 HN;letter-spacing:-.045em;margin-top:22px}
+#hold1 h1 b{font-weight:700;color:#63260f}
+#hold1 .sub{font:300 30px/1.42 HN;white-space:nowrap;margin-top:28px}
+#hold1 .sub b{font-weight:700}
+#hold1 .pe{position:absolute;left:86px;right:86px;bottom:74px;display:flex;justify-content:space-between;align-items:center}
+#hold1 .pe img{height:56px}
+.desl{display:flex;align-items:center;gap:14px;font:400 26px HN}
+.desl i{width:42px;height:42px;border-radius:10px;background:#b8943d;display:flex;align-items:center;justify-content:center}
+/* C2 · foto escurecendo */
+#faz1{color:#ebe3c8;background:#12160f}
+#faz1::after{opacity:.18;mix-blend-mode:overlay}
+#faz1 .foto{position:absolute;top:0;left:0;width:100%;height:930px;object-fit:cover;object-position:center 30%;filter:brightness(.9) contrast(1.08) saturate(.95)}
+#faz1 .veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,22,15,.35) 0%,rgba(18,22,15,0) 22%,rgba(18,22,15,.08) 46%,rgba(18,22,15,.85) 62%,#12160f 68%)}
+#faz1 .bloco{position:absolute;left:86px;right:86px;top:860px}
+#faz1 h1{font:300 80px/1.04 HN;letter-spacing:-.035em}
+#faz1 h1 b{display:block;font-weight:700;color:#b8943d;margin-top:6px}
+#faz1 .apoio{font:300 29px/1.42 HN;margin-top:28px;opacity:.92}
+#faz1 .pe{position:absolute;left:86px;right:86px;bottom:78px;display:flex;justify-content:space-between;align-items:flex-end}
+#faz1 .pe img{height:58px} #faz1 .pe span{font:400 20px HN;opacity:.6;text-align:right;line-height:1.35} #faz1 .pe span.desl{font:400 26px HN;opacity:1}
+@font-face{font-family:HN;src:url(file:///home/user/calend-rio-de-demandas/docs/gorayeb/fontes/helvetica/HelveticaNeueMedium.otf);font-weight:500}
+.tag{display:inline-block;white-space:nowrap;font:700 19px HN;letter-spacing:.14em;text-transform:uppercase;padding:10px 18px;border-radius:8px;background:#b8943d;color:#1b2316}
+.ic{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+/* figura · condomínio */
+#faz3{background:#f1ece0}
+#faz3 .topo{position:absolute;left:86px;top:150px}
+#faz3 h2{font:300 76px/1.04 HN;letter-spacing:-.035em;margin-top:26px}
+#faz3 h2 b{display:block;font-weight:700;color:#63260f}
+#faz3 svg.fig{position:absolute;left:86px;top:470px;width:908px;height:420px;overflow:visible}
+#faz3 .rot{font:700 24px HN;fill:#1b2316;letter-spacing:.02em}
+#faz3 .rot2{font:400 22px HN;fill:#1b2316;opacity:.6}
+#faz3 .leg{position:absolute;left:86px;right:86px;top:930px;font:300 30px/1.42 HN}
+#faz3 .leg b{font-weight:700}
+#faz3 .fonte{position:absolute;left:86px;bottom:56px;font:400 19px HN;opacity:.55}
+/* F3 · fecho */
+#faz8{background:#12160f;color:#ebe3c8}
+#faz8::after{opacity:.16;mix-blend-mode:overlay}
+#faz8 .foto{position:absolute;top:0;left:0;width:100%;height:600px;object-fit:cover;object-position:center 55%;filter:brightness(.9) contrast(1.08) saturate(.95)}
+#faz8 .veu{position:absolute;left:0;right:0;top:0;height:600px;background:linear-gradient(180deg,rgba(18,22,15,.55) 0,rgba(18,22,15,0) 22%,rgba(18,22,15,0) 55%,#12160f 100%)}
+#faz8 .bloco{position:absolute;left:86px;right:86px;top:640px}
+#faz8 h2{font:700 70px/1.06 HN;letter-spacing:-.035em}
+#faz8 h2 span{display:block;font-weight:300;color:#b8943d}
+#faz8 p{font:300 31px/1.42 HN;margin-top:28px;opacity:.92}
+#faz8 .botoes{position:absolute;left:86px;right:86px;top:1040px;display:flex;gap:18px}
+#faz8 .botoes div{flex:1;display:flex;align-items:center;gap:16px;padding:22px 26px;border-radius:18px;background:rgba(235,227,200,.08);border:1.5px solid rgba(235,227,200,.18);font:500 26px HN}
+#faz8 .botoes .ic{stroke:#b8943d}
+#faz8 .pe{position:absolute;left:86px;right:86px;bottom:74px}
+#faz8 .pe img{height:56px}
+
+#inss1{color:#ebe3c8;background:#12160f}
+#inss1::after{opacity:.18;mix-blend-mode:overlay}
+#inss1 .foto{position:absolute;top:0;left:0;width:100%;height:940px;object-fit:cover;object-position:center 60%;filter:brightness(.92) contrast(1.06)}
+#inss1 .veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,22,15,.45) 0%,rgba(18,22,15,0) 20%,rgba(18,22,15,.05) 44%,rgba(18,22,15,.86) 62%,#12160f 70%)}
+#inss1 .bloco{position:absolute;left:86px;right:86px;top:800px}
+#inss1 .kicker{font:700 20px HN;letter-spacing:.2em;text-transform:uppercase;color:#b8943d}
+#inss1 h1{font:300 84px/1.03 HN;letter-spacing:-.035em;margin-top:22px}
+#inss1 h1 b{display:block;font-weight:700;color:#b8943d;margin-top:4px}
+#inss1 .apoio{font:300 29px/1.42 HN;margin-top:26px;opacity:.92}
+#inss1 .pe{position:absolute;left:86px;right:86px;bottom:74px;display:flex;justify-content:space-between;align-items:center}
+#inss1 .pe img{height:58px}
+#inss1 .selo{background:#d8ccab;color:#1b2316}
+</style></head><body>
+<div class="s" id="inss1"><img class="foto" src="file:///home/user/calend-rio-de-demandas/docs/gorayeb/img/botinhas-bebe-campo.jpg"><div class="veu"></div>
+ <div class="arroba">@ftgadvogados_</div><span class="selo">Área Previdenciária</span>
+ <div class="bloco"><div class="kicker">Balanço do INSS de 15/12</div>
+  <h1>Quatro benefícios do INSS<b>e o que vale no campo</b></h1>
+  <p class="apoio">Nem todos são novos.<br>Um deles começa em 1º de janeiro.</p></div>
+ <div class="pe"><img src="file:///home/user/calend-rio-de-demandas/docs/gorayeb/assets/logo-horizontal-claro.png"><span class="desl">Deslize <i><svg width="18" height="18" viewBox="0 0 20 20"><path d="M7 3 L14 10 L7 17" fill="none" stroke="#12160f" stroke-width="3.5"/></svg></i></span></div>
+</div>
+</body></html>

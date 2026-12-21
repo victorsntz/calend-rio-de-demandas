@@ -1,0 +1,91 @@
+{
+ "id": "aposentadoria-especial",
+ "idv": 2,
+ "titulo": "Aposentadoria especial: quem trabalha exposto a risco",
+ "nota": "Post de 20/01/2027. Checagem de 17/12: EC 103/2019 arts. 19 §1º I, 21 e 26; STF ADI 6309 (03/06/2026, acórdão em 02/10/2026, embargos pendentes); Lei 8.213 art. 58; STF Tema 555 (ruído e EPI). Foto em 4 de 7 telas.",
+ "slides": [
+  {
+   "tipo": "capa-tipo",
+   "selo": "Área Previdenciária",
+   "foco": "center 60%",
+   "kicker": "Aposentadoria especial",
+   "titulo": "Ruído e agrotóxico\ncontam na\n*aposentadoria*.",
+   "escala": "menor",
+   "sub": "Para quem trabalha exposto\na agentes nocivos.",
+   "quadro": "../img/datas/agricultor.jpg"
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/datas/agronomo.jpg",
+   "veu": "verde",
+   "foco": "center 40%",
+   "tese": "Quem pode ter\no tempo especial.",
+   "texto": "O empregado exposto a ruído, calor\nou agentes químicos, como agrotóxicos,\nacima dos limites da norma.\nA exposição precisa estar comprovada."
+  },
+  {
+   "tipo": "cifra",
+   "fundo": "creme",
+   "escala": "gigante",
+   "centro": true,
+   "etiqueta": "Tempo de exposição",
+   "numero": "25",
+   "leitura": "anos, na maioria dos casos",
+   "texto": "Mineração subterrânea e amianto têm prazos menores, de 15 e 20 anos.",
+   "fonte": "Emenda Constitucional 103/2019, art. 19; Decreto 3.048/1999, Anexo IV"
+  },
+  {
+   "tipo": "tese",
+   "fundo": "bordo",
+   "tese": "E a idade mínima?",
+   "texto": "A reforma de 2019 criou idade mínima\nde 55, 58 ou 60 anos.\nEm junho de 2026, o STF declarou\nessa exigência inconstitucional.\nAinda há recurso no próprio STF,\ne o tema pode mudar."
+  },
+  {
+   "tipo": "itens",
+   "foto": "../img/datas/cafe.jpg",
+   "foco": "center 40%",
+   "etiqueta": "A prova",
+   "titulo": "Como provar",
+   "itens": [
+    {
+     "icone": "documento",
+     "texto": "PPP, o perfil profissiográfico\nque a empresa fornece"
+    },
+    {
+     "icone": "grafico",
+     "texto": "LTCAT, o laudo técnico\ndas condições de trabalho"
+    },
+    {
+     "icone": "check",
+     "texto": "Ruído acima do limite conta,\nmesmo com protetor auricular"
+    }
+   ]
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/sede-serra-mg.jpg",
+   "veu": "verde",
+   "foco": "center 70%",
+   "tese": "E o pequeno\nprodutor?",
+   "texto": "O segurado especial, que contribui\nsobre a venda da produção,\nnão tem aposentadoria especial.\nEle se aposenta por idade, aos 60 (homem)\nou 55 (mulher), com 15 anos de trabalho rural."
+  },
+  {
+   "tipo": "fecho",
+   "textura": "listras",
+   "sintese": "Tempo especial\nsem prova\nvira tempo comum.",
+   "paragrafos": [
+    "Conteúdo informativo.\nCada caso exige análise individual.",
+    "Dr. Fernando Torbay Gorayeb\nOAB/MG 144.479"
+   ],
+   "salvar": "*Salve este post* e mande para quem trabalha exposto a risco."
+  }
+ ],
+ "legenda_instagram": "RUÍDO E AGROTÓXICO CONTAM DIFERENTE NA APOSENTADORIA.\n\nA aposentadoria especial é para o trabalhador exposto a agentes nocivos acima dos limites da norma, como ruído, calor ou agentes químicos, entre eles os agrotóxicos. Na maioria dos casos, são 25 anos de exposição. Mineração subterrânea e amianto têm prazos menores, de 15 e 20 anos.\n\nA reforma da Previdência de 2019 criou idade mínima de 55, 58 ou 60 anos para essa aposentadoria. Em junho de 2026, o STF declarou essa exigência inconstitucional. Ainda há recurso no próprio STF, e o tema pode mudar. Continua valendo que o tempo especial trabalhado depois de 13 de novembro de 2019 não pode ser convertido em tempo comum.\n\nA exposição precisa ser provada. Os documentos principais são o PPP, o perfil profissiográfico que a empresa fornece, e o LTCAT, o laudo técnico das condições de trabalho. No caso do ruído acima do limite, o tempo conta como especial mesmo que o trabalhador use protetor auricular.\n\nE o segurado especial, o pequeno produtor que contribui sobre a venda da produção, não tem aposentadoria especial. Ele se aposenta por idade, aos 60 anos, se homem, e aos 55, se mulher, com 15 anos de trabalho rural.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para quem trabalha exposto a risco.\n\n#aposentadoriaespecial #previdencia #inss #trabalhadorrural #direitoprevidenciario",
+ "notas": [
+  "Regra permanente: 55, 58 ou 60 anos com 15, 20 ou 25 anos de exposição: EC 103/2019, art. 19, §1º, I.",
+  "STF, ADI 6309, julgada em 03/06/2026 (6 a 5), acórdão publicado em 02/10/2026: idades mínimas declaradas inconstitucionais; embargos de declaração da AGU e do IBDP pendentes em 17/12/2026.",
+  "Vedação de conversão do tempo especial em comum após 13/11/2019: EC 103/2019, art. 25, §2º.",
+  "Prova por PPP e LTCAT: Lei 8.213/1991, art. 58, §§1º a 4º; agentes e prazos: Decreto 3.048/1999, Anexo IV.",
+  "Ruído acima do limite: a declaração de EPI eficaz no PPP não descaracteriza o tempo especial: STF, ARE 664.335 (Tema 555).",
+  "Segurado especial sem aposentadoria especial; benefícios do art. 39, I, da Lei 8.213/1991; idade 60/55: art. 48, §1º."
+ ]
+}

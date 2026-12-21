@@ -1,0 +1,53 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Arvo;src:url(../fontes/arvo/Arvo-Regular.ttf);font-weight:400}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueLight.otf);font-weight:300}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueRoman.otf);font-weight:400}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueMedium.otf);font-weight:500}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueBold.otf);font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0} body{background:#777;font-family:HN}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;margin:20px;background:#12160f;color:#ebe3c8}
+.s::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;mix-blend-mode:overlay;z-index:9;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.claro{background:#e9e1c6;color:#1b2316}.claro::after{mix-blend-mode:multiply;opacity:.14}
+.arroba{position:absolute;top:70px;left:86px;font:400 26px Arvo;z-index:3}
+.selo{position:absolute;top:62px;right:86px;z-index:3;font:700 19px HN;letter-spacing:.14em;text-transform:uppercase;padding:11px 18px;border-radius:8px;background:#b8943d;color:#1b2316}
+.bloco{position:absolute;left:86px;right:86px;z-index:3}
+.pe{position:absolute;left:86px;right:86px;bottom:70px;display:flex;justify-content:space-between;align-items:flex-end;z-index:3}
+.pe img{height:56px} .pe span{font:400 19px/1.35 HN;opacity:.62;text-align:right;max-width:520px}
+/* 07/12 */
+#familia .foto{position:absolute;left:0;top:0;width:100%;height:820px;object-fit:cover;object-position:center 55%}
+#familia .veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,22,15,.5) 0%,rgba(18,22,15,.05) 16%,rgba(18,22,15,.25) 38%,rgba(18,22,15,.93) 55%,#12160f 61%)}
+#familia h1{font:300 64px/1.08 HN;letter-spacing:-.035em}
+#familia h1 b{display:block;font-weight:700;color:#b8943d;margin-top:6px}
+.apoio{font:300 30px/1.45 HN;margin-top:30px;opacity:.94}
+/* 09/12 */
+#auxilio .antigo{position:relative;display:inline-block;font:300 116px/1 HN;letter-spacing:-.05em;color:#7c6a52}
+#auxilio .antigo::after{content:"";position:absolute;left:-10px;right:-10px;top:54%;height:9px;background:#63260f;transform:rotate(-3deg);border-radius:4px}
+#auxilio .seta{display:flex;align-items:center;gap:18px;margin-top:46px;font:700 22px HN;letter-spacing:.16em;text-transform:uppercase;color:#8a6c22}
+#auxilio .seta svg{flex:none}
+#auxilio .novo{font:700 100px/1.0 HN;letter-spacing:-.045em;margin-top:22px}
+#auxilio .novo span{color:#63260f}
+#auxilio .apoio{font-size:32px;margin-top:56px;opacity:1}
+#auxilio .regua{position:absolute;left:86px;right:86px;top:300px;height:2px;background:#b8943d;opacity:.6}
+</style></head><body>
+
+<div class="s" id="familia"><img class="foto" src="../img/mesa-varanda-fazenda.jpg"><div class="veu"></div>
+ <div class="arroba">@ftgadvogados_</div><span class="selo" style="background:#63260f;color:#ebe3c8">Área Empresarial</span>
+ <div class="bloco" style="top:740px">
+  <h1>A família inteira vai estar<br>na mesma mesa.<b>Boa hora para falar da fazenda.</b></h1>
+  <p class="apoio">Quem toca a lida, quem quer ficar, onde estão os papéis.<br>Conversa feita com calma evita decisão tomada às pressas.</p>
+ </div>
+ <div class="pe"><img src="../assets/logo-horizontal-claro.png"><span>Sucessão rural</span></div>
+</div>
+
+<div class="s claro" id="auxilio"><div class="arroba">@ftgadvogados_</div><span class="selo" style="background:#d8cba3;color:#1b2316;box-shadow:0 0 0 2px rgba(27,35,22,.15)">Área Previdenciária</span>
+ <div class="regua"></div>
+ <div class="bloco" style="top:390px">
+  <div class="antigo">Auxílio-doença</div>
+  <div class="seta"><svg width="64" height="24" viewBox="0 0 64 24"><path d="M2 12 H58 M48 3 L59 12 L48 21" fill="none" stroke="#8a6c22" stroke-width="3"/></svg>Mudou de nome. Agora é</div>
+  <div class="novo">Auxílio por<br><span>incapacidade<br>temporária.</span></div>
+  <p class="apoio">É o mesmo benefício: para quem fica mais de 15 dias<br>sem conseguir trabalhar por doença ou acidente.</p>
+ </div>
+ <div class="pe"><img src="../assets/logo-horizontal-escuro.png"><span>Emenda Constitucional 103/2019;<br>Lei 8.213/1991, arts. 59 e 60</span></div>
+</div>
+</body></html>

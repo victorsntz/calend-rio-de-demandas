@@ -1,0 +1,128 @@
+{
+ "id": "fazenda-no-inventario",
+ "idv": 2,
+ "titulo": "Sem planejamento, a fazenda pode ser dividida ou vendida no inventário",
+ "nota": "Post de 18/12. Roteiro aprovado pela Dra. Elisa (agro_sucessao.py). Capa C2 (foto escurecendo) em HTML (modelos/sucessao-capas.html, #faz1), selo de Área Empresarial. Tela 3 é o desenho do condomínio (#faz3), fecho F1 (o F3 ficou com o 16/12, pela alternância). Foto em 4 telas. Telas 5 e 6 com a exceção inteira da lei: meação do cônjuge (CC 2.019) e preferência em igualdade de oferta (CC 1.322). Revisão de 11/12 aplicada: 'metade da herança' (CC 1.789), arrendamento pela maioria (CC 1.323 e 1.325, a confirmar com a Dra. Elisa), quebra da tela 5. Ajuste pedido pela Dra. Elisa em 17/12 (roteiro novo, 9 cards): meação explicada na tela 2, tela nova de situações comuns no condomínio, 'em regra' no fim do condomínio, holding como alternativa, aviso da reforma do Código Civil e fecho com 'Conteúdo informativo' e a OAB.",
+ "slides": [
+  {
+   "tipo": "capa-tipo",
+   "titulo": "capa em HTML (modelos/sucessao-capas.html, #faz1)"
+  },
+  {
+   "tipo": "corpo-foto",
+   "foto": "../img/casarao-fazenda-trator.jpg",
+   "foco": "center 50%",
+   "titulo": "Sem testamento,\na lei escolhe.",
+   "paragrafos": [
+    "A herança vai para os filhos, junto com o cônjuge ou companheiro, conforme o regime de bens.",
+    "A fazenda é listada no inventário, mas só a parte de quem faleceu é herança. A meação do cônjuge, quando existe, já pertence a ele."
+   ]
+  },
+  {
+   "tipo": "capa-tipo",
+   "titulo": "condomínio em HTML (#faz3)"
+  },
+  {
+   "tipo": "itens",
+   "fundo": "creme",
+   "etiqueta": "No dia a dia",
+   "titulo": "Situações comuns\nno condomínio",
+   "itens": [
+    {
+     "icone": "pessoas",
+     "texto": "Herdeiros discordam\nsobre arrendar a área"
+    },
+    {
+     "icone": "dinheiro",
+     "texto": "Operações de crédito exigem\na assinatura de todos os condôminos"
+    },
+    {
+     "icone": "balanca",
+     "texto": "Decisões sobre a terra dependem\nde consenso entre vários donos"
+    }
+   ],
+   "foto": "../img/mesa-varanda-fazenda.jpg",
+   "foco": "center 60%"
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/cerca-mourao-pasto.jpg",
+   "veu": "verde",
+   "foco": "center 40%",
+   "tese": "Dividir\ntem limite.",
+   "texto": "A lei proíbe dividir imóvel rural, inclusive na herança, em área menor que a fração mínima de parcelamento do município.\nHá exceções, como a do agricultor familiar."
+  },
+  {
+   "tipo": "itens",
+   "fundo": "bordo",
+   "titulo": "Quando não dá\npara dividir",
+   "itens": [
+    {
+     "icone": "documento",
+     "texto": "Se a terra não comporta divisão\ne não cabe na meação do cônjuge\nnem na parte de um só herdeiro,\na lei manda vender e repartir o dinheiro."
+    },
+    {
+     "icone": "check",
+     "texto": "Isso não acontece se todos aceitarem\ncontinuar juntos, ou"
+    },
+    {
+     "icone": "check",
+     "texto": "se o cônjuge ou um herdeiro ficar com a terra\npagando a parte dos outros."
+    }
+   ]
+  },
+  {
+   "tipo": "corpo-foto",
+   "foto": "../img/sede-branca-morro.jpg",
+   "foco": "center 45%",
+   "titulo": "O condomínio\npode acabar.",
+   "paragrafos": [
+    "Em regra, qualquer dono pode pedir o fim do condomínio a qualquer tempo.",
+    "Se a terra for indivisível e ninguém comprar a parte dos outros, ela vai à venda. Com ofertas iguais, os próprios donos têm preferência."
+   ]
+  },
+  {
+   "tipo": "itens",
+   "fundo": "creme",
+   "etiqueta": "Em vida",
+   "titulo": "Em vida,\ndá para decidir",
+   "itens": [
+    {
+     "icone": "documento",
+     "texto": "*Testamento:* pode destinar até metade\nda herança. A outra metade é reservada\npor lei aos filhos, aos pais e ao cônjuge."
+    },
+    {
+     "icone": "pessoas",
+     "texto": "*Doação com reserva de usufruto:*\nbem estruturada, organiza a sucessão\nrespeitando a parte de cada um."
+    },
+    {
+     "icone": "check",
+     "texto": "*Holding familiar:* pode ser uma alternativa,\nconforme a realidade de cada família."
+    }
+   ],
+   "remate": "A reforma do Código Civil, em discussão no Senado, pode alterar parte dessas regras."
+  },
+  {
+   "tipo": "fecho",
+   "textura": "listras",
+   "sintese": "Quem planeja, escolhe.\nQuem não planeja,\ndeixa a partilha escolher.",
+   "paragrafos": [
+    "Conteúdo informativo.\nCada caso exige análise individual.",
+    "Dr. Fernando Torbay Gorayeb\nOAB/MG 144.479"
+   ],
+   "salvar": "*Salve este post* e marque quem precisa ter essa conversa em casa."
+  }
+ ],
+ "legenda_instagram": "Uma fazenda, vários herdeiros e nenhum planejamento: aí quem decide o futuro da terra é a partilha. 🌾\n\nNo carrossel você vê:\n🔹 o que acontece com a fazenda quando não há testamento\n🔹 como funciona o condomínio entre herdeiros\n🔹 por que nem sempre dá para dividir a terra\n🔹 os instrumentos para decidir isso ainda em vida\n\nCada família e cada propriedade têm particularidades, e o planejamento deve ser analisado caso a caso.\n\n📌 Salve este post para consultar depois.\n👥 Marque quem precisa ter essa conversa em casa.\n\n#PlanejamentoSucessório #Herança #Inventário #DireitoAgrário #ProdutorRural #HoldingFamiliar #Agro #Advocacia",
+ "notas": [
+  "Ordem da herança, descendentes em concorrência com o cônjuge conforme o regime de bens: Código Civil (Lei 10.406/2002, DOU 11/01/2002), art. 1.829, I. https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+  "Arrendar: a maioria delibera sobre a administração da coisa comum e pode resolver alugá-la, com preferência do condômino; a maioria é calculada pelo valor dos quinhões; dar posse a estranho exige consenso: Código Civil, arts. 1.323, 1.325 e 1.314, parágrafo único. Ponto a confirmar com a Dra. Elisa antes de subir.",
+  "A coisa comum não pode ser dada em garantia real, na totalidade, sem o consentimento de todos: Código Civil, art. 1.420, §2º.",
+  "Imóvel rural não se divide abaixo da fração mínima de parcelamento: Lei 5.868/1972, art. 8º; exceção do agricultor familiar no §4º, III, incluído pela Lei 13.001/2014. Na herança e na partilha: Estatuto da Terra (Lei 4.504/1964), art. 65, §1º.",
+  "Bem que não admite divisão cômoda e não cabe na meação do cônjuge ou no quinhão de um herdeiro é vendido e o valor partilhado, salvo acordo para adjudicar a todos ou adjudicação ao cônjuge ou herdeiro que repõe a diferença em dinheiro: Código Civil, art. 2.019 e §1º; CPC (Lei 13.105/2015), arts. 648 e 649.",
+  "A todo tempo o condômino pode exigir a divisão: Código Civil, art. 1.320.",
+  "Coisa indivisível vendida, com preferência do condômino ao estranho em condições iguais de oferta: Código Civil, art. 1.322.",
+  "Testamento dispõe só da metade da herança quando há herdeiros necessários (descendentes, ascendentes e cônjuge): Código Civil, arts. 1.789, 1.845 e 1.846.",
+  "Doação a descendente como adiantamento da legítima; nula a parte que exceder o disponível: Código Civil, arts. 544 e 549. Usufruto: arts. 1.390 e 1.410."
+ ]
+}

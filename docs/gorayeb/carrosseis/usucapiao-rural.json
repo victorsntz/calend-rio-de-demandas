@@ -1,0 +1,119 @@
+{
+ "id": "usucapiao-rural",
+ "idv": 2,
+ "titulo": "Usucapião especial rural",
+ "nota": "Post de 25/01/2027 (cronograma de janeiro feito em 17/12). Capa-faixa nativa do render. Foto em 4 de 7 telas.",
+ "slides": [
+  {
+   "tipo": "capa-clara",
+   "selo": "Agronegócio",
+   "foto": "../img/datas/ipe.jpg",
+   "foco": "center 40%",
+   "kicker": "Usucapião especial rural",
+   "titulo": "Cinco anos na terra\npodem virar *terra no seu nome*.",
+   "escala": "menor",
+   "sub": "Para quem mora e produz\nem área rural de até 50 hectares."
+  },
+  {
+   "tipo": "itens",
+   "foto": "../img/datas/meio-ambiente.jpg",
+   "foco": "center 50%",
+   "etiqueta": "Os requisitos",
+   "titulo": "O que a lei pede",
+   "itens": [
+    {
+     "icone": "relogio",
+     "texto": "Cinco anos de posse,\nsem interrupção e sem oposição"
+    },
+    {
+     "icone": "mapa",
+     "texto": "Área rural de até 50 hectares"
+    },
+    {
+     "icone": "folha",
+     "texto": "Terra produtiva pelo trabalho\nde quem ocupa ou da família"
+    },
+    {
+     "icone": "pessoas",
+     "texto": "Moradia no imóvel"
+    },
+    {
+     "icone": "documento",
+     "texto": "Não ser dono de outro imóvel,\nrural ou urbano"
+    }
+   ]
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/cerca-mourao-pasto.jpg",
+   "veu": "verde",
+   "foco": "center 40%",
+   "tese": "Não precisa de\nescritura de compra.",
+   "texto": "Nessa modalidade, a lei não pede\ntítulo nem boa-fé.\nPede tempo, trabalho e moradia."
+  },
+  {
+   "tipo": "tese",
+   "tese": "Terra pública\nnão entra.",
+   "texto": "Imóvel público não pode ser\nadquirido por usucapião.\nA terra devoluta, que é do Estado,\ntambém fica de fora.",
+   "fundo": "verde"
+  },
+  {
+   "tipo": "figura",
+   "figura": "tabela",
+   "fundo": "offwhite",
+   "titulo": "Especial ou\nextraordinária",
+   "colunas": [
+    "Especial rural",
+    "Extraordinária"
+   ],
+   "realce": "a",
+   "linhas": [
+    {
+     "criterio": "Tempo",
+     "a": "5 anos",
+     "b": "15 anos, ou 10 com moradia ou produção"
+    },
+    {
+     "criterio": "Área",
+     "a": "até 50 hectares",
+     "b": "sem limite"
+    },
+    {
+     "criterio": "Moradia",
+     "a": "obrigatória",
+     "b": "não é exigida nos 15 anos"
+    },
+    {
+     "criterio": "Outro imóvel",
+     "a": "não pode ter",
+     "b": "não importa"
+    }
+   ],
+   "legenda": "Quem não cabe na especial pode caber na extraordinária.",
+   "fonte": "Constituição Federal, art. 191; Código Civil, arts. 1.238 e 1.239"
+  },
+  {
+   "tipo": "tese",
+   "tese": "Dá para pedir\nno cartório.",
+   "texto": "Se ninguém se opõe, a usucapião\npode ser feita no cartório de registro\nde imóveis, com advogado, ata notarial\ne planta da área.\nSe houver oposição, o caminho é a Justiça.",
+   "fundo": "marrom"
+  },
+  {
+   "tipo": "fecho",
+   "textura": "listras",
+   "sintese": "Posse antiga\nsem papel\né risco para os dois lados.",
+   "paragrafos": [
+    "Conteúdo informativo.\nCada caso exige análise individual.",
+    "Dr. Fernando Torbay Gorayeb\nOAB/MG 144.479"
+   ],
+   "salvar": "*Salve este post* e mande para quem vive em terra sem documento."
+  }
+ ],
+ "legenda_instagram": "CINCO ANOS NA TERRA PODEM VIRAR TERRA NO SEU NOME.\n\nA Constituição prevê a usucapião especial rural. Quem tem a posse de uma área rural de até 50 hectares por cinco anos, sem interrupção e sem oposição, mora nela e a torna produtiva com o próprio trabalho ou o da família, pode se tornar dono e registrar o imóvel no próprio nome, desde que não seja proprietário de outro imóvel, rural ou urbano.\n\nNessa modalidade, a lei não pede escritura de compra nem boa-fé. Pede tempo, trabalho e moradia. E terra pública não entra: imóvel público, inclusive a terra devoluta, não pode ser adquirido por usucapião.\n\nQuem não cabe na especial pode caber na extraordinária, que exige 15 anos de posse, ou 10 se a pessoa mora no imóvel ou fez nele obras e serviços produtivos, sem limite de área.\n\nSe ninguém se opõe, o pedido pode ser feito no cartório de registro de imóveis, com advogado, ata notarial e planta da área. Havendo oposição, o caminho é a Justiça.\n\nConteúdo informativo. Cada caso exige análise individual. Salve este post e mande para quem vive em terra sem documento.\n\n#usucapiao #direitodoagronegocio #imovelrural #produtorrural #regularizacaofundiaria",
+ "notas": [
+  "Usucapião especial rural: Constituição Federal, art. 191, caput; Código Civil, art. 1.239.",
+  "Imóveis públicos não são adquiridos por usucapião: CF, art. 191, parágrafo único; CC, art. 102.",
+  "Usucapião extraordinária, 15 anos, reduzida a 10 com moradia habitual ou obras e serviços produtivos: CC, art. 1.238 e parágrafo único.",
+  "Usucapião extrajudicial no registro de imóveis: Lei 6.015/1973, art. 216-A (incluído pelo CPC de 2015)."
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "reuniao-familia",
+  "idv": 2,
+  "titulo": "Fim de ano, reunião de família: o momento certo para falar de sucessão",
+  "nota": "Post de 11/12 (era 07/12; desceu quando o EPI voltou pra segunda). Estático, roteiro aprovado pela Dra. Elisa em 28/10. Foto cheia escurecendo em HTML (modelos/estaticos-dezembro.html, #familia). Frase e apoio do roteiro sem mudança. Na legenda, CAR e ITR traduzidos (regra da sigla). Revisão de 05/12 aplicada: metade da herança, não do patrimônio; foto trocada por mesa vazia na varanda (a anterior tinha rótulos de marca e gente de verdade); selo bordô.",
+  "legenda_instagram": "A FAMÍLIA INTEIRA VAI ESTAR NA MESMA MESA. BOA HORA PARA FALAR DA FAZENDA.\n\nDezembro junta quem mora longe, quem ficou na lida e quem já tem família própria. É raro ter todo mundo perto e com tempo. Por isso o fim de ano costuma ser a melhor hora para uma conversa que quase toda família adia: o que acontece com a fazenda quando os pais não estiverem mais à frente.\n\nNão precisa virar reunião de cartório. Algumas perguntas já abrem o caminho. Quem dos filhos quer continuar na atividade, e quem prefere seguir outro rumo? Quem decide o dia a dia hoje, e quem vai decidir amanhã? As matrículas, o CAR (o cadastro ambiental) e o ITR (o imposto da terra) estão em dia e no nome certo? Existe dívida, arrendamento ou parceria que o resto da família não conhece?\n\nTambém ajuda saber o que a lei já decide quando ninguém planejou. A herança segue a ordem do Código Civil, e metade da herança fica reservada aos herdeiros necessários: descendentes, ascendentes e cônjuge. Depois do falecimento, o inventário deve ser aberto em até dois meses, e em Minas o imposto sobre a herança vence em 180 dias.\n\nCada família tem o seu jeito e o seu tempo. O importante é a conversa acontecer enquanto todos podem participar dela, e as decisões irem pro papel depois, com orientação jurídica. Marca aqui quem precisa estar nessa mesa.\n\nFontes: Código Civil, arts. 1.829, 1.845 e 1.846; CPC, art. 611; Lei estadual 14.941/2003, art. 13.",
+  "notas": [
+    "Ordem da herança: Código Civil (Lei 10.406, de 10/01/2002, publicada no DOU em 11/01/2002), art. 1.829.",
+    "Herdeiros necessários (descendentes, ascendentes e cônjuge): Código Civil, art. 1.845.",
+    "Metade da herança (a legítima) reservada aos herdeiros necessários: Código Civil, art. 1.846.",
+    "Inventário aberto em até dois meses do falecimento: CPC (Lei 13.105, de 16/03/2015, publicada no DOU em 17/03/2015), art. 611.",
+    "ITCD em Minas, pagamento em 180 dias da abertura da sucessão: Lei estadual 14.941, de 29/12/2003, publicada no Minas Gerais em 30/12/2003, art. 13, I."
+  ],
+  "slides": [
+    {
+      "tipo": "estatico",
+      "frase": "arte em HTML (modelos/estaticos-dezembro.html, #familia)"
+    }
+  ]
+}

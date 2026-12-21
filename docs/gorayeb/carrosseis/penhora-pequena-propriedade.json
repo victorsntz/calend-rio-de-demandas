@@ -1,0 +1,88 @@
+{
+ "id": "penhora-pequena-propriedade",
+ "idv": 2,
+ "titulo": "A pequena propriedade rural pode ser penhorada?",
+ "nota": "Post de 15/01/2027. Checagem de 17/12: CF art. 5º XXVI; CPC art. 833 VIII e §1º; Lei 8.629/1993 art. 4º II a; STF Tema 961; decisões do STF de 2026 sobre hipoteca e alienação fiduciária; STJ Tema 1.234. Foto em 4 de 7 telas.",
+ "slides": [
+  {
+   "tipo": "capa-faixa",
+   "selo": "Agronegócio",
+   "foto": "../img/chave-antiga-mao.jpg",
+   "foco": "center 40%",
+   "alturaFoto": 760,
+   "kicker": "Proteção da terra",
+   "titulo": "A pequena propriedade\npode ser *penhorada*?",
+   "escala": "menor",
+   "sub": "A Constituição protege a terra\nda família que trabalha nela."
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/datas/idoso.jpg",
+   "veu": "verde",
+   "foco": "center 50%",
+   "tese": "A regra é\nnão penhorar.",
+   "texto": "A pequena propriedade rural, trabalhada\npela família, não pode ser penhorada\npor dívida da atividade produtiva."
+  },
+  {
+   "tipo": "cifra",
+   "fundo": "creme",
+   "escala": "gigante",
+   "centro": true,
+   "etiqueta": "Pequena propriedade",
+   "numero": "4",
+   "leitura": "módulos fiscais, no máximo",
+   "texto": "O tamanho do módulo muda de município para município.\nVale também para mais de um terreno, se forem contínuos.",
+   "fonte": "Lei 8.629/1993, art. 4º; STF, Tema 961"
+  },
+  {
+   "tipo": "tese",
+   "fundo": "bordo",
+   "tese": "Mesmo dada\nem garantia.",
+   "texto": "O STF já decidiu que a proteção vale\nmesmo quando o dono hipotecou a terra.\nEm 2026, o STJ fixou que ela vale também\nna alienação fiduciária, e decisões do STF\nforam na mesma linha."
+  },
+  {
+   "tipo": "itens",
+   "foto": "../img/datas/justica-222.jpg",
+   "foco": "center 100%",
+   "etiqueta": "Na Justiça",
+   "titulo": "O que precisa\nser provado",
+   "itens": [
+    {
+     "icone": "mapa",
+     "texto": "Que a área tem até\n4 módulos fiscais"
+    },
+    {
+     "icone": "pessoas",
+     "texto": "Que a família trabalha\nna terra"
+    }
+   ],
+   "remate": "Quem prova é o produtor, não o credor."
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/porteira-madeira-estrada.jpg",
+   "veu": "verde",
+   "foco": "center 60%",
+   "tese": "Onde a proteção\nnão chega.",
+   "texto": "Dívida do próprio imóvel,\ncomo a feita para comprá-lo,\nnão tem essa proteção.\nE propriedade maior que 4 módulos\nsegue a regra comum."
+  },
+  {
+   "tipo": "fecho",
+   "textura": "listras",
+   "sintese": "Penhora na porteira\nnão é o fim da conversa.",
+   "paragrafos": [
+    "Conteúdo informativo.\nCada caso exige análise individual.",
+    "Dr. Fernando Torbay Gorayeb\nOAB/MG 144.479"
+   ],
+   "salvar": "*Salve este post* e mande para quem tem dívida rural."
+  }
+ ],
+ "legenda_instagram": "🌾 OFERECER A PEQUENA PROPRIEDADE RURAL COMO GARANTIA SIGNIFICA PERDER A PROTEÇÃO CONTRA PENHORA?\n\nNem sempre.\n\nA Constituição Federal assegura proteção à pequena propriedade rural trabalhada pela família, e decisões recentes dos tribunais superiores reforçam a importância dessa garantia.\n\n⚖️ O que diz a jurisprudência?\n\n▪️ STF, Tema 961: a proteção pode alcançar propriedades formadas por mais de um terreno, desde que contínuos e respeitado o limite territorial estabelecido na tese.\n\n▪️ STJ, REsp 2.233.886/RS: o oferecimento do imóvel em alienação fiduciária não afasta, por si só, a proteção da pequena propriedade rural familiar.\n\n▪️ STJ, Tema 1.234: cabe ao devedor comprovar que a propriedade é efetivamente explorada pela família.\n\n📌 O ponto central é que a proteção não depende apenas do tamanho do imóvel.\n\nÉ necessário demonstrar o enquadramento como pequena propriedade rural e a exploração familiar, além de considerar as particularidades da obrigação e da garantia constituída.\n\nA assinatura de um contrato de garantia não significa, necessariamente, a renúncia à proteção constitucional da pequena propriedade rural.\n\nConteúdo informativo. Cada caso exige análise individual.\n\n#DireitoAgrário #Impenhorabilidade #PequenaPropriedadeRural #ProdutorRural #DireitoDoAgronegócio",
+ "notas": [
+  "Impenhorabilidade da pequena propriedade rural trabalhada pela família: Constituição Federal, art. 5º, XXVI; CPC, art. 833, VIII. Exceção para dívida do próprio bem: CPC, art. 833, §1º.",
+  "Pequena propriedade: até 4 módulos fiscais: Lei 8.629/1993, art. 4º, II, a.",
+  "STF, Tema 961 (ARE 1.038.507, 18/12/2020): tese da impenhorabilidade da pequena propriedade rural familiar com mais de um terreno, contínuos, com área total inferior a 4 módulos fiscais; a proteção mesmo com hipoteca está nos fundamentos do julgado, não na tese.",
+  "Alienação fiduciária: STJ, REsp 2.233.886/RS (2026), o oferecimento do imóvel em alienação fiduciária não afasta, por si só, a impenhorabilidade da pequena propriedade rural familiar. Ônus da prova da exploração familiar: STJ, Tema 1.234 (cabe ao devedor). Números conforme a legenda revisada pela Dra. Elisa em 17/12.",
+  "Ônus da prova do executado quanto à exploração familiar: STJ, Tema 1.234 (Corte Especial, 06/11/2024)."
+ ]
+}

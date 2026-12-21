@@ -1,0 +1,101 @@
+{
+ "id": "arrendamento-parceria",
+ "idv": 2,
+ "titulo": "Arrendamento ou parceria: qual contrato a fazenda precisa",
+ "nota": "Post de 08/01/2027. Checagem de 17/12: Estatuto da Terra arts. 92, 95 e 96; Decreto 59.566/1966 arts. 13, 18, 45 e 47. Foto em 4 de 7 telas. Revisão de 17/12: valor cadastral na tela, tetos da parceria, prazo de 6 meses do registro, fim da foto do café (cara de IA); tela do prazo presumido juntou com a do prazo mínimo (6 telas, foto em 3). Legenda da Dra. Elisa (pedido de 17/12).",
+ "slides": [
+  {
+   "tipo": "capa-foto",
+   "selo": "Agronegócio",
+   "foto": "../img/datas/agua.jpg",
+   "foco": "10% 50%",
+   "titulo": "Arrendamento\nou *parceria*?",
+   "escala": "menor",
+   "sub": "Quem paga aluguel e quem divide a colheita.\nA lei trata cada um de um jeito.",
+   "etiqueta": "Contratos agrários",
+   "arroba": "escuro"
+  },
+  {
+   "tipo": "figura",
+   "figura": "tabela",
+   "fundo": "offwhite",
+   "titulo": "A diferença\nem uma tela",
+   "colunas": [
+    "Arrendamento",
+    "Parceria"
+   ],
+   "linhas": [
+    {
+     "criterio": "Como paga",
+     "a": "aluguel em dinheiro",
+     "b": "parte da produção"
+    },
+    {
+     "criterio": "O risco",
+     "a": "de quem arrenda",
+     "b": "dividido entre os dois"
+    },
+    {
+     "criterio": "O limite",
+     "a": "até 15% do valor cadastral do imóvel por ano",
+     "b": "no máximo de 20% a 75% para o dono, conforme o que ele entra"
+    }
+   ],
+   "legenda": "O nome no papel não decide. Vale o que acontece na prática.",
+   "fonte": "Estatuto da Terra, arts. 95 e 96"
+  },
+  {
+   "tipo": "tese",
+   "foto": "../img/datas/aposentado.jpg",
+   "veu": "verde",
+   "foco": "center 40%",
+   "tese": "Prazo mínimo\nprotege a lavoura.",
+   "texto": "Três anos para lavoura temporária,\npecuária de pequeno e médio porte\ne toda parceria. Cinco para lavoura\npermanente e pecuária de grande porte.\nSem prazo escrito, valem três anos,\ne o contrato só termina depois da colheita."
+  },
+  {
+   "tipo": "itens",
+   "foto": "../img/caixa-documentos-gaveta.jpg",
+   "foco": "center 50%",
+   "etiqueta": "Venda da fazenda",
+   "titulo": "Quem arrenda\ntem preferência",
+   "itens": [
+    {
+     "icone": "envelope",
+     "texto": "O dono avisa o arrendatário\nantes de vender"
+    },
+    {
+     "icone": "relogio",
+     "texto": "Ele tem 30 dias para comprar\nnas mesmas condições"
+    },
+    {
+     "icone": "balanca",
+     "texto": "Sem aviso, pode depositar o preço e pedir\no imóvel em até 6 meses do registro da venda"
+    }
+   ]
+  },
+  {
+   "tipo": "tese",
+   "fundo": "bordo",
+   "tese": "Preço em sacas\npede cuidado.",
+   "texto": "O regulamento proíbe fixar o aluguel\nem quantidade certa de produto\nou no equivalente em dinheiro.\nCláusula assim é comum no campo\ne costuma ser discutida na Justiça."
+  },
+  {
+   "tipo": "fecho",
+   "textura": "listras",
+   "sintese": "Contrato bem escrito\né safra sem susto.",
+   "paragrafos": [
+    "Conteúdo informativo.\nCada caso exige análise individual.",
+    "Dr. Fernando Torbay Gorayeb\nOAB/MG 144.479"
+   ],
+   "salvar": "*Salve este post* e mande para quem arrenda ou toma terra."
+  }
+ ],
+ "legenda_instagram": "CONTRATOS RURAIS: O QUE MUDA ENTRE ARRENDAMENTO E PARCERIA?\n\nEmbora ambos permitam a exploração de imóvel rural por terceiros, arrendamento e parceria possuem características jurídicas distintas.\n\nEnquanto o arrendamento envolve uma remuneração pelo uso da terra, a parceria pressupõe o compartilhamento dos riscos e dos resultados da atividade.\n\nA legislação também estabelece limites de remuneração, prazos mínimos e garantias específicas.\n\nA correta definição da modalidade contratual é fundamental para prevenir litígios e assegurar o cumprimento das obrigações legais.\n\nConteúdo informativo. Cada caso exige análise individual.\n\n#DireitoDoAgronegócio #DireitoAgrário #ContratosRurais #ArrendamentoRural #ParceriaRural",
+ "notas": [
+  "Prazos mínimos de 3, 5 e 7 anos: Decreto 59.566/1966, art. 13, II, a; prazo presumido de 3 anos e término após a colheita: Estatuto da Terra (Lei 4.504/1964), art. 95, I e II; parceria com mínimo de 3 anos: art. 96, I.",
+  "Preço do arrendamento até 15% do valor cadastral (30% em arrendamento parcial de exploração intensiva): Estatuto da Terra, art. 95, XII (Lei 11.443/2007).",
+  "Quota máxima do dono na parceria, de 20% a 75%: Estatuto da Terra, art. 96, VI (Lei 11.443/2007).",
+  "Preferência do arrendatário: notificação e 30 dias; depósito do preço em até 6 meses do registro: Estatuto da Terra, art. 92, §§3º e 4º; Decreto 59.566/1966, arts. 45 e 47.",
+  "Proibição de fixar o preço em quantidade fixa de frutos ou equivalente em dinheiro: Decreto 59.566/1966, art. 18, parágrafo único."
+ ]
+}
