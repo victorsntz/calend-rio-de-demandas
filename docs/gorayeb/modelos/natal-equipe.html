@@ -1,0 +1,79 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Arvo;src:url(../fontes/arvo/Arvo-Regular.ttf);font-weight:400}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueLight.otf);font-weight:300}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueRoman.otf);font-weight:400}
+@font-face{font-family:HN;src:url(../fontes/helvetica/HelveticaNeueBold.otf);font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0} body{background:#777;font-family:HN}
+.s{position:relative;width:1080px;overflow:hidden;margin:20px;background:#0f130c;color:#ebe3c8}
+.s::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;mix-blend-mode:overlay;z-index:9;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.foto{position:absolute;left:0;width:1080px;z-index:1}
+.sombra{position:absolute;left:0;right:0;z-index:2}
+.arroba{position:absolute;left:86px;font:400 26px Arvo;z-index:4;text-shadow:0 1px 12px rgba(0,0,0,.6)}
+svg.festa{position:absolute;left:0;width:1080px;z-index:3;pointer-events:none}
+.bloco{position:absolute;left:86px;right:86px;z-index:4;text-align:center}
+.kicker{font:700 20px HN;letter-spacing:.22em;text-transform:uppercase;color:#d9b866}
+h1{font:700 128px/1 HN;letter-spacing:-.045em;margin-top:16px}
+.apoio{font:300 31px/1.42 HN;margin-top:22px;opacity:.95}
+.assina{font:400 24px HN;margin-top:26px;color:#d9b866}
+.pe{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:4}
+.pe img{height:52px}
+
+#feed{height:1350px}
+#feed .foto{top:-120px;left:-50px;width:1180px}
+#feed .sombra.topo{top:0;height:260px;background:linear-gradient(#0f130c 0%,rgba(15,19,12,.55) 45%,rgba(15,19,12,0))}
+#feed .sombra.base{top:700px;height:650px;background:linear-gradient(rgba(15,19,12,0),rgba(15,19,12,.82) 32%,#0f130c 58%)}
+#feed .arroba{top:62px}
+#feed svg.festa{top:0;height:1350px}
+#feed .bloco{top:890px}
+#feed .pe{bottom:56px}
+
+#story{height:1920px}
+#story .foto{top:170px}
+#story .sombra.topo{top:120px;height:300px;background:linear-gradient(#0f130c 0%,rgba(15,19,12,.4) 55%,rgba(15,19,12,0))}
+#story .sombra.base{top:980px;height:940px;background:linear-gradient(rgba(15,19,12,0),rgba(15,19,12,.85) 30%,#0f130c 52%)}
+#story .arroba{top:96px}
+#story svg.festa{top:0;height:1920px}
+#story .bloco{top:1330px}
+#story .pe{bottom:120px}
+</style></head><body>
+
+<div class="s" id="feed">
+ <img class="foto" src="../img/equipe/confra-2026-grupo.jpg">
+ <div class="sombra topo"></div><div class="sombra base"></div>
+ <div class="arroba">@ftgadvogados_</div>
+ <svg class="festa" viewBox="0 0 1080 1350" id="f1"></svg>
+ <div class="bloco"><div class="kicker">Boas festas</div><h1>Feliz Natal</h1>
+  <p class="apoio">Que 2027 chegue com saúde, alegria<br>e bons encontros para você e sua família.</p>
+  <p class="assina">Com carinho, toda a equipe FTG Advogados</p></div>
+ <div class="pe"><img src="../assets/logo-horizontal-claro.png"></div>
+</div>
+
+<div class="s" id="story">
+ <img class="foto" src="../img/equipe/confra-2026-grupo.jpg">
+ <div class="sombra topo"></div><div class="sombra base"></div>
+ <div class="arroba">@ftgadvogados_</div>
+ <svg class="festa" viewBox="0 0 1080 1920" id="f2"></svg>
+ <div class="bloco"><div class="kicker">Boas festas</div><h1>Feliz Natal</h1>
+  <p class="apoio">Que 2027 chegue com saúde, alegria<br>e bons encontros para você e sua família.</p>
+  <p class="assina">Com carinho, toda a equipe FTG Advogados</p></div>
+ <div class="pe"><img src="../assets/logo-horizontal-claro.png"></div>
+</div>
+
+<script>
+// confete e estrelas só nas faixas sem rosto: o alto (céu) e a base (texto)
+function festa(id,H,faixas){
+  const s=document.getElementById(id); let seed=7; const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+  const cores=['#d9b866','#b8943d','#8a2f22','#ebe3c8','#207946']; let h='';
+  for(const [y0,y1,n,lados] of faixas){
+    for(let i=0;i<n;i++){const x=lados?(r()<.5?r()*190:890+r()*190):r()*1080,y=y0+r()*(y1-y0),c=cores[Math.floor(r()*cores.length)],k=r();
+      if(k<.45)h+=`<rect x="${x}" y="${y}" width="${10+r()*9}" height="${5+r()*4}" fill="${c}" opacity=".9" transform="rotate(${r()*180} ${x} ${y})"/>`;
+      else if(k<.8)h+=`<circle cx="${x}" cy="${y}" r="${2.5+r()*3.5}" fill="${c}" opacity=".85"/>`;
+      else{const R=8+r()*14;h+=`<polygon points="${x},${y-R} ${x+R*.18},${y-R*.18} ${x+R},${y} ${x+R*.18},${y+R*.18} ${x},${y+R} ${x-R*.18},${y+R*.18} ${x-R},${y} ${x-R*.18},${y-R*.18}" fill="#d9b866"/>`}}
+  }
+  s.innerHTML=h;
+}
+festa('f1',1350,[[110,240,30],[880,1300,40,1]]);
+festa('f2',1920,[[40,330,44],[1300,1880,56,1]]);
+</script>
+</body></html>
