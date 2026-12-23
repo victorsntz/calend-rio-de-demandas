@@ -25,20 +25,25 @@
 #holding .num{font:700 34px HN;fill:#12160f}
 
 /* 23/12 · idade, campo e cidade */
-#idade h1{font:700 70px/1.04 HN;letter-spacing:-.04em}
+#idade h1{font:700 64px/1.06 HN;letter-spacing:-.04em}
 #idade h1 span{font-weight:300}
-#idade .cols{position:absolute;left:86px;right:86px;top:450px;display:grid;grid-template-columns:1fr 1fr;gap:0;z-index:3}
-#idade .col{padding:40px 0 36px;border-top:3px solid #1b2316}
+#idade .cols{position:absolute;left:86px;right:86px;top:395px;display:grid;grid-template-columns:1fr 1fr;gap:0;z-index:3}
+#idade .col{padding:32px 0 28px;border-top:3px solid #1b2316}
 #idade .col+.col{padding-left:48px;border-left:1.5px solid rgba(27,35,22,.2)}
 #idade .lugar{font:700 22px HN;letter-spacing:.16em;text-transform:uppercase;color:#63260f}
 #idade .col+.col .lugar{color:#6c4d2e}
 #idade .par{display:flex;gap:40px;margin-top:26px}
-#idade .n{font:700 150px/.9 HN;letter-spacing:-.06em}
+#idade .n{font:700 132px/.9 HN;letter-spacing:-.06em}
 #idade .col:first-child .n{color:#63260f}
 #idade .q{font:400 24px HN;margin-top:12px;opacity:.75}
-#idade .det{font:300 27px/1.4 HN;margin-top:30px}
+#idade .det{font:300 26px/1.38 HN;margin-top:22px}
 #idade .det b{font-weight:700}
-#idade .nota{position:absolute;left:86px;right:86px;top:1010px;font:300 29px/1.42 HN;padding-top:26px;border-top:1.5px solid rgba(27,35,22,.2);z-index:3}
+#idade .nota{position:absolute;left:86px;right:86px;top:1010px;font-size:28px;font:300 29px/1.42 HN;padding-top:26px;border-top:1.5px solid rgba(27,35,22,.2);z-index:3}
+#idade .provas{position:absolute;left:86px;right:86px;top:830px;padding-top:24px;border-top:1.5px solid rgba(27,35,22,.2);z-index:3}
+#idade .provas .lugar{font-size:19px;color:#63260f}
+#idade .provas ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:.8fr 1.2fr;gap:12px 30px}
+#idade .provas li{font:400 24px/1.3 HN;padding-left:22px;position:relative}
+#idade .provas li::before{content:"";position:absolute;left:0;top:11px;width:10px;height:10px;background:#63260f}
 #idade .nota b{font-weight:700}
 
 /* 24/12 · Natal */
@@ -76,16 +81,17 @@
 </div>
 
 <div class="s claro" id="idade"><div class="arroba">@ftgadvogados_</div><span class="selo" style="background:#d8cba3;color:#1b2316;box-shadow:0 0 0 2px rgba(27,35,22,.15)">Área Previdenciária</span>
- <div class="bloco" style="top:190px"><h1>Aposentadoria por idade<br><span>no campo e na cidade</span></h1></div>
+ <div class="bloco" style="top:190px"><h1>A aposentadoria por idade<br><span>chega antes no campo.</span></h1></div>
  <div class="cols">
   <div class="col"><div class="lugar">No campo</div>
    <div class="par"><div><div class="n">60</div><div class="q">anos, homem</div></div><div><div class="n">55</div><div class="q">anos, mulher</div></div></div>
-   <p class="det">Com <b>15 anos de trabalho rural</b> comprovado.</p></div>
+   <p class="det">Com <b>15 anos de trabalho rural</b> comprovado, mesmo sem ter pago o INSS todo mês.</p></div>
   <div class="col"><div class="lugar">Na cidade</div>
    <div class="par"><div><div class="n">65</div><div class="q">anos, homem</div></div><div><div class="n">62</div><div class="q">anos, mulher</div></div></div>
    <p class="det">Com <b>15 anos de contribuição</b>, ou 20 para o homem que começou a contribuir depois de 13/11/2019.</p></div>
  </div>
- <p class="nota">No campo, quem trabalha em regime de economia familiar comprova a atividade com documentos, <b>mesmo sem ter pago o INSS todo mês.</b></p>
+ <div class="provas"><div class="lugar">Documentos que ajudam a provar o trabalho rural</div><ul><li>Notas de venda da produção</li><li>Contrato de parceria ou arrendamento</li><li>ITR, o imposto da terra rural</li><li>Documentos com a profissão de lavrador</li></ul></div>
+ <p class="nota">Trabalhou parte da vida no campo e parte na cidade? <b>Pode haver outros caminhos.</b></p>
  <div class="pe"><img src="../assets/logo-horizontal-escuro.png"><span>Constituição Federal, art. 201, §7º, II;<br>Emenda Constitucional 103/2019, arts. 18 e 19;<br>Lei 8.213/1991, arts. 39 e 48</span></div>
 </div>
 
