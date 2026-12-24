@@ -1690,3 +1690,5 @@ Tudo que é novo está como "aprovar com a Dra. Elisa".
 **19/12/2026, conferência** · Vi no feed a holding x inventário e a fazenda no inventário. Marcados como publicados; a data exata de cada um não aparece na grade. O INSS de 17/12 não apareceu. Fora da agenda: foto do Dr. Fernando com uma revista.
 
 19/12 · Ajustes da Dra. Elisa pela produção: 25/01 vira "Sócio quer sair: quanto ele leva?" (sai a usucapião); Natal e Feliz 2027 refeitos mais festivos. Pelo Drive, o INSS ficou em 18/12 e "A exceção da lei" em 16/12, que entrou na agenda como extra publicado.
+
+**23/12/2026** · Pela produção: o Natal de 24/12 virou uma arte com a foto da equipe na confraternização (mesmo nome no Drive, ESTÁTICOS de dezembro, legenda nova). As artes de 23/12 e 29/12 foram ajustadas à legenda. O Instagram seguiu na tela de login de 20 a 23/12, então nada foi marcado: INSS (18/12), holding (21/12) e aposentadoria por idade (23/12) esperam a confirmação do Victor.
